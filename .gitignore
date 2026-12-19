@@ -1,0 +1,8 @@
+.tools/
+.godot/
+*.import.tmp
+__pycache__/
+export/
+.DS_Store
+.import/
+*.tmp

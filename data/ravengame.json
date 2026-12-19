@@ -1,0 +1,94 @@
+{
+ "stakes": [
+  5,
+  10
+ ],
+ "bet_per_day": 3,
+ "rules": "주사위를 굴려 말 하나를 움직인다. 상대 말이 혼자 있는 칸에 딱 멈추면 잡아서 출발점으로! 세계수 칸은 안전하고 한 번 더, 6이 나와도 한 번 더. 까마귀 칸에 멈추면 세 칸 뒤로. 말 두 개를 먼저 집에 들이면 승리.",
+ "opponents": {
+  "guest": {
+   "aggression": 0.6,
+   "caution": 0.3,
+   "noise": 0.4,
+   "style": "여관 손님 — 아무 말이나 민다",
+   "win_line": "운이 좋았지!",
+   "lose_line": "한 판 더?"
+  },
+  "harald": {
+   "aggression": 0.8,
+   "caution": 0.8,
+   "noise": 0.15,
+   "style": "하랄드 — 안전한 길만 간다",
+   "win_line": "하하! 여관 주인을 이기려면 멀었어.",
+   "lose_line": "이런, 오늘은 스튜 한 그릇 공짜다!"
+  },
+  "kid": {
+   "aggression": 1.4,
+   "caution": 0.0,
+   "noise": 0.5,
+   "style": "피아 — 잡는 게 제일 좋다",
+   "win_line": "내가 이겼다! 내가!",
+   "lose_line": "으앙, 한 번만 더!"
+  },
+  "sten": {
+   "aggression": 0.6,
+   "caution": 1.4,
+   "noise": 0.0,
+   "style": "스텐 — 느리지만 실수가 없다",
+   "win_line": "…강물처럼 천천히 가는 거야.",
+   "lose_line": "흠. 잘 두네."
+  },
+  "einar": {
+   "aggression": 1.0,
+   "caution": 1.2,
+   "noise": 0.0,
+   "style": "에이나르 — 확률을 계산한다",
+   "win_line": "기댓값은 거짓말을 하지 않지.",
+   "lose_line": "…주사위는 변인 통제가 안 되는군.",
+   "respects_win": true
+  },
+  "mira": {
+   "aggression": 1.6,
+   "caution": 0.6,
+   "noise": 0.05,
+   "style": "미라 — 판돈 없인 안 둔다, 잡으러 온다",
+   "needs_stake": true,
+   "win_line": "돈은 고마워.",
+   "lose_line": "…다음엔 안 봐줘."
+  },
+  "eyvind": {
+   "aggression": 0.9,
+   "caution": 0.6,
+   "noise": 0.2,
+   "style": "음유시인 에이빈 — 노래하며 굴린다",
+   "win_line": "♪ 승리의 노래를 부르자~",
+   "lose_line": "♪ 패배도 노래가 되지~"
+  },
+  "torbjorn": {
+   "aggression": 2.0,
+   "caution": 0.3,
+   "noise": 0.0,
+   "style": "토르비에른 — 사냥하듯 잡아먹는다",
+   "win_line": "사냥처럼 몰아붙이는 거다.",
+   "lose_line": "좋은 사냥꾼이군.",
+   "respects_win": true
+  },
+  "grim": {
+   "aggression": 1.5,
+   "caution": 0.8,
+   "noise": 0.05,
+   "style": "그림 — 말없이 잡는다",
+   "needs_stake": true,
+   "win_line": "…",
+   "lose_line": "흥. 운이군."
+  },
+  "family": {
+   "aggression": 1.0,
+   "caution": 0.2,
+   "noise": 0.45,
+   "style": "우리 아이 — 아직 서툴지만 진지하다",
+   "win_line": "이겼다! 한 판 더!",
+   "lose_line": "다음엔 내가 이길 거야."
+  }
+ }
+}

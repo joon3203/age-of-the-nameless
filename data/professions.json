@@ -1,0 +1,616 @@
+{
+ "hunter": {
+  "name": "몬스터 헌터",
+  "desc": "의뢰 → 추적 → 전투 → 전리품 판매. 등급은 길드 심사로만 오른다.",
+  "registrar": "torbjorn",
+  "fee": 10,
+  "ranks": [
+   {
+    "name": "E급"
+   },
+   {
+    "name": "D급",
+    "req": {
+     "level": 12,
+     "gold": 20,
+     "count": {
+      "hunter_contracts": 3
+     },
+     "rep": {
+      "guild": 5
+     }
+    },
+    "fame": 3
+   },
+   {
+    "name": "C급",
+    "req": {
+     "level": 28,
+     "gold": 60,
+     "count": {
+      "hunter_contracts": 8,
+      "exam_hunter_c": 1
+     },
+     "rep": {
+      "guild": 20
+     }
+    },
+    "fame": 5
+   },
+   {
+    "name": "B급",
+    "req": {
+     "level": 45,
+     "gold": 150,
+     "count": {
+      "hunter_contracts": 16,
+      "boss_kills": 1
+     },
+     "rep": {
+      "guild": 40
+     }
+    },
+    "fame": 8
+   },
+   {
+    "name": "A급",
+    "req": {
+     "level": 65,
+     "gold": 300,
+     "count": {
+      "hunter_contracts": 30,
+      "boss_kills": 3
+     },
+     "rep": {
+      "guild": 60
+     }
+    },
+    "fame": 12
+   },
+   {
+    "name": "S급",
+    "req": {
+     "level": 85,
+     "gold": 800,
+     "count": {
+      "boss_kills": 6
+     },
+     "rep": {
+      "guild": 80
+     },
+     "vacancy": "hunter_s"
+    },
+    "fame": 20
+   }
+  ]
+ },
+ "mage": {
+  "name": "마법사",
+  "desc": "수업 → 연습 → 룬 조합 → 실전 → 시험.",
+  "registrar": "ilianel",
+  "fee": 40,
+  "ranks": [
+   {
+    "name": "견습",
+    "tax_exempt": true
+   },
+   {
+    "name": "초급 마법사",
+    "req": {
+     "level": 14,
+     "gold": 30,
+     "count": {
+      "lessons": 3,
+      "exam_mage_1": 1
+     }
+    },
+    "fame": 3
+   },
+   {
+    "name": "중급 마법사",
+    "req": {
+     "level": 32,
+     "gold": 80,
+     "count": {
+      "spells_found": 3,
+      "exam_mage_2": 1
+     },
+     "trust": {
+      "kael": 20
+     }
+    },
+    "fame": 5
+   },
+   {
+    "name": "상급 마법사",
+    "req": {
+     "level": 55,
+     "gold": 200,
+     "count": {
+      "spells_found": 6
+     },
+     "rep": {
+      "mages": 40
+     }
+    },
+    "fame": 8
+   },
+   {
+    "name": "아크메이지",
+    "req": {
+     "level": 75,
+     "gold": 500,
+     "rep": {
+      "mages": 60
+     },
+     "trust": {
+      "ilianel": 40
+     }
+    },
+    "fame": 14
+   },
+   {
+    "name": "그랜드마스터",
+    "req": {
+     "level": 95,
+     "rep": {
+      "mages": 85
+     },
+     "vacancy": "grandmaster"
+    },
+    "fame": 25
+   }
+  ]
+ },
+ "scholar": {
+  "name": "학자",
+  "desc": "자료 조사 → 가설 → 변인 실험 → 논문 → 발표·연구비.",
+  "registrar": "einar",
+  "fee": 30,
+  "ranks": [
+   {
+    "name": "학생",
+    "tax_exempt": true
+   },
+   {
+    "name": "학사",
+    "req": {
+     "level": 15,
+     "gold": 20,
+     "count": {
+      "papers": 2,
+      "presented": 1
+     }
+    },
+    "fame": 4
+   },
+   {
+    "name": "석사",
+    "req": {
+     "level": 35,
+     "gold": 60,
+     "count": {
+      "papers": 4,
+      "presented": 3
+     },
+     "trust": {
+      "einar": 25
+     }
+    },
+    "fame": 6
+   },
+   {
+    "name": "박사",
+    "req": {
+     "level": 60,
+     "gold": 150,
+     "count": {
+      "papers": 7,
+      "presented": 6
+     },
+     "rep": {
+      "university": 45
+     }
+    },
+    "fame": 10
+   },
+   {
+    "name": "석학",
+    "req": {
+     "level": 85,
+     "count": {
+      "papers": 12
+     },
+     "rep": {
+      "university": 75
+     },
+     "vacancy": "chair"
+    },
+    "fame": 20
+   }
+  ]
+ },
+ "farmer": {
+  "name": "농부",
+  "desc": "품팔이 → 소작 → 자영농. 계절·비·숲의 위험이 수확을 좌우한다.",
+  "registrar": "farmer",
+  "fee": 5,
+  "ranks": [
+   {
+    "name": "농업 노동자"
+   },
+   {
+    "name": "소작농",
+    "req": {
+     "level": 8,
+     "count": {
+      "farm_shifts": 3
+     },
+     "trust": {
+      "farmer": 10
+     }
+    },
+    "fame": 1
+   },
+   {
+    "name": "자영농",
+    "req": {
+     "level": 25,
+     "gold": 200,
+     "count": {
+      "harvests": 8
+     }
+    },
+    "fame": 3
+   },
+   {
+    "name": "지주",
+    "req": {
+     "level": 50,
+     "gold": 800,
+     "count": {
+      "harvests": 25
+     },
+     "rep": {
+      "council": 20
+     }
+    },
+    "fame": 6
+   },
+   {
+    "name": "대농장주",
+    "req": {
+     "level": 80,
+     "gold": 2500,
+     "rep": {
+      "council": 40
+     },
+     "vacancy": "estate"
+    },
+    "fame": 12
+   }
+  ]
+ },
+ "priest": {
+  "name": "종교인",
+  "desc": "세계수 신앙. 봉사 → 설교 → 신도의 마음. 신전의 권위는 학문·정치와 부딪친다.",
+  "registrar": "helga",
+  "fee": 0,
+  "ranks": [
+   {
+    "name": "수도승",
+    "tax_exempt": true
+   },
+   {
+    "name": "사제",
+    "tax_exempt": true,
+    "req": {
+     "level": 15,
+     "count": {
+      "temple_service": 5
+     },
+     "rep": {
+      "temple": 15
+     }
+    },
+    "fame": 3
+   },
+   {
+    "name": "고위사제",
+    "tax_exempt": true,
+    "req": {
+     "level": 35,
+     "count": {
+      "sermons": 5
+     },
+     "rep": {
+      "temple": 35
+     },
+     "trust": {
+      "helga": 30
+     }
+    },
+    "fame": 6
+   },
+   {
+    "name": "대사제",
+    "tax_exempt": true,
+    "req": {
+     "level": 60,
+     "count": {
+      "sermons": 15
+     },
+     "rep": {
+      "temple": 60,
+      "citizens": 20
+     }
+    },
+    "fame": 10
+   },
+   {
+    "name": "주교",
+    "tax_exempt": true,
+    "req": {
+     "level": 85,
+     "rep": {
+      "temple": 85
+     },
+     "vacancy": "bishop"
+    },
+    "fame": 18
+   }
+  ]
+ },
+ "soldier": {
+  "name": "군인",
+  "desc": "경비대 입대 → 순찰·야간 경계 → 승진. 법을 지키는 자가 법을 어기면 제명된다.",
+  "registrar": "bern",
+  "fee": 0,
+  "reg_req": {
+   "not_wanted": true,
+   "infamy_below": 20,
+   "stat": {
+    "str": 5
+   }
+  },
+  "gift": "armor_guard",
+  "ranks": [
+   {
+    "name": "신병"
+   },
+   {
+    "name": "경비병",
+    "req": {
+     "level": 10,
+     "count": {
+      "patrols": 3
+     },
+     "rep": {
+      "guards": 10
+     }
+    },
+    "fame": 2
+   },
+   {
+    "name": "분대장",
+    "req": {
+     "level": 28,
+     "count": {
+      "patrols": 8,
+      "arrests": 4
+     },
+     "rep": {
+      "guards": 30
+     },
+     "trust": {
+      "bern": 20
+     }
+    },
+    "fame": 5
+   },
+   {
+    "name": "부대장",
+    "req": {
+     "level": 50,
+     "count": {
+      "arrests": 12
+     },
+     "rep": {
+      "guards": 55,
+      "council": 15
+     }
+    },
+    "fame": 9
+   },
+   {
+    "name": "경비대장",
+    "req": {
+     "level": 80,
+     "rep": {
+      "guards": 80
+     },
+     "vacancy": "captain"
+    },
+    "fame": 16
+   }
+  ]
+ },
+ "thief": {
+  "name": "도적",
+  "desc": "미라의 도둑 길드. 의뢰받은 물건을 털고, 소매치기하고, 들키지 않는 법을 익힌다.",
+  "registrar": "mira",
+  "fee": 20,
+  "reg_req": {
+   "rep": {
+    "underworld": 5
+   },
+   "not_soldier_known": true
+  },
+  "ranks": [
+   {
+    "name": "끄나풀"
+   },
+   {
+    "name": "좀도둑",
+    "req": {
+     "level": 10,
+     "count": {
+      "heists": 2
+     }
+    },
+    "fame": 0
+   },
+   {
+    "name": "도둑",
+    "req": {
+     "level": 28,
+     "count": {
+      "heists": 6,
+      "pickpockets": 5
+     },
+     "rep": {
+      "underworld": 30
+     }
+    },
+    "fame": 0
+   },
+   {
+    "name": "그림자",
+    "req": {
+     "level": 50,
+     "count": {
+      "heists": 14
+     },
+     "rep": {
+      "underworld": 55
+     },
+     "trust": {
+      "mira": 30
+     }
+    },
+    "fame": 0
+   },
+   {
+    "name": "길드 두목",
+    "req": {
+     "level": 80,
+     "rep": {
+      "underworld": 85
+     },
+     "vacancy": "guildmaster"
+    },
+    "fame": 0
+   }
+  ]
+ },
+ "politician": {
+  "name": "정치인",
+  "desc": "지지 호소·유세 → 선거 → 의회 법안. 세율과 법이 바뀌고, 모두가 그 결과를 겪는다.",
+  "registrar": "odil",
+  "fee": 30,
+  "reg_req": {
+   "not_wanted": true,
+   "infamy_below": 30
+  },
+  "ranks": [
+   {
+    "name": "청원인"
+   },
+   {
+    "name": "시의원",
+    "req": {
+     "count": {
+      "elections_won": 1
+     }
+    },
+    "fame": 6
+   },
+   {
+    "name": "의장",
+    "req": {
+     "level": 40,
+     "count": {
+      "bills_passed": 3
+     },
+     "rep": {
+      "council": 40,
+      "citizens": 20
+     }
+    },
+    "fame": 10
+   },
+   {
+    "name": "시장",
+    "req": {
+     "level": 70,
+     "count": {
+      "bills_passed": 7
+     },
+     "rep": {
+      "council": 60,
+      "citizens": 40
+     },
+     "vacancy": "mayor"
+    },
+    "fame": 20
+   }
+  ]
+ },
+ "humanist": {
+  "name": "인문학자",
+  "desc": "철학자·소설가. 살아온 일이 이야기의 재료가 되고, 사색이 논고가 된다. 글은 도시의 취향과 권력을 탄다.",
+  "registrar": "astrid",
+  "fee": 10,
+  "ranks": [
+   {
+    "name": "필경사"
+   },
+   {
+    "name": "문필가",
+    "req": {
+     "level": 15,
+     "count": {
+      "works": 2
+     }
+    },
+    "fame": 3
+   },
+   {
+    "name": "작가",
+    "req": {
+     "level": 35,
+     "count": {
+      "works": 5
+     },
+     "rep": {
+      "university": 15
+     }
+    },
+    "fame": 6
+   },
+   {
+    "name": "사상가",
+    "req": {
+     "level": 60,
+     "count": {
+      "works": 9
+     }
+    },
+    "fame": 10
+   },
+   {
+    "name": "대문호",
+    "req": {
+     "level": 85,
+     "count": {
+      "works": 14
+     },
+     "rep": {
+      "citizens": 40
+     }
+    },
+    "fame": 20
+   }
+  ]
+ }
+}

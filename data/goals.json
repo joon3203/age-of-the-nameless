@@ -1,0 +1,141 @@
+{
+ "paths": {
+  "life": {
+   "name": "생활",
+   "desc": "강가에서 낚시를 배우고, 먹고, 사람들과 어울린다.",
+   "goals": [
+    "g_rod",
+    "g_fish1",
+    "g_cook1"
+   ]
+  },
+  "explore": {
+   "name": "탐구",
+   "desc": "도서관과 대학에서 세상을 이해한다.",
+   "goals": [
+    "g_study",
+    "g_lecture",
+    "g_income"
+   ]
+  },
+  "venture": {
+   "name": "모험",
+   "desc": "길드 의뢰로 숲에 나가 몸으로 부딪친다.",
+   "goals": [
+    "g_board",
+    "g_slime",
+    "g_income"
+   ]
+  }
+ },
+ "goals": {
+  "g_rod": {
+   "name": "낚싯대 구하기",
+   "hint": "강변의 어부 스텐에게 낚시를 배워 보자",
+   "when": {
+    "has": "rod"
+   },
+   "next": [
+    "g_fish1"
+   ]
+  },
+  "g_fish1": {
+   "name": "물고기 한 마리 낚기",
+   "hint": "물가에서 R. 미끼가 있으면 더 잘 문다",
+   "when": {
+    "count": {
+     "fish_caught": 1
+    }
+   },
+   "next": [
+    "g_cook1",
+    "g_fish5"
+   ]
+  },
+  "g_fish5": {
+   "name": "물고기 5종 기록하기",
+   "hint": "장소·시간·날씨·미끼를 바꿔 보자 (Tab > 일지)",
+   "when": {
+    "count": {
+     "fish_species": 5
+    }
+   }
+  },
+  "g_cook1": {
+   "name": "요리 하나 만들기",
+   "hint": "모닥불이나 여관 화덕에서 요리",
+   "when": {
+    "count": {
+     "dishes_cooked": 1
+    }
+   },
+   "next": [
+    "g_meal1"
+   ]
+  },
+  "g_meal1": {
+   "name": "누군가와 함께 식사하기",
+   "hint": "친해진 사람에게 '함께 먹자'",
+   "when": {
+    "count": {
+     "meals_shared": 1
+    }
+   }
+  },
+  "g_income": {
+   "name": "처음으로 30G 벌기",
+   "hint": "물고기·전리품 팔기, 품팔이, 의뢰",
+   "when": {
+    "count": {
+     "gold_earned": 30
+    }
+   }
+  },
+  "g_study": {
+   "name": "도서관에서 자료 열람하기",
+   "hint": "공공 도서관(광장 북쪽 거리)의 서가나 책상에서 E",
+   "when": {
+    "count": {
+     "study_sessions": 1
+    }
+   },
+   "next": [
+    "g_lecture"
+   ]
+  },
+  "g_lecture": {
+   "name": "대학 강의 들어 보기",
+   "hint": "북문 밖 대학 캠퍼스 — 본관이나 단과대학 강의실에서 E (낮 9~17시)",
+   "when": {
+    "count": {
+     "lectures": 1
+    }
+   }
+  },
+  "g_board": {
+   "name": "길드 의뢰 하나 완료하기",
+   "hint": "헌터 길드 앞 게시판에서 의뢰를 받자",
+   "when": {
+    "count": {
+     "contracts_done": 1
+    }
+   }
+  },
+  "g_slime": {
+   "name": "슬라임 3마리 처치",
+   "hint": "농장 근처 들판",
+   "when": {
+    "count": {
+     "kills_slime": 3
+    }
+   }
+  },
+  "g_river": {
+   "name": "강의 이상 해결에 관여하기",
+   "hint": "스텐·하랄드·에이나르에게 물어보자",
+   "when": {
+    "fact": "river_clean"
+   }
+  }
+ }
+}

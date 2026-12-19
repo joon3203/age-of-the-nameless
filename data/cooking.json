@@ -1,0 +1,67 @@
+{
+ "burnt_base": 0.35,
+ "burnt_per_level": 0.012,
+ "recipes": {
+  "grilled_fish": {
+   "name": "생선 구이",
+   "need": {
+    "#fish": 1
+   },
+   "out": "dish_grilled_fish"
+  },
+  "fish_stew": {
+   "name": "생선 스튜",
+   "need": {
+    "#fish": 1,
+    "turnip": 1
+   },
+   "out": "dish_fish_stew"
+  },
+  "herb_trout": {
+   "name": "허브 송어구이",
+   "need": {
+    "fish_trout": 1,
+    "herb": 1
+   },
+   "out": "dish_herb_trout"
+  },
+  "catfish_soup": {
+   "name": "메기 매운탕",
+   "need": {
+    "fish_catfish": 1,
+    "turnip": 1
+   },
+   "out": "dish_catfish_soup"
+  },
+  "fish_pie": {
+   "name": "생선 파이",
+   "need": {
+    "#fish": 1,
+    "bread": 1
+   },
+   "out": "dish_fish_pie"
+  },
+  "eel_skewer": {
+   "name": "달빛 장어꼬치",
+   "need": {
+    "fish_eel": 1
+   },
+   "out": "dish_eel_skewer"
+  },
+  "turnip_soup": {
+   "name": "순무 수프",
+   "need": {
+    "turnip": 2
+   },
+   "out": "dish_turnip_soup"
+  },
+  "hunter_skewer": {
+   "name": "사냥꾼 꼬치",
+   "need": {
+    "meat": 1,
+    "herb": 1
+   },
+   "out": "dish_hunter_skewer"
+  }
+ }
+}

@@ -1,0 +1,642 @@
+{
+ "harald": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "gray"
+ },
+ "inga": {
+  "sex": "f",
+  "eyes": "f_soft",
+  "eye_color": "blue"
+ },
+ "brun": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "blue"
+ },
+ "solveig": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "green"
+ },
+ "torbjorn": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "blue"
+ },
+ "sigrid": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "green"
+ },
+ "einar": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "gray"
+ },
+ "astrid": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "violet"
+ },
+ "roan": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "amber"
+ },
+ "ilianel": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "blue"
+ },
+ "kael": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "gray"
+ },
+ "helga": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "green"
+ },
+ "odil": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "brown"
+ },
+ "bern": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "brown"
+ },
+ "mira": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "violet"
+ },
+ "guard1": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "brown"
+ },
+ "guard2": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "brown"
+ },
+ "farmer": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "brown"
+ },
+ "kid": {
+  "sex": "f",
+  "eyes": "f_soft",
+  "eye_color": "brown"
+ },
+ "noble": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "blue"
+ },
+ "hakon": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "blue"
+ },
+ "ylva": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "green"
+ },
+ "ragnhild": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "brown"
+ },
+ "sten": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "gray"
+ },
+ "liv": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "gray"
+ },
+ "orm": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "amber"
+ },
+ "frida": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "gray"
+ },
+ "eyvind": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "blue"
+ },
+ "gunnar": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "gray"
+ },
+ "tove": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "brown"
+ },
+ "bjarke": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "green"
+ },
+ "signe": {
+  "sex": "f",
+  "eyes": "f_soft",
+  "eye_color": "green"
+ },
+ "asbjorn": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "brown"
+ },
+ "gunhild": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "brown"
+ },
+ "bardo": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "gray"
+ },
+ "kalle": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "blue"
+ },
+ "elin": {
+  "sex": "f",
+  "eyes": "f_soft",
+  "eye_color": "green"
+ },
+ "grim": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "amber"
+ },
+ "magnus": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "green"
+ },
+ "torvald": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "amber"
+ },
+ "arne": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "gray"
+ },
+ "signa": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "brown"
+ },
+ "eskil": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "green"
+ },
+ "ragnar": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "blue"
+ },
+ "ida": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "gray"
+ },
+ "svein": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "green"
+ },
+ "soli": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "blue"
+ },
+ "benedikta": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "green"
+ },
+ "ulfhild": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "violet"
+ },
+ "margret": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "brown"
+ },
+ "niels": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "violet"
+ },
+ "dorothea": {
+  "sex": "f",
+  "eyes": "f_soft",
+  "eye_color": "brown"
+ },
+ "karl": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "blue"
+ },
+ "per": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "brown"
+ },
+ "gertrud": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "brown"
+ },
+ "lars": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "brown"
+ },
+ "halvor": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "blue"
+ },
+ "serendiel": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "gray"
+ },
+ "taurien": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "green"
+ },
+ "nimril": {
+  "sex": "f",
+  "eyes": "f_soft",
+  "eye_color": "amber"
+ },
+ "elowen": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "green"
+ },
+ "ulf": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "brown"
+ },
+ "brand": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "amber"
+ },
+ "marta": {
+  "sex": "f",
+  "eyes": "f_soft",
+  "eye_color": "blue"
+ },
+ "halfdan": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "brown"
+ },
+ "sigrun": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "blue"
+ },
+ "orn": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "brown"
+ },
+ "torgeir": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "gray"
+ },
+ "aslaug": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "blue"
+ },
+ "heid": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "gray"
+ },
+ "egil": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "brown"
+ },
+ "brenna": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "amber"
+ },
+ "ves_bianca": {
+  "sex": "f",
+  "eyes": "f_soft",
+  "eye_color": "amber"
+ },
+ "ves_lucio": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "gray"
+ },
+ "ves_serafina": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "green"
+ },
+ "ves_alma": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "brown"
+ },
+ "ves_nico": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "brown"
+ },
+ "ves_teo": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "brown"
+ },
+ "ves_mirella": {
+  "sex": "f",
+  "eyes": "f_soft",
+  "eye_color": "blue"
+ },
+ "ves_dario": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "brown"
+ },
+ "ves_orso": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "blue"
+ },
+ "ves_isadora": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "amber"
+ },
+ "ves_ottavio": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "gray"
+ },
+ "ves_paolo": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "brown"
+ },
+ "ves_clara": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "blue"
+ },
+ "ves_bruno": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "brown"
+ },
+ "ves_leandro": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "green"
+ },
+ "ves_celeste": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "violet"
+ },
+ "au_livia": {
+  "sex": "f",
+  "eyes": "f_soft",
+  "eye_color": "brown"
+ },
+ "au_cassius": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "gray"
+ },
+ "au_lucius": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "blue"
+ },
+ "au_drusus": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "brown"
+ },
+ "au_marcella": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "amber"
+ },
+ "au_titus": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "gray"
+ },
+ "au_rufus": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "green"
+ },
+ "au_felix": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "brown"
+ },
+ "au_vera": {
+  "sex": "f",
+  "eyes": "f_soft",
+  "eye_color": "green"
+ },
+ "au_gaius": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "gray"
+ },
+ "au_quintus": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "brown"
+ },
+ "au_julia": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "amber"
+ },
+ "syl_elowen": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "violet"
+ },
+ "syl_thalion": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "gray"
+ },
+ "syl_aerin": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "green"
+ },
+ "syl_lirael": {
+  "sex": "f",
+  "eyes": "f_soft",
+  "eye_color": "green"
+ },
+ "syl_ithil": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "blue"
+ },
+ "syl_galen": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "amber"
+ },
+ "syl_oren": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "brown"
+ },
+ "syl_nimue": {
+  "sex": "f",
+  "eyes": "f_soft",
+  "eye_color": "green"
+ },
+ "syl_faelan": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "violet"
+ },
+ "syl_brannoc": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "brown"
+ },
+ "au_c_varro": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "gray"
+ },
+ "au_c_selene": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "violet"
+ },
+ "au_c_cask": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "green"
+ },
+ "au_c_crassus": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "brown"
+ },
+ "au_c_tigris": {
+  "sex": "f",
+  "eyes": "f_sharp",
+  "eye_color": "amber"
+ },
+ "au_c_septimus": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "brown"
+ },
+ "au_c_aurora": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "amber"
+ },
+ "au_c_fortuna": {
+  "sex": "f",
+  "eyes": "f_soft",
+  "eye_color": "brown"
+ },
+ "au_c_vulcan": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "amber"
+ },
+ "au_c_severus": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "gray"
+ },
+ "au_c_vigil": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "brown"
+ },
+ "au_c_epona": {
+  "sex": "f",
+  "eyes": "f_soft",
+  "eye_color": "blue"
+ },
+ "au_c_ptolema": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "violet"
+ },
+ "au_c_nova": {
+  "sex": "f",
+  "eyes": "f_gentle",
+  "eye_color": "gray"
+ },
+ "au_c_marius": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "brown"
+ },
+ "rolf": {
+  "sex": "m",
+  "eyes": "m_soft",
+  "eye_color": "brown"
+ },
+ "ves_nina": {
+  "sex": "f",
+  "eyes": "f_soft",
+  "eye_color": "brown"
+ },
+ "au_brutus": {
+  "sex": "m",
+  "eyes": "m_sharp",
+  "eye_color": "gray"
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "runes": {
+  "arcane": {
+   "name": "비전",
+   "color": "magic"
+  },
+  "fire": {
+   "name": "불꽃",
+   "color": "fire"
+  },
+  "frost": {
+   "name": "서리",
+   "color": "frost"
+  },
+  "wind": {
+   "name": "바람",
+   "color": "wind"
+  },
+  "bolt": {
+   "name": "화살",
+   "form": true
+  },
+  "nova": {
+   "name": "파동",
+   "form": true
+  },
+  "ward": {
+   "name": "보호막",
+   "form": true
+  }
+ },
+ "spells": {
+  "arcane_bolt": {
+   "name": "마력 화살",
+   "element": "arcane",
+   "form": "bolt",
+   "level": 0,
+   "cost": 4,
+   "dmg": 7,
+   "speed": 200,
+   "desc": "기초 마법. 누구나 배울 수 있다."
+  },
+  "fire_bolt": {
+   "name": "화염구",
+   "element": "fire",
+   "form": "bolt",
+   "level": 8,
+   "cost": 7,
+   "dmg": 12,
+   "speed": 170,
+   "burn": 3,
+   "desc": "맞은 적이 불탄다."
+  },
+  "frost_bolt": {
+   "name": "서리 화살",
+   "element": "frost",
+   "form": "bolt",
+   "level": 10,
+   "cost": 6,
+   "dmg": 8,
+   "speed": 220,
+   "slow": 0.5,
+   "desc": "적을 느리게 한다."
+  },
+  "wind_bolt": {
+   "name": "돌풍",
+   "element": "wind",
+   "form": "bolt",
+   "level": 12,
+   "cost": 5,
+   "dmg": 5,
+   "speed": 260,
+   "knock": 180,
+   "desc": "적을 크게 밀어낸다."
+  },
+  "arcane_nova": {
+   "name": "마력 파동",
+   "element": "arcane",
+   "form": "nova",
+   "level": 14,
+   "cost": 12,
+   "dmg": 9,
+   "radius": 46,
+   "desc": "주변 모든 적에게 피해."
+  },
+  "fire_nova": {
+   "name": "화염 고리",
+   "element": "fire",
+   "form": "nova",
+   "level": 24,
+   "cost": 18,
+   "dmg": 14,
+   "radius": 52,
+   "burn": 3,
+   "desc": ""
+  },
+  "frost_nova": {
+   "name": "서리 폭발",
+   "element": "frost",
+   "form": "nova",
+   "level": 20,
+   "cost": 15,
+   "dmg": 8,
+   "radius": 56,
+   "slow": 0.4,
+   "desc": ""
+  },
+  "wind_nova": {
+   "name": "회오리",
+   "element": "wind",
+   "form": "nova",
+   "level": 18,
+   "cost": 12,
+   "dmg": 4,
+   "radius": 60,
+   "knock": 260,
+   "desc": ""
+  },
+  "arcane_ward": {
+   "name": "마력 보호막",
+   "element": "arcane",
+   "form": "ward",
+   "level": 6,
+   "cost": 10,
+   "absorb": 20,
+   "time": 12,
+   "desc": "피해 20 흡수."
+  },
+  "frost_ward": {
+   "name": "서리 갑옷",
+   "element": "frost",
+   "form": "ward",
+   "level": 22,
+   "cost": 14,
+   "absorb": 30,
+   "time": 15,
+   "slow_attackers": true,
+   "desc": ""
+  },
+  "fire_ward": {
+   "name": "불꽃 장막",
+   "element": "fire",
+   "form": "ward",
+   "level": 26,
+   "cost": 16,
+   "absorb": 18,
+   "time": 12,
+   "burn_attackers": true,
+   "desc": ""
+  },
+  "wind_ward": {
+   "name": "바람걸음",
+   "element": "wind",
+   "form": "ward",
+   "level": 16,
+   "cost": 10,
+   "absorb": 5,
+   "time": 10,
+   "haste": 1.35,
+   "desc": "이동 속도 증가."
+  }
+ },
+ "lessons": [
+  {
+   "rune": "frost",
+   "after": 0
+  },
+  {
+   "rune": "wind",
+   "after": 1
+  },
+  {
+   "rune": "fire",
+   "after": 2
+  }
+ ]
+}

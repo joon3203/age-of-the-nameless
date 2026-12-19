@@ -1,0 +1,81 @@
+{
+ "river_festival": {
+  "name": "강가 축제",
+  "season_day": 6,
+  "from": 16,
+  "to": 23,
+  "seasons": [
+   0,
+   1,
+   2
+  ],
+  "spots": [
+   "riverside",
+   "old_boat",
+   "east_road"
+  ],
+  "attend": [
+   "sten",
+   "harald",
+   "kid",
+   "ylva",
+   "ragnhild",
+   "liv",
+   "frida",
+   "eyvind",
+   "signe",
+   "hakon",
+   "inga",
+   "sigrid",
+   "astrid",
+   "roan",
+   "farmer",
+   "orm"
+  ],
+  "contest_npc": "sten",
+  "contest_cm": 34,
+  "prize": 30,
+  "lantern_price": 2
+ },
+ "harvest_fair": {
+  "name": "장터의 날",
+  "season_day": 12,
+  "from": 9,
+  "to": 18,
+  "seasons": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "spots": [
+   "plaza",
+   "market",
+   "well"
+  ],
+  "attend": [
+   "solveig",
+   "farmer",
+   "harald",
+   "kid",
+   "ylva",
+   "ragnhild",
+   "liv",
+   "frida",
+   "eyvind",
+   "signe",
+   "hakon",
+   "gunnar",
+   "tove",
+   "noble",
+   "odil",
+   "inga",
+   "kael"
+  ],
+  "stall_fee": 3,
+  "stall_mul": 1.4,
+  "stall_max": 10,
+  "pie_bar": 14,
+  "pie_prize": 25
+ }
+}

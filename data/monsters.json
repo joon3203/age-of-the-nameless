@@ -1,0 +1,860 @@
+{
+ "slime": {
+  "name": "슬라임",
+  "sheet": "mon_slime",
+  "size": 32,
+  "hp": 14,
+  "dmg": 5,
+  "speed": 34,
+  "ai": "hop",
+  "aggro": 90,
+  "reach": 14,
+  "windup": 0.55,
+  "cool": 1.2,
+  "xp": 2,
+  "loot": [
+   [
+    "gel",
+    1,
+    1.0
+   ],
+   [
+    "gel",
+    1,
+    0.4
+   ]
+  ],
+  "danger_drop": 0.05,
+  "observe": "slime_behavior",
+  "weight": 1
+ },
+ "slime_mut": {
+  "name": "변이 슬라임",
+  "sheet": "mon_slime_mut",
+  "size": 32,
+  "hp": 40,
+  "dmg": 10,
+  "speed": 42,
+  "ai": "hop",
+  "aggro": 120,
+  "reach": 16,
+  "windup": 0.45,
+  "cool": 1.0,
+  "xp": 8,
+  "loot": [
+   [
+    "gel_mut",
+    1,
+    1.0
+   ]
+  ],
+  "danger_drop": 0.2,
+  "observe": "mutation",
+  "weight": 1
+ },
+ "wolf": {
+  "name": "숲늑대",
+  "sheet": "mon_wolf",
+  "size": 48,
+  "hp": 26,
+  "dmg": 9,
+  "speed": 70,
+  "ai": "lunge",
+  "aggro": 130,
+  "reach": 48,
+  "windup": 0.5,
+  "cool": 1.6,
+  "xp": 5,
+  "loot": [
+   [
+    "pelt_wolf",
+    1,
+    0.9
+   ],
+   [
+    "fang",
+    1,
+    1.0
+   ],
+   [
+    "meat",
+    1,
+    0.6
+   ]
+  ],
+  "danger_drop": 0.12,
+  "observe": "wolf_pack",
+  "pack": true,
+  "radius": 7.0
+ },
+ "boar": {
+  "name": "멧돼지",
+  "sheet": "mon_boar",
+  "size": 48,
+  "hp": 36,
+  "dmg": 13,
+  "speed": 56,
+  "ai": "charge",
+  "aggro": 80,
+  "reach": 90,
+  "windup": 0.8,
+  "cool": 2.2,
+  "xp": 5,
+  "loot": [
+   [
+    "pelt_boar",
+    1,
+    0.9
+   ],
+   [
+    "tusk",
+    1,
+    0.8
+   ],
+   [
+    "meat",
+    2,
+    0.9
+   ]
+  ],
+  "danger_drop": 0.1,
+  "observe": "boar_diet",
+  "neutral": true,
+  "radius": 6.0
+ },
+ "goblin": {
+  "name": "고블린",
+  "sheet": "humanoid",
+  "look": {
+   "body": "goblin",
+   "outfit": "rags",
+   "hair": ""
+  },
+  "weapon": "w_dagger",
+  "size": 32,
+  "hp": 30,
+  "dmg": 8,
+  "speed": 60,
+  "ai": "fighter",
+  "aggro": 140,
+  "reach": 20,
+  "windup": 0.4,
+  "cool": 1.0,
+  "xp": 6,
+  "loot": [
+   [
+    "goblin_ear",
+    1,
+    1.0
+   ],
+   [
+    "coin_pouch",
+    1,
+    0.3
+   ],
+   [
+    "bread",
+    1,
+    0.3
+   ]
+  ],
+  "danger_drop": 0.15,
+  "observe": "goblin_tools",
+  "flee_hp": 0.25
+ },
+ "wisp": {
+  "name": "떠도는 정령",
+  "sheet": "mon_wisp",
+  "size": 32,
+  "hp": 18,
+  "dmg": 7,
+  "speed": 40,
+  "ai": "caster",
+  "aggro": 150,
+  "reach": 110,
+  "windup": 0.7,
+  "cool": 2.0,
+  "xp": 6,
+  "loot": [
+   [
+    "crystal",
+    1,
+    0.6
+   ]
+  ],
+  "danger_drop": 0.08,
+  "observe": "wisp_mana",
+  "fly": true
+ },
+ "wolf_mut": {
+  "name": "변이 늑대",
+  "sheet": "mon_wolf_mut",
+  "size": 64,
+  "hp": 120,
+  "dmg": 18,
+  "speed": 78,
+  "ai": "lunge",
+  "aggro": 170,
+  "reach": 64,
+  "windup": 0.6,
+  "cool": 1.4,
+  "xp": 25,
+  "loot": [
+   [
+    "pelt_mut",
+    1,
+    1.0
+   ],
+   [
+    "fang",
+    2,
+    1.0
+   ]
+  ],
+  "danger_drop": 1.5,
+  "observe": "mutation",
+  "boss": true
+ },
+ "practice_wisp": {
+  "name": "연습용 정령",
+  "sheet": "mon_wisp",
+  "size": 32,
+  "hp": 6,
+  "dmg": 0,
+  "speed": 50,
+  "ai": "drift",
+  "aggro": 0,
+  "reach": 0,
+  "windup": 1,
+  "cool": 1,
+  "xp": 0,
+  "loot": [],
+  "danger_drop": 0,
+  "practice": true,
+  "fly": true
+ },
+ "bandit": {
+  "name": "밤도적",
+  "sheet": "humanoid",
+  "look": {
+   "body": "human",
+   "outfit": "outlaw",
+   "hair": "hood"
+  },
+  "weapon": "w_dagger",
+  "size": 32,
+  "hp": 38,
+  "dmg": 9,
+  "speed": 62,
+  "ai": "fighter",
+  "aggro": 150,
+  "reach": 20,
+  "windup": 0.45,
+  "cool": 1.0,
+  "xp": 0,
+  "loot": [
+   [
+    "coin_pouch",
+    1,
+    0.6
+   ],
+   [
+    "dagger",
+    1,
+    0.15
+   ]
+  ],
+  "danger_drop": 0.0,
+  "flee_hp": 0.2,
+  "human": true
+ },
+ "rebel": {
+  "name": "반란군",
+  "sheet": "humanoid",
+  "look": {
+   "body": "human",
+   "outfit": "rags",
+   "hair": "short"
+  },
+  "weapon": "w_dagger",
+  "size": 32,
+  "hp": 34,
+  "dmg": 8,
+  "speed": 60,
+  "ai": "fighter",
+  "aggro": 150,
+  "reach": 20,
+  "windup": 0.45,
+  "cool": 1.0,
+  "xp": 0,
+  "loot": [
+   [
+    "coin_pouch",
+    1,
+    0.3
+   ]
+  ],
+  "danger_drop": 0.0,
+  "flee_hp": 0.0,
+  "human": true
+ },
+ "loyalist": {
+  "name": "정부군 병사",
+  "sheet": "humanoid",
+  "look": {
+   "body": "human",
+   "outfit": "guard",
+   "hair": "short"
+  },
+  "weapon": "w_sword_iron",
+  "size": 32,
+  "hp": 46,
+  "dmg": 10,
+  "speed": 58,
+  "ai": "fighter",
+  "aggro": 150,
+  "reach": 20,
+  "windup": 0.45,
+  "cool": 1.0,
+  "xp": 0,
+  "loot": [
+   [
+    "coin_pouch",
+    1,
+    0.4
+   ]
+  ],
+  "danger_drop": 0.0,
+  "flee_hp": 0.0,
+  "human": true
+ },
+ "invader": {
+  "name": "발타르 병사",
+  "sheet": "humanoid",
+  "look": {
+   "body": "human",
+   "outfit": "chain",
+   "hair": "bald_beard"
+  },
+  "weapon": "w_sword_iron",
+  "size": 32,
+  "hp": 52,
+  "dmg": 11,
+  "speed": 56,
+  "ai": "fighter",
+  "aggro": 150,
+  "reach": 20,
+  "windup": 0.45,
+  "cool": 1.0,
+  "xp": 0,
+  "loot": [
+   [
+    "coin_pouch",
+    1,
+    0.5
+   ],
+   [
+    "dagger",
+    1,
+    0.1
+   ]
+  ],
+  "danger_drop": 0.0,
+  "flee_hp": 0.0,
+  "human": true
+ },
+ "assassin": {
+  "name": "자객",
+  "sheet": "humanoid",
+  "look": {
+   "body": "human",
+   "outfit": "outlaw",
+   "hair": "hood"
+  },
+  "weapon": "w_dagger",
+  "size": 32,
+  "hp": 40,
+  "dmg": 13,
+  "speed": 72,
+  "ai": "fighter",
+  "aggro": 150,
+  "reach": 20,
+  "windup": 0.45,
+  "cool": 1.0,
+  "xp": 0,
+  "loot": [
+   [
+    "coin_pouch",
+    1,
+    0.8
+   ]
+  ],
+  "danger_drop": 0.0,
+  "flee_hp": 0.0,
+  "human": true
+ },
+ "ghoul": {
+  "sheet": "humanoid",
+  "size": 32,
+  "ai": "fighter",
+  "danger_drop": 0.2,
+  "flee_hp": 0.0,
+  "name": "구울",
+  "look": {
+   "body": "ghoul",
+   "outfit": "rags",
+   "hair": ""
+  },
+  "weapon": "",
+  "hp": 48,
+  "dmg": 12,
+  "speed": 76,
+  "aggro": 170,
+  "reach": 18,
+  "windup": 0.32,
+  "cool": 0.8,
+  "xp": 10,
+  "loot": [
+   [
+    "ghoul_marrow",
+    1,
+    0.9
+   ],
+   [
+    "barrow_trinket",
+    1,
+    0.12
+   ]
+  ]
+ },
+ "drowned": {
+  "sheet": "humanoid",
+  "size": 32,
+  "ai": "fighter",
+  "danger_drop": 0.2,
+  "flee_hp": 0.0,
+  "name": "익사한 자",
+  "look": {
+   "body": "drowned",
+   "outfit": "rags",
+   "hair": "long",
+   "hair_color": "black"
+  },
+  "weapon": "",
+  "hp": 62,
+  "dmg": 11,
+  "speed": 46,
+  "aggro": 130,
+  "reach": 20,
+  "windup": 0.6,
+  "cool": 1.3,
+  "xp": 9,
+  "loot": [
+   [
+    "drowned_gill",
+    1,
+    0.9
+   ],
+   [
+    "coin_pouch",
+    1,
+    0.2
+   ]
+  ]
+ },
+ "wight": {
+  "sheet": "humanoid",
+  "size": 32,
+  "ai": "fighter",
+  "danger_drop": 0.8,
+  "flee_hp": 0.0,
+  "name": "고분의 망자",
+  "look": {
+   "body": "wight",
+   "outfit": "chain",
+   "hair": "hood",
+   "hair_color": "black"
+  },
+  "weapon": "w_sword_iron",
+  "hp": 115,
+  "dmg": 17,
+  "speed": 52,
+  "aggro": 150,
+  "reach": 22,
+  "windup": 0.55,
+  "cool": 1.2,
+  "xp": 24,
+  "loot": [
+   [
+    "wight_dust",
+    1,
+    1.0
+   ],
+   [
+    "barrow_trinket",
+    1,
+    0.6
+   ]
+  ]
+ },
+ "mark": {
+  "name": "표적",
+  "sheet": "humanoid",
+  "look": {
+   "body": "human",
+   "outfit": "noble",
+   "hair": "short",
+   "hair_color": "black"
+  },
+  "weapon": "",
+  "size": 32,
+  "hp": 30,
+  "dmg": 3,
+  "speed": 58,
+  "ai": "fighter",
+  "aggro": 0,
+  "reach": 16,
+  "windup": 0.6,
+  "cool": 1.5,
+  "xp": 0,
+  "loot": [
+   [
+    "signet_ring",
+    1,
+    1.0
+   ],
+   [
+    "coin_pouch",
+    1,
+    1.0
+   ]
+  ],
+  "danger_drop": 0.0,
+  "flee_hp": 0.99,
+  "human": true
+ },
+ "bodyguard": {
+  "name": "경호원",
+  "sheet": "humanoid",
+  "look": {
+   "body": "human",
+   "outfit": "leather",
+   "hair": "short",
+   "hair_color": "brown"
+  },
+  "weapon": "w_sword_iron",
+  "size": 32,
+  "hp": 46,
+  "dmg": 10,
+  "speed": 58,
+  "ai": "fighter",
+  "aggro": 150,
+  "reach": 20,
+  "windup": 0.45,
+  "cool": 1.0,
+  "xp": 0,
+  "loot": [
+   [
+    "coin_pouch",
+    1,
+    0.5
+   ]
+  ],
+  "danger_drop": 0.0,
+  "flee_hp": 0.0,
+  "human": true
+ },
+ "giant_crab": {
+  "name": "거대 집게게",
+  "sheet": "mon_crab",
+  "size": 48,
+  "hp": 30,
+  "dmg": 8,
+  "speed": 40,
+  "ai": "lunge",
+  "aggro": 90,
+  "reach": 30,
+  "windup": 0.6,
+  "cool": 1.5,
+  "xp": 5,
+  "loot": [
+   [
+    "crab_shell",
+    1,
+    0.9
+   ],
+   [
+    "crab_meat",
+    1,
+    0.8
+   ]
+  ],
+  "danger_drop": 0.05,
+  "radius": 7.0
+ },
+ "spider": {
+  "name": "숲거미",
+  "sheet": "mon_spider",
+  "size": 48,
+  "hp": 24,
+  "dmg": 9,
+  "speed": 68,
+  "ai": "lunge",
+  "aggro": 140,
+  "reach": 40,
+  "windup": 0.45,
+  "cool": 1.3,
+  "xp": 6,
+  "loot": [
+   [
+    "spider_silk",
+    1,
+    0.8
+   ],
+   [
+    "venom_sac",
+    1,
+    0.4
+   ]
+  ],
+  "danger_drop": 0.1,
+  "pack": true,
+  "radius": 6.0
+ },
+ "bear": {
+  "name": "불곰",
+  "sheet": "mon_bear",
+  "size": 64,
+  "hp": 150,
+  "dmg": 21,
+  "speed": 58,
+  "ai": "charge",
+  "aggro": 90,
+  "reach": 80,
+  "windup": 0.85,
+  "cool": 2.2,
+  "xp": 22,
+  "loot": [
+   [
+    "bear_pelt",
+    1,
+    1.0
+   ],
+   [
+    "bear_claw",
+    2,
+    0.8
+   ],
+   [
+    "meat",
+    3,
+    1.0
+   ]
+  ],
+  "danger_drop": 0.4,
+  "neutral": true,
+  "radius": 11.0
+ },
+ "frost_wolf": {
+  "name": "서리늑대",
+  "sheet": "mon_frost_wolf",
+  "size": 48,
+  "hp": 40,
+  "dmg": 12,
+  "speed": 74,
+  "ai": "lunge",
+  "aggro": 140,
+  "reach": 50,
+  "windup": 0.5,
+  "cool": 1.5,
+  "xp": 9,
+  "loot": [
+   [
+    "frost_pelt",
+    1,
+    0.9
+   ],
+   [
+    "fang",
+    1,
+    1.0
+   ],
+   [
+    "meat",
+    1,
+    0.5
+   ]
+  ],
+  "danger_drop": 0.15,
+  "pack": true,
+  "radius": 7.0
+ },
+ "troll": {
+  "name": "바위 트롤",
+  "sheet": "humanoid",
+  "look": {
+   "body": "troll",
+   "outfit": "rags",
+   "hair": ""
+  },
+  "weapon": "",
+  "scale": 1.7,
+  "size": 64,
+  "hp": 280,
+  "dmg": 26,
+  "speed": 44,
+  "ai": "fighter",
+  "aggro": 130,
+  "reach": 30,
+  "windup": 0.85,
+  "cool": 1.9,
+  "xp": 45,
+  "loot": [
+   [
+    "troll_hide",
+    1,
+    1.0
+   ],
+   [
+    "coin_pouch",
+    1,
+    0.6
+   ],
+   [
+    "gem",
+    1,
+    0.4
+   ]
+  ],
+  "danger_drop": 1.0,
+  "flee_hp": 0.0,
+  "boss": true,
+  "radius": 10.0
+ },
+ "draugr": {
+  "name": "드라우그",
+  "sheet": "humanoid",
+  "look": {
+   "body": "draugr",
+   "outfit": "chain",
+   "hair": "long",
+   "hair_color": "gray"
+  },
+  "weapon": "w_axe",
+  "size": 32,
+  "hp": 70,
+  "dmg": 13,
+  "speed": 50,
+  "ai": "fighter",
+  "aggro": 150,
+  "reach": 22,
+  "windup": 0.55,
+  "cool": 1.2,
+  "xp": 12,
+  "loot": [
+   [
+    "draugr_ring",
+    1,
+    0.55
+   ],
+   [
+    "barrow_trinket",
+    1,
+    0.25
+   ],
+   [
+    "coin_pouch",
+    1,
+    0.2
+   ]
+  ],
+  "danger_drop": 0.3,
+  "flee_hp": 0.0
+ },
+ "draugr_lord": {
+  "name": "까마귀바위의 군주",
+  "sheet": "humanoid",
+  "look": {
+   "body": "draugr",
+   "outfit": "viking",
+   "hair": "long_beard",
+   "hair_color": "white",
+   "hat": "horned_helm"
+  },
+  "weapon": "w_sword_steel",
+  "scale": 1.35,
+  "size": 48,
+  "hp": 420,
+  "dmg": 25,
+  "speed": 56,
+  "ai": "fighter",
+  "aggro": 170,
+  "reach": 26,
+  "windup": 0.5,
+  "cool": 1.1,
+  "xp": 90,
+  "loot": [
+   [
+    "draugr_crown",
+    1,
+    1.0
+   ],
+   [
+    "draugr_ring",
+    2,
+    1.0
+   ],
+   [
+    "gem",
+    2,
+    1.0
+   ]
+  ],
+  "danger_drop": 2.0,
+  "flee_hp": 0.0,
+  "boss": true,
+  "radius": 8.0
+ },
+ "sea_raider": {
+  "name": "바다 약탈자",
+  "sheet": "humanoid",
+  "look": {
+   "body": "human",
+   "outfit": "viking",
+   "hair": "braid",
+   "hair_color": "black",
+   "hat": "bandana"
+  },
+  "weapon": "w_axe",
+  "size": 32,
+  "hp": 50,
+  "dmg": 11,
+  "speed": 60,
+  "ai": "fighter",
+  "aggro": 150,
+  "reach": 21,
+  "windup": 0.45,
+  "cool": 1.0,
+  "xp": 0,
+  "loot": [
+   [
+    "coin_pouch",
+    1,
+    0.7
+   ],
+   [
+    "seax",
+    1,
+    0.15
+   ],
+   [
+    "amber",
+    1,
+    0.3
+   ]
+  ],
+  "danger_drop": 0.0,
+  "flee_hp": 0.15,
+  "human": true
+ }
+}

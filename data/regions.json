@@ -1,0 +1,341 @@
+{
+ "regions": {
+  "runheim": {
+   "name": "룬하임",
+   "kingdom": "runheim",
+   "world": "world",
+   "tone": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "arrive": "pier_gull",
+   "music": "music_town",
+   "blurb": "차가운 북방. 성곽과 침엽수, 의회와 가문."
+  },
+  "vespera": {
+   "name": "베스페라",
+   "kingdom": "vespera",
+   "world": "world_vespera",
+   "tone": [
+    1.07,
+    1.02,
+    0.93
+   ],
+   "arrive": "pier_gull_ves",
+   "music": "music_town",
+   "blurb": "따뜻한 내해. 흰 회벽과 붉은 지붕, 해상 왕실과 조합."
+  },
+  "aurelia": {
+   "name": "아우렐리아",
+   "kingdom": "aurelia",
+   "world": "world_aurelia",
+   "tone": [
+    1.04,
+    1.0,
+    0.92
+   ],
+   "arrive": "border_north",
+   "music": "music_town",
+   "blurb": "대륙의 한가운데. 넓은 밀밭과 큰 강, 옛 제국의 가도."
+  },
+  "sylvaren": {
+   "name": "실바렌",
+   "kingdom": "sylvaren",
+   "world": "world_sylvaren",
+   "tone": [
+    0.9,
+    0.98,
+    1.02
+   ],
+   "arrive": "border_east",
+   "music": "music_town",
+   "blurb": "서쪽의 큰 숲. 은빛 거목 속에 사는 숲의 사람들과 장로회."
+  },
+  "aurelium": {
+   "name": "아우렐리움",
+   "kingdom": "aurelia",
+   "world": "world_aurelium",
+   "tone": [
+    1.02,
+    0.98,
+    0.92
+   ],
+   "arrive": "border_west",
+   "music": "music_town",
+   "blurb": "영원의 도시. 제국의 수도, 비어 있는 옥좌, 원형 경기장과 공중목욕탕."
+  }
+ },
+ "kingdoms": {
+  "runheim": {
+   "name": "룬하임",
+   "guard": "경비대",
+   "court": [
+    "citizens",
+    "council"
+   ],
+   "priest": "신전의 헬가",
+   "temple": "세계수 신전"
+  },
+  "vespera": {
+   "name": "베스페라",
+   "guard": "항만 경비대",
+   "court": [
+    "ves_citizens",
+    "ves_crown"
+   ],
+   "priest": "파도의 성소의 클라라",
+   "temple": "파도의 성소"
+  },
+  "aurelia": {
+   "name": "아우렐리아",
+   "guard": "가도 수비대",
+   "court": [
+    "au_citizens",
+    "au_empire"
+   ],
+   "priest": "태양 사당의 마르셀라",
+   "temple": "태양 사당"
+  },
+  "sylvaren": {
+   "name": "실바렌",
+   "guard": "숲지기",
+   "court": [
+    "syl_folk",
+    "syl_elders"
+   ],
+   "priest": "달샘 성소의 이실",
+   "temple": "달샘 성소"
+  }
+ },
+ "routes": {
+  "saltness_vespera": {
+   "from": "runheim",
+   "to": "vespera",
+   "arrive": "pier_gull_ves",
+   "fee": 40,
+   "hours": 10,
+   "ship": "흰갈매기호",
+   "dest": "베스페라 초승달 항구",
+   "pitch": "남쪽 내해로 가는 장거리 화물선. 흰 돛에 갈매기 문장이 그려져 있다.\n\"베스페라 초승달 항구행! 열 시간 뱃길이오.\""
+  },
+  "vespera_saltness": {
+   "from": "vespera",
+   "to": "runheim",
+   "arrive": "pier_gull",
+   "fee": 40,
+   "hours": 10,
+   "ship": "흰갈매기호",
+   "dest": "룬하임 소금곶 항구",
+   "pitch": "북쪽으로 돌아가는 흰갈매기호. 선원들이 유리와 소금 궤짝을 싣고 있다.\n\"룬하임 소금곶행! 열 시간이면 닿소.\""
+  },
+  "runheim_aurelia_road": {
+   "kind": "road",
+   "from": "runheim",
+   "to": "aurelia",
+   "arrive": "border_north",
+   "fee": 0,
+   "hours": 40,
+   "coach_fee": 18,
+   "coach_hours": 16,
+   "ship": "남행 가도",
+   "dest": "아우렐리아 베르나 나루",
+   "pitch": "이끼 낀 국경 표석. 길은 서쪽 숲을 벗어나 실바렌의 가장자리를 따라 남동쪽으로, 아우렐리아의 밀밭으로 내려간다.\n표석 옆에 역마차 정류 말뚝이 박혀 있다."
+  },
+  "aurelia_runheim_road": {
+   "kind": "road",
+   "from": "aurelia",
+   "to": "runheim",
+   "arrive": "border_west_road",
+   "fee": 0,
+   "hours": 40,
+   "coach_fee": 18,
+   "coach_hours": 16,
+   "ship": "북행 가도",
+   "dest": "룬하임 서쪽 숲길",
+   "pitch": "제국의 이정표. 닳은 글씨로 '북쪽 변경까지 이틀'이라 새겨져 있다. 포플러가 끝나는 곳부터 숲 그늘이 시작된다.\n표석 옆에 역마차 정류 말뚝이 박혀 있다."
+  },
+  "aurelia_vespera_road": {
+   "kind": "road",
+   "from": "aurelia",
+   "to": "vespera",
+   "arrive": "border_north_road",
+   "fee": 0,
+   "hours": 34,
+   "coach_fee": 16,
+   "coach_hours": 14,
+   "ship": "남행 가도",
+   "dest": "베스페라 사이프러스 언덕",
+   "pitch": "제국의 이정표. '내해까지 하루 반'. 길은 밀밭을 지나 올리브 언덕으로 내려간다.\n표석 옆에 역마차 정류 말뚝이 박혀 있다."
+  },
+  "vespera_aurelia_road": {
+   "kind": "road",
+   "from": "vespera",
+   "to": "aurelia",
+   "arrive": "border_south",
+   "fee": 0,
+   "hours": 34,
+   "coach_fee": 16,
+   "coach_hours": 14,
+   "ship": "북행 가도",
+   "dest": "아우렐리아 베르나 나루",
+   "pitch": "사이프러스가 끝나는 곳의 국경 표석. 길은 올리브 언덕을 넘어 아우렐리아의 넓은 들로 올라간다.\n표석 옆에 역마차 정류 말뚝이 박혀 있다."
+  },
+  "runheim_sylvaren_road": {
+   "kind": "road",
+   "from": "runheim",
+   "to": "sylvaren",
+   "arrive": "border_east",
+   "fee": 0,
+   "hours": 30,
+   "coach_fee": 14,
+   "coach_hours": 12,
+   "ship": "서쪽 숲길",
+   "dest": "실바렌 은잎골",
+   "pitch": "이끼 낀 국경 표석. 서쪽으로 갈라지는 좁은 길은 나무가 점점 커지고 빛이 점점 푸르러지는 쪽으로 이어진다.\n숲 사람들의 짐수레가 사흘에 한 번 지나간다. 삯을 내면 태워 준다."
+  },
+  "sylvaren_runheim_road": {
+   "kind": "road",
+   "from": "sylvaren",
+   "to": "runheim",
+   "arrive": "border_west_road",
+   "fee": 0,
+   "hours": 30,
+   "coach_fee": 14,
+   "coach_hours": 12,
+   "ship": "동쪽 숲길",
+   "dest": "룬하임 서쪽 숲길",
+   "pitch": "은빛 거목들이 끝나는 곳의 선돌. 숲 사람의 글씨로 '인간의 성벽까지 하루 남짓'이라 새겨져 있다.\n숲 사람들의 짐수레가 사흘에 한 번 지나간다. 삯을 내면 태워 준다."
+  },
+  "sylvaren_aurelia_road": {
+   "kind": "road",
+   "from": "sylvaren",
+   "to": "aurelia",
+   "arrive": "border_north",
+   "fee": 0,
+   "hours": 30,
+   "coach_fee": 14,
+   "coach_hours": 12,
+   "ship": "남동 숲길",
+   "dest": "아우렐리아 베르나 나루",
+   "pitch": "선돌에 새겨진 밀 이삭 그림. 숲을 벗어나면 끝없는 들이다.\n숲 사람들의 짐수레가 사흘에 한 번 지나간다. 삯을 내면 태워 준다."
+  },
+  "aurelia_sylvaren_road": {
+   "kind": "road",
+   "from": "aurelia",
+   "to": "sylvaren",
+   "arrive": "border_southeast",
+   "fee": 0,
+   "hours": 30,
+   "coach_fee": 14,
+   "coach_hours": 12,
+   "ship": "서쪽 숲길",
+   "dest": "실바렌 은잎골",
+   "pitch": "제국의 이정표 옆에 숲 사람의 선돌이 하나 더 서 있다. 서쪽으로 갈라지는 길은 곧 거목들 사이로 사라진다.\n숲 사람들의 짐수레가 사흘에 한 번 지나간다. 삯을 내면 태워 준다."
+  },
+  "aurelia_aurelium_road": {
+   "kind": "road",
+   "from": "aurelia",
+   "to": "aurelium",
+   "arrive": "border_west",
+   "fee": 0,
+   "hours": 26,
+   "coach_fee": 15,
+   "coach_hours": 10,
+   "ship": "제국 동쪽 가도",
+   "dest": "영원의 도시 아우렐리움",
+   "pitch": "다리 건너 동쪽으로 곧게 뻗은 제국 가도. 이정표마다 '아우렐리움까지 몇 리'가 새겨져 있다. 하루를 걸으면 수도의 성벽이 보인다고 한다.\n표석 옆에 역마차 정류 말뚝이 박혀 있다."
+  },
+  "aurelium_aurelia_road": {
+   "kind": "road",
+   "from": "aurelium",
+   "to": "aurelia",
+   "arrive": "border_east",
+   "fee": 0,
+   "hours": 26,
+   "coach_fee": 15,
+   "coach_hours": 10,
+   "ship": "제국 서쪽 가도",
+   "dest": "아우렐리아 베르나 나루",
+   "pitch": "서문 밖 첫 이정표. 수도의 소음이 등 뒤로 멀어진다. 길은 밀밭을 지나 큰 강의 다리까지 곧게 이어진다.\n표석 옆에 역마차 정류 말뚝이 박혀 있다."
+  },
+  "runheim_aurelium_road": {
+   "kind": "road",
+   "from": "runheim",
+   "to": "aurelium",
+   "arrive": "border_coach",
+   "fee": 0,
+   "hours": 66,
+   "coach_fee": 34,
+   "coach_hours": 26,
+   "ship": "제국 역마차 — 수도 직행",
+   "dest": "영원의 도시 아우렐리움",
+   "pitch": "제국 우편 역마차의 정류 말뚝. 마부가 외친다. \"아우렐리움 직행! 베르나 나루에서 말만 갈고 곧장 수도로 가오. 하루 하고 반나절!\""
+  },
+  "aurelium_runheim_road": {
+   "kind": "road",
+   "from": "aurelium",
+   "to": "runheim",
+   "arrive": "border_west_road",
+   "fee": 0,
+   "hours": 66,
+   "coach_fee": 34,
+   "coach_hours": 26,
+   "ship": "제국 역마차 — 북방행",
+   "dest": "룬하임 서쪽 숲길",
+   "pitch": "서문 역마차 정류장. 북방행 마차는 털가죽을 두른 마부가 몬다. \"룬하임 국경까지, 하루 하고 반나절.\""
+  },
+  "vespera_aurelium_road": {
+   "kind": "road",
+   "from": "vespera",
+   "to": "aurelium",
+   "arrive": "border_coach",
+   "fee": 0,
+   "hours": 60,
+   "coach_fee": 30,
+   "coach_hours": 24,
+   "ship": "제국 역마차 — 수도 직행",
+   "dest": "영원의 도시 아우렐리움",
+   "pitch": "올리브 언덕을 넘어 들판을 가로지르는 제국 우편 마차. \"아우렐리움 직행이오, 하루면 성벽이 보이오!\""
+  },
+  "aurelium_vespera_road": {
+   "kind": "road",
+   "from": "aurelium",
+   "to": "vespera",
+   "arrive": "border_north_road",
+   "fee": 0,
+   "hours": 60,
+   "coach_fee": 30,
+   "coach_hours": 24,
+   "ship": "제국 역마차 — 내해행",
+   "dest": "베스페라 사이프러스 언덕",
+   "pitch": "서문 역마차 정류장. 내해행 마차 지붕에 소금 궤짝이 묶여 있다. \"베스페라까지 하루요.\""
+  },
+  "sylvaren_aurelium_road": {
+   "kind": "road",
+   "from": "sylvaren",
+   "to": "aurelium",
+   "arrive": "border_coach",
+   "fee": 0,
+   "hours": 56,
+   "coach_fee": 28,
+   "coach_hours": 22,
+   "ship": "제국 역마차 — 수도 직행",
+   "dest": "영원의 도시 아우렐리움",
+   "pitch": "숲 가장자리에서 기다리는 제국 우편 마차. 숲 사람들은 타지 않는다. \"수도 직행, 하루 남짓!\""
+  },
+  "aurelium_sylvaren_road": {
+   "kind": "road",
+   "from": "aurelium",
+   "to": "sylvaren",
+   "arrive": "border_southeast",
+   "fee": 0,
+   "hours": 56,
+   "coach_fee": 28,
+   "coach_hours": 22,
+   "ship": "제국 역마차 — 서쪽 숲행",
+   "dest": "실바렌 은잎골",
+   "pitch": "서문 역마차 정류장. 숲으로 가는 마차는 드물다. \"은잎골 어귀까지, 하루 남짓.\""
+  }
+ }
+}

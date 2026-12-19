@@ -1,0 +1,269 @@
+{
+ "fps": 30,
+ "frames": "/private/tmp/claude-501/-Users-me-Documents/f4dc0308-30f0-4118-a1bd-2fe54a5d6185/scratchpad/jf",
+ "ext": "jpg",
+ "game_wav": "/private/tmp/claude-501/-Users-me-Documents/f4dc0308-30f0-4118-a1bd-2fe54a5d6185/scratchpad/jf/f.wav",
+ "music": "~/Documents/AgeOfTheNameless/assets/audio/music_title.wav",
+ "music_vol": 0.6,
+ "game_vol": 0.5,
+ "fade": 0.4,
+ "w": 1920,
+ "h": 1080,
+ "mbps": 1.0,
+ "layout": "wide",
+ "out": "~/Documents/AgeOfTheNameless/export/promo/무명인의시대_컨셉트레일러.mp4",
+ "clips": [
+  {
+   "kind": "image",
+   "path": "~/Documents/AMF 게임즈 성문형 A 픽셀 로고.png",
+   "dur": 3.2,
+   "fit": "contain",
+   "zoom": [
+    0.96,
+    1.0
+   ],
+   "bg": "#120d1c"
+  },
+  {
+   "kind": "card",
+   "dur": 2.6,
+   "lines": [
+    {
+     "t": "이마에 룬이 스며들지 않은 아이들.",
+     "size": 66,
+     "col": "#e8d8b0",
+     "bold": true
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/showcase/s01_city_gate_dusk.png",
+   "dur": 3.4,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ]
+  },
+  {
+   "kind": "card",
+   "dur": 2.6,
+   "lines": [
+    {
+     "t": "사람들은 그들을",
+     "size": 55,
+     "col": "#e8d8b0",
+     "bold": true
+    },
+    {
+     "t": "무명인이라 불렀다.",
+     "size": 77,
+     "col": "#e8c878",
+     "bold": true
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "a": 420,
+   "b": 684
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/showcase/s07_castle_ward.png",
+   "dur": 3.0,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ]
+  },
+  {
+   "kind": "card",
+   "dur": 2.6,
+   "lines": [
+    {
+     "t": "하늘에 보랏빛 꼬리가 다시 걸린 해,",
+     "size": 60,
+     "col": "#e8d8b0",
+     "bold": true
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/showcase/s09_dark_forest_wolves.png",
+   "dur": 2.6,
+   "fit": "still",
+   "zoom": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/showcase/s02_graveyard_dead.png",
+   "dur": 2.6,
+   "fit": "still",
+   "zoom": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/showcase/s05_slums_storm.png",
+   "dur": 2.4,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ]
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/showcase/s03_revolt_square.png",
+   "dur": 2.6,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ]
+  },
+  {
+   "kind": "card",
+   "dur": 2.6,
+   "lines": [
+    {
+     "t": "이름 없는 자의 길이 시작된다.",
+     "size": 66,
+     "col": "#e8c878",
+     "bold": true
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/horse/758_gallop_a.png",
+   "dur": 2.6,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ]
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/vespera/303_ves_quay.png",
+   "dur": 2.6,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ]
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/sylvaren/502_syl_glade.png",
+   "dur": 2.6,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ]
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/capital/711_au_c_gate.png",
+   "dur": 2.6,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ]
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/capital/713_au_forum.png",
+   "dur": 2.6,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ]
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/capital/717_au_c_arena_front.png",
+   "dur": 2.6,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ]
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/showcase/s08_winter_market.png",
+   "dur": 2.6,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ]
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/무명인의 시대, 황혼의 성채.png",
+   "dur": 4.5,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "kind": "card",
+   "dur": 5.0,
+   "lines": [
+    {
+     "t": "무명인의 시대",
+     "size": 110,
+     "col": "#e8c878",
+     "bold": true
+    },
+    {
+     "t": "AGE OF THE NAMELESS",
+     "size": 44,
+     "col": "#b8ad98",
+     "bold": false
+    },
+    {
+     "t": " ",
+     "size": 22,
+     "col": "#e8d8b0",
+     "bold": true
+    },
+    {
+     "t": "2027년 1월 출시",
+     "size": 66,
+     "col": "#f0e2bc",
+     "bold": true
+    },
+    {
+     "t": " ",
+     "size": 22,
+     "col": "#e8d8b0",
+     "bold": true
+    },
+    {
+     "t": "AMF GAMES",
+     "size": 44,
+     "col": "#e8c878",
+     "bold": true
+    }
+   ]
+  }
+ ],
+ "hevc": false
+}

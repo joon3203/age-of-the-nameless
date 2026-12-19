@@ -1,0 +1,52 @@
+{
+ "falls_allowed": 3,
+ "start_age": 20,
+ "heir_age": 18,
+ "inheritance_tax": 0.2,
+ "aging": {
+  "human": 0.5,
+  "dwarf": 0.35,
+  "elf": 0.12
+ },
+ "elder_age": {
+  "human": 55,
+  "dwarf": 85,
+  "elf": 260
+ },
+ "lifespan": {
+  "human": 75,
+  "dwarf": 115,
+  "elf": 330
+ },
+ "elder_hp_mul": 0.85,
+ "carry": {
+  "relation": 0.5,
+  "faction": 0.5,
+  "fame": 0.3,
+  "infamy": 0.3
+ },
+ "edu_per_stat": 5,
+ "edu_stat_cap": 4,
+ "career_level": 10,
+ "career_prof": {
+  "sword": "hunter",
+  "letters": "scholar",
+  "magic": "mage",
+  "faith": "priest",
+  "soil": "farmer",
+  "rogue": "thief",
+  "trade": "",
+  "none": ""
+ },
+ "final_causes": [
+  "갈증으로 쓰러졌다",
+  "굶주림으로 쓰러졌다",
+  "노환",
+  "반역죄로 처형되었다"
+ ],
+ "personal_facts": [
+  "married",
+  "patron",
+  "parent"
+ ]
+}

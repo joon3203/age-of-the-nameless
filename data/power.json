@@ -1,0 +1,49 @@
+{
+ "start_ruler": {"name": "늙은 시장 군데르", "npc": "", "title": "시장"},
+ "start_unrest": 15,
+ "regimes": {
+  "republic": {"name": "공화정", "title": "시장", "elections": true, "tax": 0.10, "tax_max": 0.15, "unrest_base": -0.3, "defense": 0,
+   "desc": "의회와 선거가 도시를 다스린다. 세율 상한이 낮고 민심이 쉽게 안정된다."},
+  "monarchy": {"name": "왕정", "title": "국왕", "elections": false, "tax": 0.12, "tax_max": 0.30, "unrest_base": 0.4, "defense": 5,
+   "desc": "선거가 없다. 군주가 세율을 마음대로 정하고, 귀족과 경비대가 우대받는다."},
+  "junta": {"name": "군정", "title": "통령", "elections": false, "tax": 0.12, "tax_max": 0.25, "unrest_base": 0.8, "defense": 15,
+   "desc": "칼로 세운 정권. 방어는 강하지만 시민의 불만이 매일 쌓인다. 경비대 급료가 오른다."},
+  "commune": {"name": "민회정", "title": "민회 의장", "elections": true, "tax": 0.08, "tax_max": 0.12, "unrest_base": -0.8, "defense": -5,
+   "desc": "반란으로 선 시민 평의회. 세금이 낮고 민심이 좋지만, 상인과 귀족은 손해를 보고 방어가 약하다."},
+  "occupied": {"name": "점령 통치", "title": "총독", "elections": false, "tax": 0.20, "tax_max": 0.30, "unrest_base": 2.0, "defense": 0,
+   "desc": "발타르 왕국의 총독이 다스린다. 무거운 세금, 매일 쌓이는 원한."}
+ },
+ "regime_change": {
+  "monarchy": {"from": ["republic", "junta"], "rep": {"guards": 30, "council": 25}, "unrest": 15, "faction": {"citizens": -10, "council": 5, "guards": 5}},
+  "republic": {"from": ["monarchy", "junta", "commune"], "rep": {"citizens": 25}, "unrest": -10, "faction": {"citizens": 6, "council": 6}},
+  "commune": {"from": ["republic"], "rep": {"citizens": 45}, "unrest": -12, "faction": {"citizens": 8, "council": -12}}
+ },
+ "tax_choices": [0.05, 0.08, 0.10, 0.12, 0.15, 0.20, 0.30],
+ "rich_gold": 800,
+ "relief_per_point": 200,
+ "merchant_tax_pass": 0.8,
+ "ruler_stipend": 80,
+ "ruler_stipend_tax": 500,
+ "unrest_tax_mul": 40,
+ "unrest_terror_daily": 2.5,
+ "unrest_warn": 50,
+ "unrest_cell": 70,
+ "unrest_revolt": 85,
+ "rebel_leader": "hakon",
+ "relief_cost": 100,
+ "peerage": [
+  {"name": "기사", "req": {"soldier_rank": 2, "arrests": 6, "guards": 35}, "fee": 50, "pay": 20, "fame": 5},
+  {"name": "기사단장", "req": {"soldier_rank": 3, "battles_won": 1, "guards": 55}, "fee": 0, "pay": 40, "fame": 8},
+  {"name": "원수", "req": {"soldier_rank": 4, "battles_won": 3, "guards": 75}, "fee": 0, "pay": 70, "fame": 14}
+ ],
+ "conspirators": ["bern", "guard1", "guard2", "bjarke"],
+ "conspire_join_trust": 25,
+ "conspire_report_trust": 10,
+ "coup_need": 2,
+ "invasion": {"kingdom": "발타르 왕국", "first_day": 35, "every": 30, "warn_days": 3, "hour": 6, "end_hour": 18,
+   "base_units": 5, "units_per": 2, "max_units": 10, "attack_base": 40, "attack_per": 12, "defense_base": 55,
+   "governor": "발타르 총독 오르반"},
+ "battle": {"kill_value": 7, "guards_mul": 0.3, "unrest_div": 5, "peerage_bonus": 5, "hours": 4},
+ "assassin": {"threat_min": 35, "cooldown": 5, "hour_from": 21},
+ "excommunication": {"cooldown": 10, "kill_margin": 50, "excommunicate_margin": 25, "ruler_defense": 40, "member_defense": 20}
+}

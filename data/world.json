@@ -1,0 +1,5550 @@
+{
+ "size": [
+  330,
+  420
+ ],
+ "seed": 4242,
+ "town": {
+  "center": [
+   152,
+   138
+  ],
+  "radii": [
+   56,
+   40
+  ]
+ },
+ "plaza": [
+  141.0,
+  121.0,
+  24,
+  18
+ ],
+ "roads": [
+  {
+   "pts": [
+    [
+     10,
+     130
+    ],
+    [
+     90,
+     128
+    ],
+    [
+     102,
+     123.5
+    ],
+    [
+     198,
+     123.5
+    ],
+    [
+     202,
+     128
+    ],
+    [
+     206,
+     129
+    ],
+    [
+     230,
+     122
+    ],
+    [
+     259,
+     118
+    ]
+   ],
+   "w": 1.7
+  },
+  {
+   "pts": [
+    [
+     100,
+     139.5
+    ],
+    [
+     200,
+     139.5
+    ]
+   ],
+   "w": 1.3
+  },
+  {
+   "pts": [
+    [
+     116,
+     154.5
+    ],
+    [
+     196,
+     154.5
+    ]
+   ],
+   "w": 1.3
+  },
+  {
+   "pts": [
+    [
+     144,
+     122
+    ],
+    [
+     144,
+     34
+    ],
+    [
+     146,
+     18
+    ],
+    [
+     140,
+     4
+    ]
+   ],
+   "w": 1.5
+  },
+  {
+   "pts": [
+    [
+     152,
+     124
+    ],
+    [
+     152,
+     192
+    ]
+   ],
+   "w": 1.6
+  },
+  {
+   "pts": [
+    [
+     198,
+     123
+    ],
+    [
+     198,
+     155
+    ]
+   ],
+   "w": 1.1
+  },
+  {
+   "pts": [
+    [
+     102,
+     124
+    ],
+    [
+     102,
+     140
+    ],
+    [
+     116,
+     154.5
+    ]
+   ],
+   "w": 1.1
+  },
+  {
+   "pts": [
+    [
+     120,
+     155
+    ],
+    [
+     112,
+     162
+    ],
+    [
+     108,
+     166
+    ]
+   ],
+   "w": 1.2
+  },
+  {
+   "pts": [
+    [
+     196,
+     154.5
+    ],
+    [
+     194,
+     162
+    ],
+    [
+     193,
+     171
+    ],
+    [
+     196,
+     171
+    ]
+   ],
+   "w": 1.1
+  },
+  {
+   "pts": [
+    [
+     144,
+     60
+    ],
+    [
+     144,
+     104
+    ]
+   ],
+   "w": 1.6
+  },
+  {
+   "pts": [
+    [
+     46,
+     102
+    ],
+    [
+     200,
+     102
+    ]
+   ],
+   "w": 1.4
+  },
+  {
+   "pts": [
+    [
+     52,
+     87
+    ],
+    [
+     138,
+     87
+    ]
+   ],
+   "w": 1.2
+  },
+  {
+   "pts": [
+    [
+     150,
+     96
+    ],
+    [
+     192,
+     96
+    ]
+   ],
+   "w": 1.2
+  },
+  {
+   "pts": [
+    [
+     172,
+     96
+    ],
+    [
+     172,
+     93
+    ]
+   ],
+   "w": 1.4
+  },
+  {
+   "pts": [
+    [
+     40,
+     130
+    ],
+    [
+     102,
+     124
+    ]
+   ],
+   "w": 1.6
+  },
+  {
+   "pts": [
+    [
+     70,
+     104
+    ],
+    [
+     70,
+     186
+    ]
+   ],
+   "w": 1.2
+  },
+  {
+   "pts": [
+    [
+     42,
+     116
+    ],
+    [
+     98,
+     116
+    ]
+   ],
+   "w": 1.1
+  },
+  {
+   "pts": [
+    [
+     42,
+     142
+    ],
+    [
+     96,
+     142
+    ]
+   ],
+   "w": 1.1
+  },
+  {
+   "pts": [
+    [
+     42,
+     162
+    ],
+    [
+     82,
+     162
+    ]
+   ],
+   "w": 1.0
+  },
+  {
+   "pts": [
+    [
+     152,
+     188
+    ],
+    [
+     152,
+     246
+    ]
+   ],
+   "w": 1.4
+  },
+  {
+   "pts": [
+    [
+     152,
+     214
+    ],
+    [
+     176,
+     220
+    ]
+   ],
+   "w": 1.0
+  },
+  {
+   "pts": [
+    [
+     259,
+     118
+    ],
+    [
+     292,
+     104
+    ],
+    [
+     300,
+     80
+    ]
+   ],
+   "w": 1.2
+  },
+  {
+   "pts": [
+    [
+     24,
+     56
+    ],
+    [
+     22,
+     70
+    ],
+    [
+     26,
+     92
+    ],
+    [
+     20,
+     112
+    ],
+    [
+     18,
+     129
+    ]
+   ],
+   "w": 1.0
+  },
+  {
+   "pts": [
+    [
+     136,
+     43.5
+    ],
+    [
+     144,
+     43.5
+    ]
+   ],
+   "w": 1.4
+  },
+  {
+   "pts": [
+    [
+     152,
+     246
+    ],
+    [
+     152,
+     266
+    ]
+   ],
+   "w": 1.4
+  },
+  {
+   "pts": [
+    [
+     120,
+     268
+    ],
+    [
+     196,
+     268
+    ]
+   ],
+   "w": 1.3
+  },
+  {
+   "pts": [
+    [
+     10,
+     130
+    ],
+    [
+     2,
+     130
+    ]
+   ],
+   "w": 1.5
+  },
+  {
+   "pts": [
+    [
+     110,
+     312
+    ],
+    [
+     110,
+     334
+    ]
+   ],
+   "w": 1.4
+  },
+  {
+   "pts": [
+    [
+     80,
+     330
+    ],
+    [
+     140,
+     330
+    ]
+   ],
+   "w": 1.1
+  },
+  {
+   "pts": [
+    [
+     110,
+     336
+    ],
+    [
+     96,
+     346
+    ],
+    [
+     70,
+     350
+    ],
+    [
+     60,
+     353
+    ]
+   ],
+   "w": 1.0
+  },
+  {
+   "pts": [
+    [
+     140,
+     330
+    ],
+    [
+     172,
+     342
+    ]
+   ],
+   "w": 1.0
+  },
+  {
+   "pts": [
+    [
+     192,
+     342
+    ],
+    [
+     214,
+     336
+    ],
+    [
+     232,
+     330
+    ],
+    [
+     262,
+     336
+    ],
+    [
+     262,
+     372
+    ]
+   ],
+   "w": 1.0
+  }
+ ],
+ "cobble_bounds": [
+  40,
+  66,
+  166,
+  122
+ ],
+ "river": {
+  "pts": [
+   [
+    210,
+    -3
+   ],
+   [
+    206,
+    24
+   ],
+   [
+    212,
+    49
+   ],
+   [
+    205,
+    112
+   ],
+   [
+    206,
+    129
+   ],
+   [
+    210,
+    146
+   ],
+   [
+    201,
+    169
+   ],
+   [
+    206,
+    281
+   ]
+  ],
+  "w": 3.3,
+  "bank": 5.2
+ },
+ "ponds": [
+  [
+   90,
+   160,
+   5.5
+  ]
+ ],
+ "bridges": [
+  {
+   "x": 200.0,
+   "y": 128.0,
+   "w": 13,
+   "h": 3
+  },
+  {
+   "x": 196.0,
+   "y": 170.0,
+   "w": 6,
+   "h": 2
+  },
+  {
+   "x": 150,
+   "y": 270,
+   "w": 3,
+   "h": 12
+  },
+  {
+   "x": 170,
+   "y": 270,
+   "w": 2,
+   "h": 7
+  },
+  {
+   "x": 132,
+   "y": 270,
+   "w": 2,
+   "h": 6
+  },
+  {
+   "x": 108,
+   "y": 302,
+   "w": 3,
+   "h": 12
+  },
+  {
+   "x": 170,
+   "y": 341,
+   "w": 22,
+   "h": 2
+  },
+  {
+   "x": 261,
+   "y": 373,
+   "w": 2,
+   "h": 16
+  }
+ ],
+ "farm": [
+  [
+   98.0,
+   170.0,
+   20,
+   12
+  ]
+ ],
+ "forest": {
+  "clear_road": 3,
+  "town_margin": 6,
+  "dark_from_x": 214
+ },
+ "buildings": [
+  {
+   "id": "mage",
+   "sprite": "mage_school",
+   "x": 120,
+   "y": 120,
+   "interior": "mage",
+   "name": "마법학교"
+  },
+  {
+   "id": "house6",
+   "sprite": "house6",
+   "x": 130,
+   "y": 120,
+   "interior": "",
+   "name": "레기나의 저택"
+  },
+  {
+   "id": "jail",
+   "sprite": "jail",
+   "x": 138,
+   "y": 120,
+   "interior": "jail",
+   "name": "경비대 초소"
+  },
+  {
+   "id": "townhall",
+   "sprite": "townhall",
+   "x": 152,
+   "y": 120,
+   "interior": "townhall",
+   "name": "시청"
+  },
+  {
+   "id": "parliament",
+   "sprite": "parliament",
+   "x": 169,
+   "y": 120,
+   "interior": "parliament",
+   "name": "룬하임 의사당"
+  },
+  {
+   "id": "library",
+   "sprite": "library",
+   "x": 184,
+   "y": 120,
+   "interior": "library",
+   "name": "공공 도서관"
+  },
+  {
+   "id": "house7",
+   "sprite": "house7",
+   "x": 193,
+   "y": 120,
+   "interior": "",
+   "name": "강변 집"
+  },
+  {
+   "id": "house8",
+   "sprite": "house8",
+   "x": 107,
+   "y": 138,
+   "interior": "",
+   "name": "목수의 집"
+  },
+  {
+   "id": "inn",
+   "sprite": "inn",
+   "x": 119,
+   "y": 138,
+   "interior": "inn",
+   "name": "붉은 사슴 여관"
+  },
+  {
+   "id": "house1",
+   "sprite": "house1",
+   "x": 130,
+   "y": 138,
+   "interior": "",
+   "name": "하랄드의 집"
+  },
+  {
+   "id": "house2",
+   "sprite": "house2",
+   "x": 137,
+   "y": 138,
+   "interior": "",
+   "name": "솔베이그의 집"
+  },
+  {
+   "id": "shop",
+   "sprite": "shop",
+   "x": 168,
+   "y": 138,
+   "interior": "shop",
+   "name": "잡화점"
+  },
+  {
+   "id": "smithy",
+   "sprite": "smithy",
+   "x": 178,
+   "y": 138,
+   "interior": "smithy",
+   "name": "대장간"
+  },
+  {
+   "id": "house3",
+   "sprite": "house3",
+   "x": 187,
+   "y": 138,
+   "interior": "",
+   "name": "학자의 집"
+  },
+  {
+   "id": "house9",
+   "sprite": "house4",
+   "x": 194,
+   "y": 138,
+   "interior": "",
+   "name": "어부의 집"
+  },
+  {
+   "id": "house4",
+   "sprite": "house4",
+   "x": 123,
+   "y": 153,
+   "interior": "",
+   "name": "브룬의 집"
+  },
+  {
+   "id": "guild",
+   "sprite": "guild",
+   "x": 133,
+   "y": 153,
+   "interior": "guild",
+   "name": "헌터 길드"
+  },
+  {
+   "id": "house5",
+   "sprite": "house5",
+   "x": 144,
+   "y": 153,
+   "interior": "",
+   "name": "헌터 숙소"
+  },
+  {
+   "id": "temple",
+   "sprite": "temple",
+   "x": 160,
+   "y": 153,
+   "interior": "temple",
+   "name": "신전"
+  },
+  {
+   "id": "house10",
+   "sprite": "house2",
+   "x": 170,
+   "y": 153,
+   "interior": "",
+   "name": "과부의 집"
+  },
+  {
+   "id": "house11",
+   "sprite": "house8",
+   "x": 178,
+   "y": 153,
+   "interior": "",
+   "name": "상인 조합"
+  },
+  {
+   "id": "house_player",
+   "sprite": "house_player",
+   "x": 187,
+   "y": 153,
+   "interior": "house_player",
+   "name": "매물: 변두리 초가집",
+   "buyable": true
+  },
+  {
+   "id": "farmhouse",
+   "sprite": "farmhouse",
+   "x": 106,
+   "y": 167,
+   "interior": "",
+   "name": "게이르의 농가"
+  },
+  {
+   "id": "dock_house",
+   "sprite": "house7",
+   "x": 190,
+   "y": 168,
+   "interior": "",
+   "name": "물레목 어부집"
+  },
+  {
+   "id": "dock_shed",
+   "sprite": "house4",
+   "x": 184,
+   "y": 175,
+   "interior": "",
+   "name": "그물 창고"
+  },
+  {
+   "id": "keep",
+   "sprite": "keep",
+   "x": 172,
+   "y": 92,
+   "interior": "",
+   "name": "룬하임 성채"
+  },
+  {
+   "id": "barracks_e",
+   "sprite": "barracks",
+   "x": 191,
+   "y": 92,
+   "interior": "",
+   "name": "동쪽 병영"
+  },
+  {
+   "id": "barracks_w",
+   "sprite": "barracks",
+   "x": 156,
+   "y": 82,
+   "interior": "",
+   "name": "서쪽 병영"
+  },
+  {
+   "id": "manor_0",
+   "sprite": "manor",
+   "x": 60,
+   "y": 84,
+   "interior": "",
+   "name": "얼음매 가문 저택"
+  },
+  {
+   "id": "manor_1",
+   "sprite": "manor",
+   "x": 78,
+   "y": 84,
+   "interior": "",
+   "name": "붉은참나무 가문 저택",
+   "sale": {
+    "price": 2400,
+    "tier": "귀족 저택",
+    "comfort": 6,
+    "tax": 5.0,
+    "fame": 8
+   }
+  },
+  {
+   "id": "manor_2",
+   "sprite": "manor",
+   "x": 96,
+   "y": 84,
+   "interior": "",
+   "name": "세 갈까마귀 저택"
+  },
+  {
+   "id": "manor_3",
+   "sprite": "manor",
+   "x": 116,
+   "y": 84,
+   "interior": "",
+   "name": "은사슬 가문 저택",
+   "sale": {
+    "price": 2800,
+    "tier": "귀족 저택",
+    "comfort": 6,
+    "tax": 5.0,
+    "fame": 8
+   }
+  },
+  {
+   "id": "th_n0",
+   "sprite": "townhouse_a",
+   "x": 48,
+   "y": 99,
+   "interior": "",
+   "name": "연립주택"
+  },
+  {
+   "id": "th_n1",
+   "sprite": "townhouse_b",
+   "x": 54,
+   "y": 99,
+   "interior": "",
+   "name": "연립주택"
+  },
+  {
+   "id": "th_n2",
+   "sprite": "townhouse_c",
+   "x": 61,
+   "y": 99,
+   "interior": "",
+   "name": "연립주택"
+  },
+  {
+   "id": "th_n3",
+   "sprite": "townhouse_d",
+   "x": 67,
+   "y": 99,
+   "interior": "",
+   "name": "연립주택",
+   "sale": {
+    "price": 340,
+    "tier": "연립주택",
+    "comfort": 2,
+    "tax": 1.6,
+    "fame": 2
+   }
+  },
+  {
+   "id": "th_n4",
+   "sprite": "townhouse_e",
+   "x": 74,
+   "y": 99,
+   "interior": "",
+   "name": "연립주택"
+  },
+  {
+   "id": "th_n5",
+   "sprite": "townhouse_f",
+   "x": 81,
+   "y": 99,
+   "interior": "",
+   "name": "연립주택"
+  },
+  {
+   "id": "th_n6",
+   "sprite": "townhouse_a",
+   "x": 87,
+   "y": 99,
+   "interior": "",
+   "name": "연립주택"
+  },
+  {
+   "id": "th_n7",
+   "sprite": "townhouse_b",
+   "x": 93,
+   "y": 99,
+   "interior": "",
+   "name": "연립주택"
+  },
+  {
+   "id": "th_n8",
+   "sprite": "townhouse_c",
+   "x": 100,
+   "y": 99,
+   "interior": "",
+   "name": "연립주택",
+   "sale": {
+    "price": 340,
+    "tier": "연립주택",
+    "comfort": 2,
+    "tax": 1.6,
+    "fame": 2
+   }
+  },
+  {
+   "id": "th_n9",
+   "sprite": "townhouse_d",
+   "x": 106,
+   "y": 99,
+   "interior": "",
+   "name": "연립주택"
+  },
+  {
+   "id": "th_n10",
+   "sprite": "townhouse_e",
+   "x": 113,
+   "y": 99,
+   "interior": "",
+   "name": "연립주택"
+  },
+  {
+   "id": "th_n11",
+   "sprite": "townhouse_f",
+   "x": 120,
+   "y": 99,
+   "interior": "",
+   "name": "연립주택"
+  },
+  {
+   "id": "th_n12",
+   "sprite": "townhouse_a",
+   "x": 126,
+   "y": 99,
+   "interior": "",
+   "name": "연립주택",
+   "sale": {
+    "price": 340,
+    "tier": "연립주택",
+    "comfort": 2,
+    "tax": 1.6,
+    "fame": 2
+   }
+  },
+  {
+   "id": "th_n13",
+   "sprite": "townhouse_b",
+   "x": 132,
+   "y": 99,
+   "interior": "",
+   "name": "연립주택"
+  },
+  {
+   "id": "th_w1_0",
+   "sprite": "townhouse_c",
+   "x": 46,
+   "y": 114,
+   "interior": "",
+   "name": "연립주택"
+  },
+  {
+   "id": "th_w1_1",
+   "sprite": "townhouse_d",
+   "x": 53,
+   "y": 114,
+   "interior": "",
+   "name": "연립주택"
+  },
+  {
+   "id": "th_w1_2",
+   "sprite": "townhouse_e",
+   "x": 60,
+   "y": 114,
+   "interior": "",
+   "name": "연립주택"
+  },
+  {
+   "id": "th_w1_5",
+   "sprite": "townhouse_b",
+   "x": 81,
+   "y": 114,
+   "interior": "",
+   "name": "연립주택"
+  },
+  {
+   "id": "th_w1_6",
+   "sprite": "townhouse_c",
+   "x": 88,
+   "y": 114,
+   "interior": "",
+   "name": "연립주택",
+   "sale": {
+    "price": 300,
+    "tier": "연립주택",
+    "comfort": 2,
+    "tax": 1.6,
+    "fame": 2
+   }
+  },
+  {
+   "id": "th_w1_7",
+   "sprite": "townhouse_d",
+   "x": 95,
+   "y": 114,
+   "interior": "",
+   "name": "연립주택"
+  },
+  {
+   "id": "th_w2_0",
+   "sprite": "townhouse_e",
+   "x": 76,
+   "y": 127,
+   "interior": "",
+   "name": "연립주택",
+   "sale": {
+    "price": 300,
+    "tier": "연립주택",
+    "comfort": 2,
+    "tax": 1.6,
+    "fame": 2
+   }
+  },
+  {
+   "id": "th_w2_1",
+   "sprite": "townhouse_f",
+   "x": 83,
+   "y": 127,
+   "interior": "",
+   "name": "연립주택",
+   "sale": {
+    "price": 300,
+    "tier": "연립주택",
+    "comfort": 2,
+    "tax": 1.6,
+    "fame": 2
+   }
+  },
+  {
+   "id": "th_w2_2",
+   "sprite": "townhouse_a",
+   "x": 90,
+   "y": 127,
+   "interior": "",
+   "name": "연립주택",
+   "sale": {
+    "price": 300,
+    "tier": "연립주택",
+    "comfort": 2,
+    "tax": 1.6,
+    "fame": 2
+   }
+  },
+  {
+   "id": "th_w2_3",
+   "sprite": "townhouse_b",
+   "x": 97,
+   "y": 127,
+   "interior": "",
+   "name": "연립주택",
+   "sale": {
+    "price": 300,
+    "tier": "연립주택",
+    "comfort": 2,
+    "tax": 1.6,
+    "fame": 2
+   }
+  },
+  {
+   "id": "tavern_crow",
+   "sprite": "tavern_crow",
+   "x": 58,
+   "y": 140,
+   "interior": "",
+   "name": "검은 까마귀 선술집"
+  },
+  {
+   "id": "warehouse_w",
+   "sprite": "warehouse",
+   "x": 84,
+   "y": 140,
+   "interior": "",
+   "name": "토르발 방직 공방"
+  },
+  {
+   "id": "shack_0",
+   "sprite": "shack_a",
+   "x": 46,
+   "y": 152,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_1",
+   "sprite": "shack_b",
+   "x": 52,
+   "y": 152,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_2",
+   "sprite": "shack_c",
+   "x": 57,
+   "y": 152,
+   "interior": "",
+   "name": "판잣집",
+   "sale": {
+    "price": 70,
+    "tier": "빈민가 판잣집",
+    "comfort": -3,
+    "tax": 0.4,
+    "fame": 0
+   }
+  },
+  {
+   "id": "shack_3",
+   "sprite": "shack_a",
+   "x": 63,
+   "y": 152,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_4",
+   "sprite": "shack_b",
+   "x": 74,
+   "y": 152,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_5",
+   "sprite": "shack_c",
+   "x": 79,
+   "y": 152,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_6",
+   "sprite": "shack_a",
+   "x": 45,
+   "y": 160,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_7",
+   "sprite": "shack_b",
+   "x": 52,
+   "y": 160,
+   "interior": "",
+   "name": "판잣집",
+   "sale": {
+    "price": 70,
+    "tier": "빈민가 판잣집",
+    "comfort": -3,
+    "tax": 0.4,
+    "fame": 0
+   }
+  },
+  {
+   "id": "shack_8",
+   "sprite": "shack_c",
+   "x": 57,
+   "y": 160,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_9",
+   "sprite": "shack_a",
+   "x": 63,
+   "y": 160,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_10",
+   "sprite": "shack_b",
+   "x": 74,
+   "y": 160,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_11",
+   "sprite": "shack_c",
+   "x": 79,
+   "y": 160,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_12",
+   "sprite": "shack_a",
+   "x": 46,
+   "y": 170,
+   "interior": "",
+   "name": "판잣집",
+   "sale": {
+    "price": 70,
+    "tier": "빈민가 판잣집",
+    "comfort": -3,
+    "tax": 0.4,
+    "fame": 0
+   }
+  },
+  {
+   "id": "shack_13",
+   "sprite": "shack_b",
+   "x": 51,
+   "y": 170,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_14",
+   "sprite": "shack_c",
+   "x": 56,
+   "y": 170,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_15",
+   "sprite": "shack_a",
+   "x": 61,
+   "y": 170,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_16",
+   "sprite": "shack_b",
+   "x": 74,
+   "y": 170,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_17",
+   "sprite": "shack_c",
+   "x": 45,
+   "y": 178,
+   "interior": "",
+   "name": "판잣집",
+   "sale": {
+    "price": 70,
+    "tier": "빈민가 판잣집",
+    "comfort": -3,
+    "tax": 0.4,
+    "fame": 0
+   }
+  },
+  {
+   "id": "shack_18",
+   "sprite": "shack_a",
+   "x": 50,
+   "y": 178,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_19",
+   "sprite": "shack_b",
+   "x": 55,
+   "y": 178,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_20",
+   "sprite": "shack_c",
+   "x": 60,
+   "y": 178,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "shack_21",
+   "sprite": "shack_a",
+   "x": 74,
+   "y": 178,
+   "interior": "",
+   "name": "판잣집"
+  },
+  {
+   "id": "elf_tree",
+   "sprite": "elf_tree",
+   "x": 24,
+   "y": 36,
+   "interior": "elf_hall",
+   "name": "장로의 나무"
+  },
+  {
+   "id": "university",
+   "sprite": "university",
+   "x": 101,
+   "y": 24,
+   "interior": "university",
+   "name": "룬하임 대학 본관"
+  },
+  {
+   "id": "col_humanities",
+   "sprite": "college_a",
+   "x": 80,
+   "y": 24,
+   "interior": "col_humanities",
+   "name": "인문대학"
+  },
+  {
+   "id": "col_science",
+   "sprite": "college_b",
+   "x": 124,
+   "y": 24,
+   "interior": "col_science",
+   "name": "자연과학대학"
+  },
+  {
+   "id": "col_theology",
+   "sprite": "college_c",
+   "x": 72,
+   "y": 40,
+   "interior": "col_theology",
+   "name": "신학대학"
+  },
+  {
+   "id": "col_life",
+   "sprite": "college_d",
+   "x": 80,
+   "y": 54,
+   "interior": "col_life",
+   "name": "생명과학대학"
+  },
+  {
+   "id": "col_medicine",
+   "sprite": "college_e",
+   "x": 102,
+   "y": 54,
+   "interior": "col_medicine",
+   "name": "의과대학"
+  },
+  {
+   "id": "col_law",
+   "sprite": "college_f",
+   "x": 124,
+   "y": 54,
+   "interior": "col_law",
+   "name": "법과대학"
+  },
+  {
+   "id": "dormitory",
+   "sprite": "dormitory",
+   "x": 132,
+   "y": 40,
+   "interior": "",
+   "name": "학생 기숙사"
+  },
+  {
+   "id": "harbor_tavern",
+   "sprite": "harbor_tavern",
+   "x": 128,
+   "y": 263,
+   "interior": "harbor_tavern",
+   "name": "소금곶 주막"
+  },
+  {
+   "id": "harbor_office",
+   "sprite": "harbor_office",
+   "x": 141,
+   "y": 263,
+   "interior": "",
+   "name": "항만 관리소"
+  },
+  {
+   "id": "fish_store",
+   "sprite": "warehouse",
+   "x": 170,
+   "y": 263,
+   "interior": "",
+   "name": "생선 창고"
+  },
+  {
+   "id": "boathouse",
+   "sprite": "boathouse",
+   "x": 186,
+   "y": 264,
+   "interior": "",
+   "name": "배 창고"
+  },
+  {
+   "id": "salt_house_0",
+   "sprite": "house3",
+   "x": 122,
+   "y": 257,
+   "interior": "",
+   "name": "어부의 집"
+  },
+  {
+   "id": "salt_house_1",
+   "sprite": "house5",
+   "x": 134,
+   "y": 257,
+   "interior": "",
+   "name": "어부의 집"
+  },
+  {
+   "id": "salt_house_2",
+   "sprite": "house7",
+   "x": 162,
+   "y": 257,
+   "interior": "",
+   "name": "어부의 집"
+  },
+  {
+   "id": "salt_house_3",
+   "sprite": "house2",
+   "x": 178,
+   "y": 257,
+   "interior": "",
+   "name": "어부의 집"
+  },
+  {
+   "id": "salt_house_4",
+   "sprite": "house6",
+   "x": 194,
+   "y": 257,
+   "interior": "",
+   "name": "어부의 집"
+  },
+  {
+   "id": "lighthouse",
+   "sprite": "lighthouse",
+   "x": 203,
+   "y": 270,
+   "interior": "",
+   "name": "소금곶 등대"
+  },
+  {
+   "id": "rh_stable",
+   "sprite": "stable",
+   "x": 30,
+   "y": 126,
+   "interior": "",
+   "name": "서문 밖 마굿간"
+  },
+  {
+   "id": "mead_hall",
+   "sprite": "mead_hall",
+   "x": 110,
+   "y": 333,
+   "interior": "mead_hall",
+   "name": "할프단의 연회장"
+  },
+  {
+   "id": "longhouse_0",
+   "sprite": "longhouse_a",
+   "x": 86,
+   "y": 326,
+   "interior": "",
+   "name": "토르게일의 대장간"
+  },
+  {
+   "id": "longhouse_1",
+   "sprite": "longhouse_b",
+   "x": 134,
+   "y": 326,
+   "interior": "",
+   "name": "아스라우그의 교역소"
+  },
+  {
+   "id": "longhouse_2",
+   "sprite": "longhouse_b",
+   "x": 84,
+   "y": 340,
+   "interior": "",
+   "name": "긴 집"
+  },
+  {
+   "id": "longhouse_3",
+   "sprite": "longhouse_a",
+   "x": 138,
+   "y": 341,
+   "interior": "",
+   "name": "긴 집"
+  },
+  {
+   "id": "longhouse_4",
+   "sprite": "longhouse_a",
+   "x": 122,
+   "y": 344,
+   "interior": "",
+   "name": "방패처녀의 집"
+  },
+  {
+   "id": "seer_hut",
+   "sprite": "seer_hut",
+   "x": 58,
+   "y": 352,
+   "interior": "seer_hut",
+   "name": "볼바의 오두막"
+  },
+  {
+   "id": "boathouse_isle",
+   "sprite": "boathouse",
+   "x": 128,
+   "y": 316,
+   "interior": "",
+   "name": "배 창고"
+  }
+ ],
+ "props": [
+  [
+   "well",
+   148,
+   127
+  ],
+  [
+   "statue",
+   157,
+   127
+  ],
+  [
+   "stall_red",
+   144,
+   132
+  ],
+  [
+   "stall_blue",
+   149,
+   135
+  ],
+  [
+   "stall_red",
+   156,
+   135
+  ],
+  [
+   "stall_blue",
+   161,
+   132
+  ],
+  [
+   "bench",
+   146,
+   130
+  ],
+  [
+   "bench",
+   159,
+   130
+  ],
+  [
+   "oak1",
+   142,
+   136
+  ],
+  [
+   "oak1",
+   163,
+   136
+  ],
+  [
+   "plant_pot",
+   150,
+   130
+  ],
+  [
+   "plant_pot",
+   155,
+   130
+  ],
+  [
+   "barrel",
+   162,
+   137
+  ],
+  [
+   "crate",
+   163,
+   137
+  ],
+  [
+   "crate",
+   142,
+   137
+  ],
+  [
+   "barrel",
+   143,
+   138
+  ],
+  [
+   "signpost",
+   145,
+   118
+  ],
+  [
+   "runestone",
+   166,
+   148
+  ],
+  [
+   "lamp",
+   106,
+   125
+  ],
+  [
+   "lamp",
+   115,
+   125
+  ],
+  [
+   "lamp",
+   124,
+   125
+  ],
+  [
+   "lamp",
+   133,
+   125
+  ],
+  [
+   "lamp",
+   142,
+   125
+  ],
+  [
+   "lamp",
+   151,
+   125
+  ],
+  [
+   "lamp",
+   160,
+   125
+  ],
+  [
+   "lamp",
+   169,
+   125
+  ],
+  [
+   "lamp",
+   178,
+   125
+  ],
+  [
+   "lamp",
+   187,
+   125
+  ],
+  [
+   "lamp",
+   196,
+   125
+  ],
+  [
+   "lamp",
+   108,
+   141
+  ],
+  [
+   "lamp",
+   119,
+   141
+  ],
+  [
+   "lamp",
+   130,
+   141
+  ],
+  [
+   "lamp",
+   141,
+   141
+  ],
+  [
+   "lamp",
+   152,
+   141
+  ],
+  [
+   "lamp",
+   163,
+   141
+  ],
+  [
+   "lamp",
+   174,
+   141
+  ],
+  [
+   "lamp",
+   185,
+   141
+  ],
+  [
+   "lamp",
+   196,
+   141
+  ],
+  [
+   "lamp",
+   120,
+   156
+  ],
+  [
+   "lamp",
+   132,
+   156
+  ],
+  [
+   "lamp",
+   144,
+   156
+  ],
+  [
+   "lamp",
+   156,
+   156
+  ],
+  [
+   "lamp",
+   168,
+   156
+  ],
+  [
+   "lamp",
+   180,
+   156
+  ],
+  [
+   "lamp",
+   192,
+   156
+  ],
+  [
+   "barrel",
+   126,
+   138
+  ],
+  [
+   "barrel",
+   127,
+   138
+  ],
+  [
+   "crate",
+   113,
+   138
+  ],
+  [
+   "plant_pot",
+   133,
+   139
+  ],
+  [
+   "plant_pot",
+   140,
+   139
+  ],
+  [
+   "crate",
+   173,
+   139
+  ],
+  [
+   "crate",
+   174,
+   139
+  ],
+  [
+   "barrel",
+   183,
+   139
+  ],
+  [
+   "barrel",
+   182,
+   139
+  ],
+  [
+   "plant_pot",
+   190,
+   139
+  ],
+  [
+   "plant_pot",
+   126,
+   154
+  ],
+  [
+   "plant_pot",
+   147,
+   154
+  ],
+  [
+   "plant_pot",
+   173,
+   154
+  ],
+  [
+   "barrel",
+   182,
+   154
+  ],
+  [
+   "plant_pot",
+   190,
+   154
+  ],
+  [
+   "plant_pot",
+   124,
+   121
+  ],
+  [
+   "plant_pot",
+   196,
+   121
+  ],
+  [
+   "bush_berry",
+   200,
+   124
+  ],
+  [
+   "board",
+   139,
+   155
+  ],
+  [
+   "dummy",
+   126,
+   158
+  ],
+  [
+   "dummy",
+   129,
+   159
+  ],
+  [
+   "target",
+   112,
+   126
+  ],
+  [
+   "target",
+   115,
+   126
+  ],
+  [
+   "signpost",
+   197,
+   129
+  ],
+  [
+   "signpost",
+   103,
+   132
+  ],
+  [
+   "signpost",
+   153,
+   50
+  ],
+  [
+   "oak1",
+   100,
+   136
+  ],
+  [
+   "oak1",
+   201,
+   150
+  ],
+  [
+   "oak1",
+   148,
+   161
+  ],
+  [
+   "bush1",
+   156,
+   159
+  ],
+  [
+   "bush_berry",
+   164,
+   159
+  ],
+  [
+   "bush_berry",
+   200,
+   124
+  ],
+  [
+   "bush_berry",
+   164,
+   160
+  ],
+  [
+   "hay",
+   104,
+   175
+  ],
+  [
+   "hay",
+   116,
+   179
+  ],
+  [
+   "scarecrow",
+   110,
+   176
+  ],
+  [
+   "fence",
+   96,
+   182
+  ],
+  [
+   "fence",
+   97,
+   182
+  ],
+  [
+   "fence",
+   98,
+   182
+  ],
+  [
+   "fence",
+   99,
+   182
+  ],
+  [
+   "fence",
+   100,
+   182
+  ],
+  [
+   "fence",
+   101,
+   182
+  ],
+  [
+   "runestone",
+   32,
+   54
+  ],
+  [
+   "ruin",
+   240,
+   44
+  ],
+  [
+   "nest",
+   228,
+   26
+  ],
+  [
+   "ruin",
+   236,
+   156
+  ],
+  [
+   "bush_berry",
+   130,
+   104
+  ],
+  [
+   "bush_berry",
+   100,
+   144
+  ],
+  [
+   "log",
+   90,
+   104
+  ],
+  [
+   "stump",
+   96,
+   106
+  ],
+  [
+   "rock2",
+   170,
+   44
+  ],
+  [
+   "rock_moss",
+   120,
+   34
+  ],
+  [
+   "rock1",
+   180,
+   56
+  ],
+  [
+   "bush_berry",
+   143,
+   136
+  ],
+  [
+   "oak1",
+   146,
+   107
+  ],
+  [
+   "oak1",
+   146,
+   107
+  ],
+  [
+   "stall_blue",
+   194,
+   174,
+   "dock"
+  ],
+  [
+   "barrel",
+   189,
+   172,
+   "dock"
+  ],
+  [
+   "barrel",
+   190,
+   172,
+   "dock"
+  ],
+  [
+   "crate",
+   187,
+   172,
+   "dock"
+  ],
+  [
+   "crate",
+   187,
+   173,
+   "dock"
+  ],
+  [
+   "crate",
+   188,
+   173,
+   "dock"
+  ],
+  [
+   "lamp",
+   192,
+   170,
+   "dock"
+  ],
+  [
+   "lamp",
+   196,
+   175,
+   "dock"
+  ],
+  [
+   "signpost",
+   194,
+   163,
+   "dock"
+  ],
+  [
+   "bush1",
+   183,
+   169,
+   "dock"
+  ],
+  [
+   "plant_pot",
+   193,
+   169,
+   "dock"
+  ],
+  [
+   "fence",
+   185,
+   178,
+   "dock"
+  ],
+  [
+   "fence",
+   186,
+   178,
+   "dock"
+  ],
+  [
+   "banner_pole",
+   55,
+   86
+  ],
+  [
+   "banner_pole",
+   65,
+   86
+  ],
+  [
+   "banner_pole",
+   73,
+   86
+  ],
+  [
+   "banner_pole",
+   83,
+   86
+  ],
+  [
+   "banner_pole",
+   91,
+   86
+  ],
+  [
+   "banner_pole",
+   101,
+   86
+  ],
+  [
+   "banner_pole",
+   111,
+   86
+  ],
+  [
+   "banner_pole",
+   121,
+   86
+  ],
+  [
+   "dummy",
+   180,
+   97
+  ],
+  [
+   "dummy",
+   183,
+   97
+  ],
+  [
+   "dummy",
+   186,
+   97
+  ],
+  [
+   "dummy",
+   189,
+   97
+  ],
+  [
+   "brazier",
+   166,
+   94
+  ],
+  [
+   "brazier",
+   178,
+   94
+  ],
+  [
+   "well",
+   186,
+   99
+  ],
+  [
+   "cart",
+   158,
+   98
+  ],
+  [
+   "lamp",
+   150,
+   101
+  ],
+  [
+   "lamp",
+   162,
+   101
+  ],
+  [
+   "lamp",
+   182,
+   101
+  ],
+  [
+   "lamp",
+   198,
+   101
+  ],
+  [
+   "stall_red",
+   49,
+   131
+  ],
+  [
+   "stall_blue",
+   55,
+   134
+  ],
+  [
+   "stall_red",
+   61,
+   131
+  ],
+  [
+   "pillory",
+   56,
+   128
+  ],
+  [
+   "cart",
+   50,
+   136
+  ],
+  [
+   "well",
+   63,
+   136
+  ],
+  [
+   "lamp",
+   47,
+   127
+  ],
+  [
+   "lamp",
+   65,
+   127
+  ],
+  [
+   "barrel",
+   47,
+   154
+  ],
+  [
+   "crate",
+   52,
+   163
+  ],
+  [
+   "brazier",
+   62,
+   164
+  ],
+  [
+   "cart",
+   76,
+   172
+  ],
+  [
+   "barrel",
+   78,
+   181
+  ],
+  [
+   "gibbet",
+   65,
+   156
+  ],
+  [
+   "gallows",
+   172,
+   218
+  ],
+  [
+   "gibbet",
+   178,
+   222
+  ],
+  [
+   "tree_dead",
+   182,
+   216
+  ],
+  [
+   "tree_dead",
+   168,
+   224
+  ],
+  [
+   "brazier",
+   168,
+   219
+  ],
+  [
+   "grave1",
+   125,
+   209
+  ],
+  [
+   "grave2",
+   128,
+   211
+  ],
+  [
+   "grave1",
+   129,
+   211
+  ],
+  [
+   "grave1",
+   132,
+   209
+  ],
+  [
+   "grave1",
+   135,
+   210
+  ],
+  [
+   "grave1",
+   140,
+   209
+  ],
+  [
+   "grave1",
+   125,
+   215
+  ],
+  [
+   "grave1",
+   128,
+   215
+  ],
+  [
+   "grave2",
+   130,
+   213
+  ],
+  [
+   "grave1",
+   132,
+   215
+  ],
+  [
+   "grave1",
+   135,
+   214
+  ],
+  [
+   "grave2",
+   139,
+   214
+  ],
+  [
+   "grave1",
+   124,
+   218
+  ],
+  [
+   "grave1",
+   126,
+   219
+  ],
+  [
+   "grave2",
+   129,
+   219
+  ],
+  [
+   "grave1",
+   133,
+   218
+  ],
+  [
+   "grave2",
+   136,
+   219
+  ],
+  [
+   "grave2",
+   138,
+   219
+  ],
+  [
+   "tree_dead",
+   120,
+   208
+  ],
+  [
+   "tree_dead",
+   142,
+   222
+  ],
+  [
+   "rock_moss",
+   127,
+   210
+  ],
+  [
+   "tree_dead",
+   213,
+   221
+  ],
+  [
+   "tree_dead",
+   58,
+   231
+  ],
+  [
+   "tree_dead",
+   127,
+   202
+  ],
+  [
+   "rock_moss",
+   191,
+   204
+  ],
+  [
+   "tree_dead",
+   215,
+   235
+  ],
+  [
+   "tree_dead",
+   166,
+   220
+  ],
+  [
+   "tree_dead",
+   107,
+   244
+  ],
+  [
+   "rock_moss",
+   109,
+   238
+  ],
+  [
+   "tree_dead",
+   147,
+   237
+  ],
+  [
+   "tree_dead",
+   224,
+   229
+  ],
+  [
+   "tree_dead",
+   37,
+   205
+  ],
+  [
+   "rock_moss",
+   89,
+   230
+  ],
+  [
+   "tree_dead",
+   198,
+   242
+  ],
+  [
+   "tree_dead",
+   36,
+   203
+  ],
+  [
+   "tree_dead",
+   207,
+   244
+  ],
+  [
+   "rock_moss",
+   99,
+   241
+  ],
+  [
+   "tree_dead",
+   167,
+   243
+  ],
+  [
+   "tree_dead",
+   230,
+   228
+  ],
+  [
+   "tree_dead",
+   92,
+   245
+  ],
+  [
+   "rock_moss",
+   118,
+   242
+  ],
+  [
+   "tree_dead",
+   108,
+   201
+  ],
+  [
+   "tree_dead",
+   138,
+   222
+  ],
+  [
+   "tree_dead",
+   63,
+   239
+  ],
+  [
+   "rock_moss",
+   49,
+   231
+  ],
+  [
+   "tree_dead",
+   35,
+   213
+  ],
+  [
+   "tree_dead",
+   216,
+   218
+  ],
+  [
+   "tree_dead",
+   53,
+   215
+  ],
+  [
+   "rock_moss",
+   121,
+   225
+  ],
+  [
+   "tree_dead",
+   243,
+   231
+  ],
+  [
+   "tree_dead",
+   40,
+   210
+  ],
+  [
+   "tree_dead",
+   134,
+   225
+  ],
+  [
+   "rock_moss",
+   160,
+   217
+  ],
+  [
+   "tree_dead",
+   246,
+   208
+  ],
+  [
+   "tree_dead",
+   229,
+   227
+  ],
+  [
+   "tree_dead",
+   241,
+   235
+  ],
+  [
+   "rock_moss",
+   91,
+   245
+  ],
+  [
+   "tree_dead",
+   126,
+   222
+  ],
+  [
+   "tree_dead",
+   194,
+   224
+  ],
+  [
+   "tree_dead",
+   79,
+   209
+  ],
+  [
+   "rock_moss",
+   41,
+   211
+  ],
+  [
+   "tree_dead",
+   58,
+   214
+  ],
+  [
+   "tree_dead",
+   188,
+   214
+  ],
+  [
+   "tree_dead",
+   23,
+   231
+  ],
+  [
+   "rock_moss",
+   232,
+   237
+  ],
+  [
+   "tree_dead",
+   66,
+   216
+  ],
+  [
+   "tree_dead",
+   92,
+   200
+  ],
+  [
+   "tree_dead",
+   57,
+   226
+  ],
+  [
+   "rock_moss",
+   156,
+   223
+  ],
+  [
+   "tree_dead",
+   176,
+   236
+  ],
+  [
+   "tree_dead",
+   101,
+   208
+  ],
+  [
+   "tree_dead",
+   196,
+   232
+  ],
+  [
+   "rock_moss",
+   178,
+   241
+  ],
+  [
+   "tree_dead",
+   193,
+   203
+  ],
+  [
+   "tree_dead",
+   136,
+   243
+  ],
+  [
+   "tree_dead",
+   224,
+   235
+  ],
+  [
+   "rock_moss",
+   120,
+   225
+  ],
+  [
+   "tree_dead",
+   122,
+   225
+  ],
+  [
+   "tree_dead",
+   46,
+   230
+  ],
+  [
+   "tree_dead",
+   182,
+   225
+  ],
+  [
+   "runestone",
+   55,
+   218
+  ],
+  [
+   "runestone",
+   57,
+   219
+  ],
+  [
+   "runestone",
+   152,
+   216
+  ],
+  [
+   "runestone",
+   68,
+   227
+  ],
+  [
+   "runestone",
+   193,
+   209
+  ],
+  [
+   "runestone",
+   66,
+   206
+  ],
+  [
+   "runestone",
+   185,
+   215
+  ],
+  [
+   "ruin",
+   296,
+   70
+  ],
+  [
+   "ruin",
+   304,
+   76
+  ],
+  [
+   "runestone",
+   300,
+   64
+  ],
+  [
+   "rock2",
+   290,
+   72
+  ],
+  [
+   "rock2",
+   310,
+   70
+  ],
+  [
+   "rock1",
+   306,
+   82
+  ],
+  [
+   "ruin",
+   288,
+   80
+  ],
+  [
+   "elf_tent",
+   13,
+   41
+  ],
+  [
+   "elf_tent",
+   15,
+   50
+  ],
+  [
+   "elf_tent",
+   34,
+   49
+  ],
+  [
+   "elf_tent",
+   35,
+   41
+  ],
+  [
+   "moonwell",
+   30,
+   44
+  ],
+  [
+   "elf_lantern",
+   18,
+   38
+  ],
+  [
+   "elf_lantern",
+   30,
+   38
+  ],
+  [
+   "elf_lantern",
+   20,
+   52
+  ],
+  [
+   "elf_lantern",
+   29,
+   52
+  ],
+  [
+   "drying_rack",
+   11,
+   46
+  ],
+  [
+   "drying_rack",
+   37,
+   45
+  ],
+  [
+   "target",
+   12,
+   33
+  ],
+  [
+   "target",
+   15,
+   32
+  ],
+  [
+   "elf_statue",
+   24,
+   54
+  ],
+  [
+   "runestone",
+   9,
+   40
+  ],
+  [
+   "fountain",
+   102,
+   34
+  ],
+  [
+   "bench",
+   86,
+   30
+  ],
+  [
+   "bench",
+   118,
+   30
+  ],
+  [
+   "bench",
+   86,
+   38
+  ],
+  [
+   "bench",
+   118,
+   38
+  ],
+  [
+   "lamp",
+   82,
+   28
+  ],
+  [
+   "lamp",
+   122,
+   28
+  ],
+  [
+   "lamp",
+   82,
+   40
+  ],
+  [
+   "lamp",
+   122,
+   40
+  ],
+  [
+   "lamp",
+   94,
+   41
+  ],
+  [
+   "lamp",
+   110,
+   41
+  ],
+  [
+   "statue",
+   92,
+   33
+  ],
+  [
+   "statue",
+   112,
+   33
+  ],
+  [
+   "board",
+   98,
+   41
+  ],
+  [
+   "oak1",
+   70,
+   10
+  ],
+  [
+   "oak1",
+   134,
+   10
+  ],
+  [
+   "oak1",
+   66,
+   28
+  ],
+  [
+   "oak1",
+   138,
+   30
+  ],
+  [
+   "oak1",
+   88,
+   47
+  ],
+  [
+   "oak1",
+   116,
+   47
+  ],
+  [
+   "fence",
+   64,
+   6
+  ],
+  [
+   "fence",
+   64,
+   58
+  ],
+  [
+   "fence",
+   66,
+   6
+  ],
+  [
+   "fence",
+   66,
+   58
+  ],
+  [
+   "fence",
+   68,
+   6
+  ],
+  [
+   "fence",
+   68,
+   58
+  ],
+  [
+   "fence",
+   70,
+   6
+  ],
+  [
+   "fence",
+   70,
+   58
+  ],
+  [
+   "fence",
+   72,
+   6
+  ],
+  [
+   "fence",
+   72,
+   58
+  ],
+  [
+   "fence",
+   74,
+   6
+  ],
+  [
+   "fence",
+   74,
+   58
+  ],
+  [
+   "fence",
+   76,
+   6
+  ],
+  [
+   "fence",
+   76,
+   58
+  ],
+  [
+   "fence",
+   78,
+   6
+  ],
+  [
+   "fence",
+   78,
+   58
+  ],
+  [
+   "fence",
+   80,
+   6
+  ],
+  [
+   "fence",
+   80,
+   58
+  ],
+  [
+   "fence",
+   82,
+   6
+  ],
+  [
+   "fence",
+   82,
+   58
+  ],
+  [
+   "fence",
+   84,
+   6
+  ],
+  [
+   "fence",
+   84,
+   58
+  ],
+  [
+   "fence",
+   86,
+   6
+  ],
+  [
+   "fence",
+   86,
+   58
+  ],
+  [
+   "fence",
+   88,
+   6
+  ],
+  [
+   "fence",
+   88,
+   58
+  ],
+  [
+   "fence",
+   90,
+   6
+  ],
+  [
+   "fence",
+   90,
+   58
+  ],
+  [
+   "fence",
+   92,
+   6
+  ],
+  [
+   "fence",
+   92,
+   58
+  ],
+  [
+   "fence",
+   94,
+   6
+  ],
+  [
+   "fence",
+   94,
+   58
+  ],
+  [
+   "fence",
+   96,
+   6
+  ],
+  [
+   "fence",
+   98,
+   6
+  ],
+  [
+   "fence",
+   100,
+   6
+  ],
+  [
+   "fence",
+   102,
+   6
+  ],
+  [
+   "fence",
+   104,
+   6
+  ],
+  [
+   "fence",
+   106,
+   6
+  ],
+  [
+   "fence",
+   108,
+   6
+  ],
+  [
+   "fence",
+   110,
+   6
+  ],
+  [
+   "fence",
+   110,
+   58
+  ],
+  [
+   "fence",
+   112,
+   6
+  ],
+  [
+   "fence",
+   112,
+   58
+  ],
+  [
+   "fence",
+   114,
+   6
+  ],
+  [
+   "fence",
+   114,
+   58
+  ],
+  [
+   "fence",
+   116,
+   6
+  ],
+  [
+   "fence",
+   116,
+   58
+  ],
+  [
+   "fence",
+   118,
+   6
+  ],
+  [
+   "fence",
+   118,
+   58
+  ],
+  [
+   "fence",
+   120,
+   6
+  ],
+  [
+   "fence",
+   120,
+   58
+  ],
+  [
+   "fence",
+   122,
+   6
+  ],
+  [
+   "fence",
+   122,
+   58
+  ],
+  [
+   "fence",
+   124,
+   6
+  ],
+  [
+   "fence",
+   124,
+   58
+  ],
+  [
+   "fence",
+   126,
+   6
+  ],
+  [
+   "fence",
+   126,
+   58
+  ],
+  [
+   "fence",
+   128,
+   6
+  ],
+  [
+   "fence",
+   128,
+   58
+  ],
+  [
+   "fence",
+   130,
+   6
+  ],
+  [
+   "fence",
+   130,
+   58
+  ],
+  [
+   "fence",
+   132,
+   6
+  ],
+  [
+   "fence",
+   132,
+   58
+  ],
+  [
+   "fence",
+   134,
+   6
+  ],
+  [
+   "fence",
+   134,
+   58
+  ],
+  [
+   "fence",
+   136,
+   6
+  ],
+  [
+   "fence",
+   136,
+   58
+  ],
+  [
+   "fence",
+   138,
+   6
+  ],
+  [
+   "fence",
+   138,
+   58
+  ],
+  [
+   "fence",
+   64,
+   8
+  ],
+  [
+   "fence",
+   139,
+   8
+  ],
+  [
+   "fence",
+   64,
+   10
+  ],
+  [
+   "fence",
+   139,
+   10
+  ],
+  [
+   "fence",
+   64,
+   12
+  ],
+  [
+   "fence",
+   139,
+   12
+  ],
+  [
+   "fence",
+   64,
+   14
+  ],
+  [
+   "fence",
+   139,
+   14
+  ],
+  [
+   "fence",
+   64,
+   16
+  ],
+  [
+   "fence",
+   139,
+   16
+  ],
+  [
+   "fence",
+   64,
+   18
+  ],
+  [
+   "fence",
+   139,
+   18
+  ],
+  [
+   "fence",
+   64,
+   20
+  ],
+  [
+   "fence",
+   139,
+   20
+  ],
+  [
+   "fence",
+   64,
+   22
+  ],
+  [
+   "fence",
+   139,
+   22
+  ],
+  [
+   "fence",
+   64,
+   24
+  ],
+  [
+   "fence",
+   139,
+   24
+  ],
+  [
+   "fence",
+   64,
+   26
+  ],
+  [
+   "fence",
+   139,
+   26
+  ],
+  [
+   "fence",
+   64,
+   28
+  ],
+  [
+   "fence",
+   139,
+   28
+  ],
+  [
+   "fence",
+   64,
+   30
+  ],
+  [
+   "fence",
+   139,
+   30
+  ],
+  [
+   "fence",
+   64,
+   32
+  ],
+  [
+   "fence",
+   139,
+   32
+  ],
+  [
+   "fence",
+   64,
+   34
+  ],
+  [
+   "fence",
+   139,
+   34
+  ],
+  [
+   "fence",
+   64,
+   36
+  ],
+  [
+   "fence",
+   139,
+   36
+  ],
+  [
+   "fence",
+   64,
+   38
+  ],
+  [
+   "fence",
+   139,
+   38
+  ],
+  [
+   "fence",
+   64,
+   40
+  ],
+  [
+   "fence",
+   64,
+   42
+  ],
+  [
+   "fence",
+   64,
+   44
+  ],
+  [
+   "fence",
+   64,
+   46
+  ],
+  [
+   "fence",
+   64,
+   48
+  ],
+  [
+   "fence",
+   139,
+   48
+  ],
+  [
+   "fence",
+   64,
+   50
+  ],
+  [
+   "fence",
+   139,
+   50
+  ],
+  [
+   "fence",
+   64,
+   52
+  ],
+  [
+   "fence",
+   139,
+   52
+  ],
+  [
+   "fence",
+   64,
+   54
+  ],
+  [
+   "fence",
+   139,
+   54
+  ],
+  [
+   "fence",
+   64,
+   56
+  ],
+  [
+   "fence",
+   139,
+   56
+  ],
+  [
+   "barrel",
+   146,
+   270
+  ],
+  [
+   "barrel",
+   147,
+   270
+  ],
+  [
+   "crate",
+   157,
+   270
+  ],
+  [
+   "crate",
+   158,
+   269
+  ],
+  [
+   "fish_rack",
+   125,
+   270
+  ],
+  [
+   "fish_rack",
+   176,
+   270
+  ],
+  [
+   "lamp",
+   138,
+   267
+  ],
+  [
+   "lamp",
+   166,
+   267
+  ],
+  [
+   "cart",
+   160,
+   265
+  ],
+  [
+   "signpost",
+   154,
+   262
+  ],
+  [
+   "net_rack",
+   190,
+   270
+  ],
+  [
+   "longship",
+   92,
+   315
+  ],
+  [
+   "longship",
+   132,
+   312
+  ],
+  [
+   "runestone",
+   104,
+   322
+  ],
+  [
+   "runestone",
+   117,
+   322
+  ],
+  [
+   "idol",
+   110,
+   340
+  ],
+  [
+   "brazier",
+   104,
+   334
+  ],
+  [
+   "brazier",
+   116,
+   334
+  ],
+  [
+   "fish_rack",
+   78,
+   318
+  ],
+  [
+   "fish_rack",
+   143,
+   318
+  ],
+  [
+   "shield_rack",
+   100,
+   336
+  ],
+  [
+   "barrel",
+   122,
+   334
+  ],
+  [
+   "barrel",
+   123,
+   335
+  ],
+  [
+   "dummy",
+   146,
+   336
+  ],
+  [
+   "dummy",
+   148,
+   337
+  ],
+  [
+   "well",
+   124,
+   330
+  ],
+  [
+   "signpost",
+   112,
+   314
+  ],
+  [
+   "barrow",
+   214,
+   324
+  ],
+  [
+   "barrow",
+   226,
+   320
+  ],
+  [
+   "barrow",
+   240,
+   326
+  ],
+  [
+   "barrow",
+   222,
+   334
+  ],
+  [
+   "runestone",
+   219,
+   318
+  ],
+  [
+   "runestone",
+   239,
+   319
+  ],
+  [
+   "runestone",
+   216,
+   325
+  ],
+  [
+   "runestone",
+   207,
+   319
+  ],
+  [
+   "runestone",
+   249,
+   322
+  ],
+  [
+   "runestone",
+   250,
+   329
+  ],
+  [
+   "cave",
+   272,
+   330
+  ],
+  [
+   "raider_tent",
+   218,
+   368
+  ],
+  [
+   "raider_tent",
+   226,
+   372
+  ],
+  [
+   "raider_tent",
+   212,
+   374
+  ],
+  [
+   "brazier",
+   220,
+   372
+  ],
+  [
+   "longship",
+   232,
+   378
+  ],
+  [
+   "rock_moss",
+   226,
+   323
+  ],
+  [
+   "tree_dead",
+   239,
+   345
+  ],
+  [
+   "tree_dead",
+   241,
+   333
+  ],
+  [
+   "rock_moss",
+   246,
+   332
+  ],
+  [
+   "tree_dead",
+   240,
+   330
+  ],
+  [
+   "tree_dead",
+   222,
+   371
+  ],
+  [
+   "rock_moss",
+   241,
+   367
+  ],
+  [
+   "tree_dead",
+   236,
+   330
+  ],
+  [
+   "tree_dead",
+   235,
+   375
+  ],
+  [
+   "rock_moss",
+   261,
+   342
+  ],
+  [
+   "tree_dead",
+   225,
+   352
+  ],
+  [
+   "tree_dead",
+   254,
+   369
+  ],
+  [
+   "rock_moss",
+   249,
+   347
+  ],
+  [
+   "tree_dead",
+   206,
+   345
+  ],
+  [
+   "tree_dead",
+   268,
+   367
+  ],
+  [
+   "rock_moss",
+   242,
+   344
+  ],
+  [
+   "ruin",
+   256,
+   396
+  ],
+  [
+   "ruin",
+   268,
+   398
+  ],
+  [
+   "runestone",
+   262,
+   392
+  ],
+  [
+   "tree_dead",
+   252,
+   402
+  ],
+  [
+   "tree_dead",
+   272,
+   402
+  ],
+  [
+   "gibbet",
+   262,
+   404
+  ]
+ ],
+ "anchors": {
+  "well": [
+   148,
+   129
+  ],
+  "market": [
+   153,
+   134
+  ],
+  "plaza": [
+   152,
+   130
+  ],
+  "north_gate": [
+   144,
+   56
+  ],
+  "east_road": [
+   194,
+   130
+  ],
+  "south_road": [
+   152,
+   168
+  ],
+  "west_road": [
+   102,
+   130
+  ],
+  "alley": [
+   197,
+   146
+  ],
+  "riverside": [
+   203,
+   136
+  ],
+  "farm_field": [
+   108,
+   174
+  ],
+  "farm_house_front": [
+   106,
+   168
+  ],
+  "guild_front": [
+   133,
+   156
+  ],
+  "river_source": [
+   203,
+   56
+  ],
+  "pond_bank": [
+   96,
+   155
+  ],
+  "old_oak": [
+   146,
+   108
+  ],
+  "old_boat": [
+   201,
+   143
+  ],
+  "dock_pier": [
+   200,
+   171
+  ],
+  "dock_square": [
+   193,
+   172
+  ],
+  "fish_stall": [
+   194,
+   174
+  ],
+  "dock_crates": [
+   188,
+   171
+  ],
+  "far_bank": [
+   206,
+   170
+  ],
+  "castle_gate": [
+   172,
+   94
+  ],
+  "parade": [
+   184,
+   98
+  ],
+  "noble_row": [
+   96,
+   88
+  ],
+  "west_market": [
+   56,
+   132
+  ],
+  "west_gate_in": [
+   44,
+   130
+  ],
+  "crow_door": [
+   61,
+   142
+  ],
+  "warehouse_door": [
+   86,
+   142
+  ],
+  "slums": [
+   60,
+   166
+  ],
+  "gallows_hill": [
+   172,
+   222
+  ],
+  "graveyard": [
+   131,
+   216
+  ],
+  "old_quarry": [
+   300,
+   78
+  ],
+  "elf_fire": [
+   24,
+   46
+  ],
+  "elf_well": [
+   30,
+   46
+  ],
+  "elf_range": [
+   14,
+   35
+  ],
+  "elf_tent": [
+   16,
+   51
+  ],
+  "elf_gate": [
+   24,
+   56
+  ],
+  "campus_quad": [
+   102,
+   36
+  ],
+  "campus_gate": [
+   138,
+   43
+  ],
+  "dorm": [
+   132,
+   42
+  ],
+  "door_area_col_humanities": [
+   80,
+   25
+  ],
+  "door_area_col_science": [
+   124,
+   25
+  ],
+  "door_area_col_theology": [
+   72,
+   41
+  ],
+  "door_area_col_life": [
+   80,
+   55
+  ],
+  "door_area_col_medicine": [
+   102,
+   55
+  ],
+  "door_area_col_law": [
+   124,
+   55
+  ],
+  "rh_stable_front": [
+   30,
+   128.5
+  ],
+  "harbor_square": [
+   152,
+   264
+  ],
+  "harbor_pier": [
+   151,
+   279
+  ],
+  "harbor_quay": [
+   164,
+   268
+  ],
+  "harbor_office_front": [
+   141,
+   265
+  ],
+  "isle_pier": [
+   110,
+   312
+  ],
+  "jarl_hall_front": [
+   110,
+   336
+  ],
+  "ringholm_green": [
+   112,
+   330
+  ],
+  "isle_smithy": [
+   86,
+   328
+  ],
+  "isle_trade": [
+   134,
+   328
+  ],
+  "shield_yard": [
+   146,
+   338
+  ],
+  "seer_door": [
+   58,
+   354
+  ],
+  "barrows": [
+   226,
+   328
+  ],
+  "troll_cave": [
+   272,
+   333
+  ],
+  "raider_camp": [
+   220,
+   371
+  ],
+  "ravenrock": [
+   262,
+   398
+  ]
+ },
+ "starts": {
+  "town": [
+   152,
+   134
+  ],
+  "elf_camp": [
+   24,
+   47
+  ],
+  "gate": [
+   13,
+   130
+  ],
+  "slums": [
+   58,
+   168
+  ],
+  "dock": [
+   190,
+   172
+  ],
+  "west_gate": [
+   46,
+   131
+  ],
+  "harbor": [
+   152,
+   266
+  ],
+  "ringholm": [
+   110,
+   314
+  ]
+ },
+ "elf_camp": {
+  "center": [
+   24,
+   45
+  ],
+  "r": 13
+ },
+ "zones": [
+  {
+   "id": "ringholm",
+   "rect": [
+    72,
+    300,
+    82,
+    46
+   ],
+   "safe": true
+  },
+  {
+   "id": "saltness",
+   "rect": [
+    112,
+    248,
+    96,
+    36
+   ],
+   "safe": true
+  },
+  {
+   "id": "campus",
+   "rect": [
+    64,
+    6,
+    76,
+    53
+   ],
+   "safe": true
+  },
+  {
+   "id": "dock",
+   "rect": [
+    180.0,
+    161.0,
+    22,
+    20
+   ],
+   "safe": true
+  },
+  {
+   "id": "castle_ward",
+   "rect": [
+    146,
+    67,
+    58,
+    33
+   ],
+   "safe": true
+  },
+  {
+   "id": "noble_row",
+   "rect": [
+    41,
+    67,
+    104,
+    24
+   ],
+   "safe": true
+  },
+  {
+   "id": "slums",
+   "rect": [
+    41,
+    146,
+    40,
+    41
+   ],
+   "safe": true
+  },
+  {
+   "id": "west_ward",
+   "rect": [
+    41,
+    104,
+    57,
+    42
+   ],
+   "safe": true
+  },
+  {
+   "id": "town",
+   "rect": [
+    41,
+    67,
+    165,
+    121
+   ],
+   "safe": true
+  },
+  {
+   "id": "elf_camp",
+   "rect": [
+    9,
+    26,
+    30,
+    32
+   ],
+   "safe": true
+  },
+  {
+   "id": "gallows_hill",
+   "rect": [
+    160,
+    206,
+    30,
+    24
+   ]
+  },
+  {
+   "id": "barrow_moor",
+   "rect": [
+    0,
+    196,
+    260,
+    54
+   ]
+  },
+  {
+   "id": "old_quarry",
+   "rect": [
+    276,
+    50,
+    50,
+    46
+   ]
+  },
+  {
+   "id": "farmland",
+   "rect": [
+    78,
+    190,
+    70,
+    30
+   ]
+  },
+  {
+   "id": "north_woods",
+   "rect": [
+    30,
+    0,
+    180,
+    64
+   ]
+  },
+  {
+   "id": "west_woods",
+   "rect": [
+    0,
+    60,
+    40,
+    136
+   ]
+  },
+  {
+   "id": "dark_forest",
+   "rect": [
+    210,
+    0,
+    120,
+    196
+   ]
+  },
+  {
+   "id": "south_woods",
+   "rect": [
+    150,
+    188,
+    60,
+    10
+   ]
+  },
+  {
+   "id": "ravenrock",
+   "rect": [
+    240,
+    384,
+    46,
+    28
+   ]
+  },
+  {
+   "id": "skeggen",
+   "rect": [
+    188,
+    310,
+    102,
+    74
+   ]
+  },
+  {
+   "id": "ringholm_isle",
+   "rect": [
+    46,
+    304,
+    128,
+    72
+   ]
+  },
+  {
+   "id": "heimskar_sea",
+   "rect": [
+    0,
+    272,
+    330,
+    148
+   ]
+  },
+  {
+   "id": "coast",
+   "rect": [
+    0,
+    250,
+    330,
+    22
+   ]
+  }
+ ],
+ "spawners": [
+  {
+   "zone": "farmland",
+   "pos": [
+    124,
+    204
+   ],
+   "mon": "slime",
+   "n": 3,
+   "r": 4,
+   "night_only": false
+  },
+  {
+   "zone": "farmland",
+   "pos": [
+    96,
+    204
+   ],
+   "mon": "slime",
+   "n": 2,
+   "r": 4
+  },
+  {
+   "zone": "north_woods",
+   "pos": [
+    204,
+    30
+   ],
+   "mon": "slime",
+   "n": 3,
+   "r": 5
+  },
+  {
+   "zone": "north_woods",
+   "pos": [
+    170,
+    32
+   ],
+   "mon": "wolf",
+   "n": 3,
+   "r": 4
+  },
+  {
+   "zone": "north_woods",
+   "pos": [
+    196,
+    35
+   ],
+   "mon": "wolf",
+   "n": 2,
+   "r": 4
+  },
+  {
+   "zone": "north_woods",
+   "pos": [
+    188,
+    52
+   ],
+   "mon": "slime",
+   "n": 3,
+   "r": 5
+  },
+  {
+   "zone": "north_woods",
+   "pos": [
+    156,
+    16
+   ],
+   "mon": "boar",
+   "n": 1,
+   "r": 5
+  },
+  {
+   "zone": "west_woods",
+   "pos": [
+    32,
+    124
+   ],
+   "mon": "boar",
+   "n": 2,
+   "r": 6
+  },
+  {
+   "zone": "west_woods",
+   "pos": [
+    90,
+    198
+   ],
+   "mon": "boar",
+   "n": 1,
+   "r": 4
+  },
+  {
+   "zone": "west_woods",
+   "pos": [
+    22,
+    108
+   ],
+   "mon": "slime",
+   "n": 3,
+   "r": 5
+  },
+  {
+   "zone": "south_woods",
+   "pos": [
+    178,
+    198
+   ],
+   "mon": "boar",
+   "n": 2,
+   "r": 5
+  },
+  {
+   "zone": "south_woods",
+   "pos": [
+    160,
+    198
+   ],
+   "mon": "slime",
+   "n": 3,
+   "r": 5
+  },
+  {
+   "zone": "dark_forest",
+   "pos": [
+    228,
+    134
+   ],
+   "mon": "goblin",
+   "n": 3,
+   "r": 4
+  },
+  {
+   "zone": "dark_forest",
+   "pos": [
+    236,
+    158
+   ],
+   "mon": "goblin",
+   "n": 3,
+   "r": 4
+  },
+  {
+   "zone": "dark_forest",
+   "pos": [
+    245,
+    106
+   ],
+   "mon": "wisp",
+   "n": 2,
+   "r": 6
+  },
+  {
+   "zone": "dark_forest",
+   "pos": [
+    224,
+    34
+   ],
+   "mon": "wolf",
+   "n": 3,
+   "r": 4
+  },
+  {
+   "zone": "dark_forest",
+   "pos": [
+    240,
+    44
+   ],
+   "mon": "slime_mut",
+   "n": 2,
+   "r": 3
+  },
+  {
+   "zone": "dark_forest",
+   "pos": [
+    248,
+    24
+   ],
+   "mon": "wolf_mut",
+   "n": 1,
+   "r": 2
+  },
+  {
+   "zone": "dark_forest",
+   "pos": [
+    232,
+    180
+   ],
+   "mon": "wisp",
+   "n": 2,
+   "r": 5
+  },
+  {
+   "zone": "barrow_moor",
+   "pos": [
+    60,
+    224
+   ],
+   "mon": "wolf",
+   "n": 3,
+   "r": 8,
+   "night_only": true
+  },
+  {
+   "zone": "barrow_moor",
+   "pos": [
+    110,
+    236
+   ],
+   "mon": "goblin",
+   "n": 4,
+   "r": 5
+  },
+  {
+   "zone": "barrow_moor",
+   "pos": [
+    210,
+    230
+   ],
+   "mon": "bandit",
+   "n": 2,
+   "r": 6,
+   "night_only": true
+  },
+  {
+   "zone": "barrow_moor",
+   "pos": [
+    30,
+    206
+   ],
+   "mon": "boar",
+   "n": 2,
+   "r": 6
+  },
+  {
+   "zone": "gallows_hill",
+   "pos": [
+    176,
+    226
+   ],
+   "mon": "wisp",
+   "n": 2,
+   "r": 4,
+   "night_only": true
+  },
+  {
+   "zone": "old_quarry",
+   "pos": [
+    298,
+    74
+   ],
+   "mon": "goblin",
+   "n": 5,
+   "r": 6
+  },
+  {
+   "zone": "old_quarry",
+   "pos": [
+    310,
+    60
+   ],
+   "mon": "wolf_mut",
+   "n": 1,
+   "r": 4
+  },
+  {
+   "zone": "dark_forest",
+   "pos": [
+    280,
+    140
+   ],
+   "mon": "wisp",
+   "n": 3,
+   "r": 6
+  },
+  {
+   "zone": "dark_forest",
+   "pos": [
+    300,
+    180
+   ],
+   "mon": "slime_mut",
+   "n": 3,
+   "r": 6
+  },
+  {
+   "zone": "dark_forest",
+   "pos": [
+    270,
+    20
+   ],
+   "mon": "wolf",
+   "n": 4,
+   "r": 6
+  },
+  {
+   "zone": "north_woods",
+   "pos": [
+    172,
+    41
+   ],
+   "mon": "boar",
+   "n": 2,
+   "r": 6
+  },
+  {
+   "zone": "west_woods",
+   "pos": [
+    16,
+    170
+   ],
+   "mon": "wolf",
+   "n": 3,
+   "r": 6
+  },
+  {
+   "zone": "barrow_moor",
+   "pos": [
+    131,
+    216
+   ],
+   "mon": "ghoul",
+   "n": 3,
+   "r": 6,
+   "night_only": true
+  },
+  {
+   "zone": "barrow_moor",
+   "pos": [
+    204,
+    214
+   ],
+   "mon": "drowned",
+   "n": 3,
+   "r": 5,
+   "night_only": true
+  },
+  {
+   "zone": "north_woods",
+   "pos": [
+    204,
+    36
+   ],
+   "mon": "drowned",
+   "n": 2,
+   "r": 5,
+   "night_only": true
+  },
+  {
+   "zone": "barrow_moor",
+   "pos": [
+    90,
+    232
+   ],
+   "mon": "wight",
+   "n": 2,
+   "r": 6,
+   "night_only": true
+  },
+  {
+   "zone": "coast",
+   "pos": [
+    60,
+    268
+   ],
+   "mon": "giant_crab",
+   "n": 3,
+   "r": 6
+  },
+  {
+   "zone": "coast",
+   "pos": [
+    250,
+    268
+   ],
+   "mon": "giant_crab",
+   "n": 3,
+   "r": 6
+  },
+  {
+   "zone": "north_woods",
+   "pos": [
+    186,
+    30
+   ],
+   "mon": "spider",
+   "n": 3,
+   "r": 5
+  },
+  {
+   "zone": "north_woods",
+   "pos": [
+    200,
+    12
+   ],
+   "mon": "bear",
+   "n": 1,
+   "r": 5
+  },
+  {
+   "zone": "west_woods",
+   "pos": [
+    10,
+    84
+   ],
+   "mon": "spider",
+   "n": 3,
+   "r": 5
+  },
+  {
+   "zone": "dark_forest",
+   "pos": [
+    300,
+    124
+   ],
+   "mon": "spider",
+   "n": 4,
+   "r": 6
+  },
+  {
+   "zone": "dark_forest",
+   "pos": [
+    252,
+    60
+   ],
+   "mon": "bear",
+   "n": 1,
+   "r": 6
+  },
+  {
+   "zone": "ringholm_isle",
+   "pos": [
+    60,
+    334
+   ],
+   "mon": "giant_crab",
+   "n": 3,
+   "r": 5
+  },
+  {
+   "zone": "ringholm_isle",
+   "pos": [
+    150,
+    360
+   ],
+   "mon": "giant_crab",
+   "n": 2,
+   "r": 5
+  },
+  {
+   "zone": "ringholm_isle",
+   "pos": [
+    70,
+    362
+   ],
+   "mon": "frost_wolf",
+   "n": 3,
+   "r": 6
+  },
+  {
+   "zone": "skeggen",
+   "pos": [
+    226,
+    330
+   ],
+   "mon": "draugr",
+   "n": 3,
+   "r": 7
+  },
+  {
+   "zone": "skeggen",
+   "pos": [
+    226,
+    330
+   ],
+   "mon": "draugr",
+   "n": 3,
+   "r": 8,
+   "night_only": true
+  },
+  {
+   "zone": "skeggen",
+   "pos": [
+    272,
+    336
+   ],
+   "mon": "troll",
+   "n": 1,
+   "r": 3
+  },
+  {
+   "zone": "skeggen",
+   "pos": [
+    220,
+    370
+   ],
+   "mon": "sea_raider",
+   "n": 4,
+   "r": 5
+  },
+  {
+   "zone": "skeggen",
+   "pos": [
+    200,
+    362
+   ],
+   "mon": "giant_crab",
+   "n": 3,
+   "r": 5
+  },
+  {
+   "zone": "skeggen",
+   "pos": [
+    256,
+    356
+   ],
+   "mon": "frost_wolf",
+   "n": 3,
+   "r": 6
+  },
+  {
+   "zone": "skeggen",
+   "pos": [
+    282,
+    352
+   ],
+   "mon": "bear",
+   "n": 1,
+   "r": 4
+  },
+  {
+   "zone": "ravenrock",
+   "pos": [
+    262,
+    399
+   ],
+   "mon": "draugr_lord",
+   "n": 1,
+   "r": 2
+  },
+  {
+   "zone": "ravenrock",
+   "pos": [
+    262,
+    396
+   ],
+   "mon": "draugr",
+   "n": 2,
+   "r": 5
+  }
+ ],
+ "gather": [
+  {
+   "item": "herb",
+   "n": 14,
+   "zone": "north_woods",
+   "tag": "flora"
+  },
+  {
+   "item": "herb",
+   "n": 8,
+   "zone": "west_woods",
+   "tag": "flora"
+  },
+  {
+   "item": "glowcap",
+   "n": 12,
+   "zone": "dark_forest",
+   "tag": "flora"
+  },
+  {
+   "item": "apple",
+   "n": 6,
+   "zone": "farmland",
+   "tag": "flora"
+  },
+  {
+   "item": "herb",
+   "n": 10,
+   "zone": "barrow_moor",
+   "tag": "flora"
+  },
+  {
+   "item": "glowcap",
+   "n": 8,
+   "zone": "old_quarry",
+   "tag": "flora"
+  },
+  {
+   "item": "frostmoss",
+   "n": 10,
+   "zone": "ringholm_isle",
+   "tag": "flora"
+  },
+  {
+   "item": "frostmoss",
+   "n": 8,
+   "zone": "skeggen",
+   "tag": "flora"
+  },
+  {
+   "item": "amber",
+   "n": 5,
+   "zone": "coast",
+   "tag": "mineral"
+  },
+  {
+   "item": "moonpetal",
+   "n": 8,
+   "zone": "elf_camp",
+   "tag": "flora"
+  }
+ ],
+ "paved": [
+  [
+   101.0,
+   120.0,
+   100,
+   37
+  ],
+  [
+   104.0,
+   106.0,
+   96,
+   14
+  ],
+  [
+   150,
+   72,
+   50,
+   26
+  ],
+  [
+   46,
+   85,
+   96,
+   4
+  ],
+  [
+   44,
+   100,
+   160,
+   4
+  ],
+  [
+   46,
+   126,
+   20,
+   12
+  ],
+  [
+   42,
+   114,
+   56,
+   4
+  ],
+  [
+   68,
+   104,
+   5,
+   82
+  ],
+  [
+   42,
+   140,
+   54,
+   4
+  ],
+  [
+   80,
+   27,
+   44,
+   14
+  ],
+  [
+   66,
+   42,
+   72,
+   3
+  ],
+  [
+   100,
+   24,
+   4,
+   4
+  ],
+  [
+   136,
+   42,
+   9,
+   3
+  ],
+  [
+   118,
+   265,
+   80,
+   6
+  ],
+  [
+   146,
+   258,
+   12,
+   8
+  ],
+  [
+   100,
+   328,
+   20,
+   8
+  ]
+ ],
+ "clearings": [
+  [
+   192,
+   171,
+   9
+  ],
+  [
+   300,
+   74,
+   12
+  ],
+  [
+   172,
+   220,
+   9
+  ],
+  [
+   131,
+   216,
+   8
+  ],
+  [
+   24,
+   45,
+   14
+  ],
+  [
+   226,
+   326,
+   12
+  ],
+  [
+   272,
+   334,
+   6
+  ],
+  [
+   220,
+   370,
+   8
+  ],
+  [
+   262,
+   398,
+   12
+  ]
+ ],
+ "walls": {
+  "segments": [
+   [
+    [
+     40,
+     66
+    ],
+    [
+     204,
+     66
+    ]
+   ],
+   [
+    [
+     40,
+     66
+    ],
+    [
+     40,
+     188
+    ]
+   ],
+   [
+    [
+     40,
+     188
+    ],
+    [
+     200,
+     188
+    ]
+   ]
+  ],
+  "gates": [
+   {
+    "pos": [
+     144,
+     66
+    ],
+    "side": "h",
+    "name": "북문"
+   },
+   {
+    "pos": [
+     152,
+     188
+    ],
+    "side": "h",
+    "name": "남문"
+   },
+   {
+    "pos": [
+     40,
+     130
+    ],
+    "side": "v",
+    "name": "서문"
+   }
+  ],
+  "towers": [
+   [
+    40,
+    66
+   ],
+   [
+    40,
+    188
+   ],
+   [
+    204,
+    66
+   ],
+   [
+    200,
+    188
+   ],
+   [
+    40,
+    98
+   ],
+   [
+    40,
+    160
+   ],
+   [
+    96,
+    66
+   ],
+   [
+    196,
+    66
+   ],
+   [
+    100,
+    188
+   ],
+   [
+    196,
+    188
+   ]
+  ]
+ },
+ "no_forest": [
+  [
+   40,
+   66,
+   166,
+   123
+  ]
+ ],
+ "moors": [
+  [
+   0,
+   196,
+   260,
+   54
+  ]
+ ],
+ "folk": [
+  {
+   "area": [
+    100,
+    104,
+    100,
+    56
+   ],
+   "n": 14,
+   "kind": "commoner"
+  },
+  {
+   "area": [
+    42,
+    104,
+    54,
+    40
+   ],
+   "n": 8,
+   "kind": "commoner"
+  },
+  {
+   "area": [
+    42,
+    146,
+    38,
+    40
+   ],
+   "n": 8,
+   "kind": "poor"
+  },
+  {
+   "area": [
+    46,
+    84,
+    96,
+    6
+   ],
+   "n": 5,
+   "kind": "noble"
+  },
+  {
+   "area": [
+    146,
+    92,
+    56,
+    10
+   ],
+   "n": 5,
+   "kind": "guard"
+  },
+  {
+   "area": [
+    140,
+    66,
+    10,
+    36
+   ],
+   "n": 2,
+   "kind": "guard"
+  },
+  {
+   "area": [
+    178,
+    166,
+    22,
+    18
+   ],
+   "n": 4,
+   "kind": "commoner"
+  },
+  {
+   "area": [
+    80,
+    27,
+    44,
+    14
+   ],
+   "n": 14,
+   "kind": "student"
+  },
+  {
+   "area": [
+    66,
+    42,
+    70,
+    3
+   ],
+   "n": 6,
+   "kind": "student"
+  },
+  {
+   "area": [
+    120,
+    264,
+    76,
+    6
+   ],
+   "n": 8,
+   "kind": "sailor"
+  },
+  {
+   "area": [
+    80,
+    326,
+    62,
+    14
+   ],
+   "n": 10,
+   "kind": "norse"
+  },
+  {
+   "area": [
+    96,
+    312,
+    30,
+    6
+   ],
+   "n": 3,
+   "kind": "norse"
+  }
+ ],
+ "open": [
+  [
+   64,
+   6,
+   76,
+   54
+  ],
+  [
+   110,
+   248,
+   96,
+   26
+  ],
+  [
+   72,
+   312,
+   80,
+   32
+  ]
+ ],
+ "ships": [
+  {
+   "id": "sea_crow",
+   "x": 158,
+   "y": 281,
+   "pier": [
+    151.5,
+    280.5
+   ],
+   "to": "ringholm",
+   "name": "바다까마귀호"
+  },
+  {
+   "id": "sea_crow_isle",
+   "x": 118,
+   "y": 305,
+   "pier": [
+    109.5,
+    304.5
+   ],
+   "to": "saltness",
+   "name": "바다까마귀호"
+  },
+  {
+   "id": "gull",
+   "x": 177,
+   "y": 277,
+   "pier": [
+    170.5,
+    276.5
+   ],
+   "to": "vespera",
+   "route": "saltness_vespera",
+   "name": "흰갈매기호",
+   "sprite": "ves_ship"
+  }
+ ],
+ "borders": [
+  {
+   "id": "west_road",
+   "x": 5,
+   "y": 129,
+   "route": "runheim_aurelia_road",
+   "routes": [
+    "runheim_aurelia_road",
+    "runheim_sylvaren_road",
+    "runheim_aurelium_road"
+   ],
+   "name": "서쪽 국경 표석 — 아우렐리아·실바렌 방면"
+  }
+ ],
+ "sea": {
+  "y0": 272,
+  "calm": [
+   114,
+   202
+  ]
+ },
+ "isles": [
+  {
+   "id": "ringholm",
+   "c": [
+    110,
+    340
+   ],
+   "r": [
+    62,
+    30
+   ]
+  },
+  {
+   "id": "skeggen",
+   "c": [
+    238,
+    346
+   ],
+   "r": [
+    48,
+    34
+   ]
+  },
+  {
+   "id": "ravenrock",
+   "c": [
+    262,
+    398
+   ],
+   "r": [
+    20,
+    12
+   ]
+  }
+ ]
+}

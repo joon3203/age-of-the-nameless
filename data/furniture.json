@@ -1,0 +1,365 @@
+{
+ "house_price": 350,
+ "starter": [
+  {
+   "id": "bed_plain",
+   "x": 1,
+   "y": 3
+  }
+ ],
+ "items": {
+  "bed_plain": {
+   "item": "furn_bed",
+   "prop": "bed_plain",
+   "comfort": 10,
+   "bed": true
+  },
+  "table": {
+   "item": "furn_table",
+   "prop": "table",
+   "comfort": 4
+  },
+  "chair": {
+   "item": "furn_chair",
+   "prop": "chair",
+   "comfort": 2
+  },
+  "bookshelf": {
+   "item": "furn_shelf",
+   "prop": "bookshelf",
+   "comfort": 3,
+   "study": true
+  },
+  "rug_red": {
+   "item": "furn_rug",
+   "prop": "rug_red",
+   "comfort": 4,
+   "flat": true
+  },
+  "plant_pot": {
+   "item": "furn_plant",
+   "prop": "plant_pot",
+   "comfort": 2
+  },
+  "chest": {
+   "item": "furn_chest",
+   "prop": "chest",
+   "comfort": 1,
+   "stash": true
+  },
+  "desk": {
+   "item": "furn_desk",
+   "prop": "desk",
+   "comfort": 2,
+   "research": true
+  },
+  "mirror": {
+   "item": "furn_mirror",
+   "prop": "mirror",
+   "comfort": 3,
+   "wardrobe": true
+  },
+  "bench": {
+   "item": "furn_bench",
+   "prop": "bench",
+   "comfort": 3
+  },
+  "barrel": {
+   "item": "furn_barrel",
+   "prop": "barrel",
+   "comfort": 1
+  },
+  "crate": {
+   "item": "furn_crate",
+   "prop": "crate",
+   "comfort": 1,
+   "stash": true
+  },
+  "lamp": {
+   "item": "furn_lamp",
+   "prop": "lamp",
+   "comfort": 3
+  },
+  "brazier": {
+   "item": "furn_brazier",
+   "prop": "brazier",
+   "comfort": 4
+  },
+  "globe": {
+   "item": "furn_globe",
+   "prop": "globe",
+   "comfort": 5,
+   "study": true
+  },
+  "telescope": {
+   "item": "furn_telescope",
+   "prop": "telescope",
+   "comfort": 6,
+   "study": true
+  },
+  "tapestry": {
+   "item": "furn_tapestry",
+   "prop": "tapestry",
+   "comfort": 7
+  },
+  "wall_banner": {
+   "item": "furn_banner",
+   "prop": "wall_banner",
+   "comfort": 3
+  },
+  "cauldron": {
+   "item": "furn_cauldron",
+   "prop": "cauldron",
+   "comfort": 2
+  },
+  "potion_shelf": {
+   "item": "furn_potion_shelf",
+   "prop": "potion_shelf",
+   "comfort": 4
+  },
+  "wardrobe": {
+   "item": "furn_wardrobe",
+   "prop": "wardrobe",
+   "comfort": 4,
+   "wardrobe": true
+  },
+  "fireplace": {
+   "item": "furn_fireplace",
+   "prop": "fireplace",
+   "comfort": 12
+  },
+  "bed_blue": {
+   "item": "furn_bed_blue",
+   "prop": "bed_blue",
+   "comfort": 14,
+   "bed": true
+  },
+  "rug_blue": {
+   "item": "furn_rug_blue",
+   "prop": "rug_blue",
+   "comfort": 5,
+   "flat": true
+  },
+  "rug_purple": {
+   "item": "furn_rug_purple",
+   "prop": "rug_purple",
+   "comfort": 5,
+   "flat": true
+  },
+  "flowerbox": {
+   "item": "furn_flowerbox",
+   "prop": "flowerbox",
+   "comfort": 3
+  },
+  "amphora": {
+   "item": "furn_amphora",
+   "prop": "amphora",
+   "comfort": 2
+  },
+  "ves_statue": {
+   "item": "furn_statue",
+   "prop": "ves_statue",
+   "comfort": 9
+  },
+  "syl_fern": {
+   "item": "furn_fern",
+   "prop": "syl_fern",
+   "comfort": 2
+  },
+  "syl_shrooms": {
+   "item": "furn_shrooms",
+   "prop": "syl_shrooms",
+   "comfort": 3
+  },
+  "syl_lantern": {
+   "item": "furn_lantern_elf",
+   "prop": "syl_lantern",
+   "comfort": 4
+  },
+  "long_table": {
+   "item": "furn_long_table",
+   "prop": "long_table",
+   "comfort": 5
+  },
+  "lectern": {
+   "item": "furn_lectern",
+   "prop": "lectern",
+   "comfort": 3,
+   "study": true
+  },
+  "hay": {
+   "item": "furn_hay",
+   "prop": "hay",
+   "comfort": 1
+  },
+  "bench_2": {
+   "item": "furn_bench",
+   "prop": "bench",
+   "comfort": 3
+  },
+  "barrel_2": {
+   "item": "furn_barrel",
+   "prop": "barrel",
+   "comfort": 1
+  },
+  "crate_2": {
+   "item": "furn_crate",
+   "prop": "crate",
+   "comfort": 1,
+   "stash": true
+  },
+  "lamp_2": {
+   "item": "furn_lamp",
+   "prop": "lamp",
+   "comfort": 3
+  },
+  "brazier_2": {
+   "item": "furn_brazier",
+   "prop": "brazier",
+   "comfort": 4
+  },
+  "globe_2": {
+   "item": "furn_globe",
+   "prop": "globe",
+   "comfort": 5,
+   "study": true
+  },
+  "telescope_2": {
+   "item": "furn_telescope",
+   "prop": "telescope",
+   "comfort": 6,
+   "study": true
+  },
+  "tapestry_2": {
+   "item": "furn_tapestry",
+   "prop": "tapestry",
+   "comfort": 7
+  },
+  "wall_banner_2": {
+   "item": "furn_banner",
+   "prop": "wall_banner",
+   "comfort": 3
+  },
+  "cauldron_2": {
+   "item": "furn_cauldron",
+   "prop": "cauldron",
+   "comfort": 2
+  },
+  "potion_shelf_2": {
+   "item": "furn_potion_shelf",
+   "prop": "potion_shelf",
+   "comfort": 4
+  },
+  "wardrobe_2": {
+   "item": "furn_wardrobe",
+   "prop": "wardrobe",
+   "comfort": 4,
+   "wardrobe": true
+  },
+  "fireplace_2": {
+   "item": "furn_fireplace",
+   "prop": "fireplace",
+   "comfort": 12
+  },
+  "bed_blue_2": {
+   "item": "furn_bed_blue",
+   "prop": "bed_blue",
+   "comfort": 14,
+   "bed": true
+  },
+  "rug_blue_2": {
+   "item": "furn_rug_blue",
+   "prop": "rug_blue",
+   "comfort": 5,
+   "flat": true
+  },
+  "rug_purple_2": {
+   "item": "furn_rug_purple",
+   "prop": "rug_purple",
+   "comfort": 5,
+   "flat": true
+  },
+  "flowerbox_2": {
+   "item": "furn_flowerbox",
+   "prop": "flowerbox",
+   "comfort": 3
+  },
+  "amphora_2": {
+   "item": "furn_amphora",
+   "prop": "amphora",
+   "comfort": 2
+  },
+  "ves_statue_2": {
+   "item": "furn_statue",
+   "prop": "ves_statue",
+   "comfort": 9
+  },
+  "syl_fern_2": {
+   "item": "furn_fern",
+   "prop": "syl_fern",
+   "comfort": 2
+  },
+  "syl_shrooms_2": {
+   "item": "furn_shrooms",
+   "prop": "syl_shrooms",
+   "comfort": 3
+  },
+  "syl_lantern_2": {
+   "item": "furn_lantern_elf",
+   "prop": "syl_lantern",
+   "comfort": 4
+  },
+  "long_table_2": {
+   "item": "furn_long_table",
+   "prop": "long_table",
+   "comfort": 5
+  },
+  "lectern_2": {
+   "item": "furn_lectern",
+   "prop": "lectern",
+   "comfort": 3,
+   "study": true
+  },
+  "hay_2": {
+   "item": "furn_hay",
+   "prop": "hay",
+   "comfort": 1
+  }
+ },
+ "by_item": {
+  "furn_bed": "bed_plain",
+  "furn_table": "table",
+  "furn_chair": "chair",
+  "furn_shelf": "bookshelf",
+  "furn_rug": "rug_red",
+  "furn_plant": "plant_pot",
+  "furn_chest": "chest",
+  "furn_desk": "desk",
+  "furn_mirror": "mirror",
+  "furn_bench": "bench_2",
+  "furn_barrel": "barrel_2",
+  "furn_crate": "crate_2",
+  "furn_lamp": "lamp_2",
+  "furn_brazier": "brazier_2",
+  "furn_globe": "globe_2",
+  "furn_telescope": "telescope_2",
+  "furn_tapestry": "tapestry_2",
+  "furn_banner": "wall_banner_2",
+  "furn_cauldron": "cauldron_2",
+  "furn_potion_shelf": "potion_shelf_2",
+  "furn_wardrobe": "wardrobe_2",
+  "furn_fireplace": "fireplace_2",
+  "furn_bed_blue": "bed_blue_2",
+  "furn_rug_blue": "rug_blue_2",
+  "furn_rug_purple": "rug_purple_2",
+  "furn_flowerbox": "flowerbox_2",
+  "furn_amphora": "amphora_2",
+  "furn_statue": "ves_statue_2",
+  "furn_fern": "syl_fern_2",
+  "furn_shrooms": "syl_shrooms_2",
+  "furn_lantern_elf": "syl_lantern_2",
+  "furn_long_table": "long_table_2",
+  "furn_lectern": "lectern_2",
+  "furn_hay": "hay_2"
+ }
+}

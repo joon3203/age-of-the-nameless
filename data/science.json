@@ -1,0 +1,20 @@
+{
+ "disciplines": {
+  "medicine": {"name": "의학", "field": "의학", "desc": "진료소에서 환자를 치료한다. 실력과 지능이 성공률을, 성공이 수입을 만든다. 스스로 상처를 처치할 수 있다."},
+  "natural": {"name": "자연철학 (물리·화학)", "field": "물리학", "desc": "실험실에서 정해진 발명을 하나씩 완성한다. 발명은 도시를 바꾸고 왕실 후원금을 부른다. 마법사들은 싫어한다."},
+  "biology": {"name": "생물학", "field": "생물학", "desc": "대학 사육장의 크리처를 돌보며 돌연변이를 찾는다. 드물게 전설급 변이를 발견하면 이름이 남는다."},
+  "mathematics": {"name": "수학", "field": "수학", "desc": "증명 문제를 풀어 학회에 제출한다. 맞히면 상금과 논문 실적."}
+ },
+ "clinic": {"hours": 3, "patients": [2, 4], "pay": 9, "pay_per_rank": 4, "base_success": 0.45, "level_mul": 0.006, "int_mul": 0.02},
+ "pens": {"hours": 2, "mutation": 0.12, "legendary": 0.015, "prize": 60, "legendary_prize": 220},
+ "proof": {"hours": 2, "prize": 18, "prize_per_rank": 6},
+ "professor": {"rank": 2, "salary": 40, "salary_per_rank": 15},
+ "patronage_per_invention": 15,
+ "inventions": [
+  {"id": "lantern", "name": "반사경 등불", "level": 20, "gold": 30, "items": {"nails": 1}, "fame": 4, "desc": "등불 뒤에 닦은 쇠를 대어 빛을 모은다. 밤의 시야가 넓어진다."},
+  {"id": "waterwheel", "name": "물레방아 수차", "level": 35, "gold": 60, "items": {"nails": 2, "plank": 2}, "fame": 6, "desc": "강물로 맷돌과 물대기를 돌린다. 밭의 수확이 늘어난다."},
+  {"id": "telescope", "name": "굴절 망원경", "level": 45, "gold": 90, "items": {"crystal": 1}, "fame": 10, "desc": "유리 두 장으로 별을 끌어당긴다. 대학이 들썩인다."},
+  {"id": "powder", "name": "흑색 화약", "level": 60, "gold": 120, "items": {"glowcap": 2}, "fame": 12, "desc": "숯·유황·초석. 성벽의 방어가 단단해지고, 마법사들은 마법의 종말이라며 분노한다."},
+  {"id": "press", "name": "활자 인쇄기", "level": 75, "gold": 200, "items": {"nails": 3, "plank": 3}, "fame": 30, "desc": "책이 싸지고 말이 빨라진다. 이 시대를 바꾼 발명으로 기억될 것이다."}
+ ]
+}

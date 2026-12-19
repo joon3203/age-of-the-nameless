@@ -1,0 +1,788 @@
+{
+ "solveig": {
+  "name": "솔베이그 잡화점",
+  "buy_markup": 1.0,
+  "sell_markdown": 0.45,
+  "stock": [
+   "bread",
+   "seed_wheat",
+   "apple",
+   "waterskin",
+   "potion_hp",
+   "potion_st",
+   "bandage",
+   "armor_tunic",
+   "book_bestiary",
+   "book_method",
+   "furn_chair",
+   "furn_table",
+   "furn_rug",
+   "furn_plant",
+   "furn_chest",
+   "furn_bed",
+   "furn_shelf",
+   "furn_desk",
+   "seed",
+   "rod",
+   "worm",
+   "cheese",
+   "honey",
+   "egg",
+   "milk",
+   "carrot",
+   "onion",
+   "shovel",
+   "lantern_hand",
+   "candle_scented",
+   "furn_barrel",
+   "furn_crate",
+   "furn_bench",
+   "furn_lamp",
+   "furn_wardrobe",
+   "furn_rug_blue",
+   "hay_bale"
+  ],
+  "buys": [
+   "material",
+   "valuable",
+   "food",
+   "book",
+   "weapon",
+   "armor",
+   "drink",
+   "potion",
+   "furniture",
+   "seed",
+   "gift",
+   "critter"
+  ]
+ },
+ "brun": {
+  "name": "브룬의 대장간",
+  "buy_markup": 1.0,
+  "sell_markdown": 0.5,
+  "stock": [
+   "dagger",
+   "sword_iron",
+   "axe",
+   "armor_leather",
+   "armor_chain",
+   "sword_steel",
+   "ring",
+   "whetstone",
+   "armor_kit"
+  ],
+  "buys": [
+   "weapon",
+   "armor",
+   "material"
+  ],
+  "rank_gate": {
+   "sword_steel": [
+    "hunter",
+    2
+   ]
+  }
+ },
+ "harald": {
+  "name": "붉은 사슴 여관",
+  "buy_markup": 1.0,
+  "sell_markdown": 0.4,
+  "stock": [
+   "stew",
+   "ale",
+   "bread",
+   "meat_cooked",
+   "sausage",
+   "porridge",
+   "cider",
+   "apple_pie",
+   "chestnut"
+  ],
+  "buys": [
+   "meat",
+   "food",
+   "material"
+  ],
+  "room": 8
+ },
+ "torbjorn": {
+  "name": "헌터 길드 매입소",
+  "buy_markup": 1.1,
+  "sell_markdown": 0.7,
+  "stock": [
+   "potion_hp",
+   "armor_hunter",
+   "book_bestiary"
+  ],
+  "buys": [
+   "material"
+  ]
+ },
+ "ilianel": {
+  "name": "마법학교 매점",
+  "buy_markup": 1.0,
+  "sell_markdown": 0.6,
+  "stock": [
+   "potion_mp",
+   "staff_oak",
+   "armor_robe",
+   "book_fire",
+   "book_basic_magic",
+   "tea_herb",
+   "furn_cauldron",
+   "furn_potion_shelf"
+  ],
+  "buys": [
+   "crystal",
+   "glowcap",
+   "gel_mut",
+   "gel",
+   "herb"
+  ],
+  "rank_gate": {
+   "book_fire": [
+    "mage",
+    0
+   ],
+   "armor_robe": [
+    "mage",
+    0
+   ]
+  }
+ },
+ "astrid": {
+  "name": "대학 서점",
+  "buy_markup": 1.0,
+  "sell_markdown": 0.5,
+  "stock": [
+   "book_method",
+   "book_bestiary",
+   "book_basic_magic",
+   "armor_student",
+   "poem_book",
+   "furn_lectern"
+  ],
+  "buys": [
+   "book"
+  ]
+ },
+ "mira": {
+  "name": "장물 거래",
+  "buy_markup": 1.4,
+  "sell_markdown": 0.35,
+  "stock": [
+   "armor_outlaw",
+   "dagger"
+  ],
+  "buys": [
+   "valuable",
+   "material",
+   "weapon",
+   "armor",
+   "food",
+   "book"
+  ],
+  "fence": true
+ },
+ "einar_buy": {
+  "name": "에이나르의 표본 매입",
+  "owner": "einar",
+  "buy_markup": 1.0,
+  "sell_markdown": 1.1,
+  "stock": [],
+  "buys_ids": [
+   "pelt_mut",
+   "gel_mut",
+   "crystal"
+  ],
+  "buys": [
+   "curio",
+   "critter"
+  ],
+  "respect": true
+ },
+ "gunhild": {
+  "name": "군힐드의 생선 가판",
+  "buy_markup": 1.1,
+  "sell_markdown": 0.65,
+  "stock": [
+   "worm",
+   "fish_minnow",
+   "fish_carp"
+  ],
+  "buys": [
+   "food"
+  ]
+ },
+ "bardo": {
+  "name": "바르도의 외지 물건",
+  "buy_markup": 1.3,
+  "sell_markdown": 0.5,
+  "stock": [
+   "spice",
+   "gem",
+   "potion_hp",
+   "glowcap",
+   "perfume",
+   "music_box",
+   "locket",
+   "figs",
+   "furn_globe",
+   "furn_telescope",
+   "furn_tapestry",
+   "furn_rug_purple",
+   "ribbon_silk",
+   "comb_silver"
+  ],
+  "buys": [
+   "valuable",
+   "material",
+   "curio",
+   "gift"
+  ]
+ },
+ "elin": {
+  "name": "엘린의 재단소 (옷·모자·염료·이발)",
+  "buy_markup": 1.0,
+  "sell_markdown": 0.45,
+  "stock": [
+   "cloth_traveler",
+   "cloth_green",
+   "cloth_blue",
+   "cloth_red",
+   "cloth_apron",
+   "dress_green",
+   "dress_red",
+   "dress_blue",
+   "cloth_noble",
+   "cloth_doublet",
+   "cloth_merchant",
+   "cloth_noble_gown",
+   "cloth_bard",
+   "cloth_summer",
+   "cloth_festival",
+   "cloth_black_coat",
+   "cloth_scholar",
+   "cloth_monk",
+   "cloth_tunic_ochre",
+   "cloth_tunic_sky",
+   "cloth_tunic_plum",
+   "cloth_tunic_rust",
+   "dress_plum",
+   "dress_gold",
+   "dress_snow",
+   "cloth_captain",
+   "hat_feather",
+   "hat_beret",
+   "hat_straw",
+   "hat_wide",
+   "hat_scholar",
+   "hat_headband",
+   "hat_bandana",
+   "dye_crimson",
+   "dye_sky",
+   "dye_forest",
+   "dye_gold",
+   "dye_plum",
+   "dye_snow",
+   "dye_char",
+   "dye_rose",
+   "dye_wash",
+   "furn_mirror"
+  ],
+  "buys": [
+   "armor",
+   "hat",
+   "dye"
+  ]
+ },
+ "grim": {
+  "name": "검은 까마귀 선술집",
+  "buy_markup": 0.85,
+  "sell_markdown": 0.35,
+  "stock": [
+   "ale",
+   "bread",
+   "stew"
+  ],
+  "buys": [
+   "valuable",
+   "food"
+  ],
+  "room": 4
+ },
+ "nimril": {
+  "name": "니므릴의 약초 천막",
+  "buy_markup": 1.0,
+  "sell_markdown": 0.55,
+  "stock": [
+   "potion_hp",
+   "potion_st",
+   "bandage",
+   "elf_tonic",
+   "elven_bread",
+   "moonpetal"
+  ],
+  "buys": [
+   "herb",
+   "glowcap",
+   "moonpetal",
+   "frostmoss",
+   "venom_sac",
+   "spider_silk"
+  ],
+  "fact_gate": {
+   "elf_tonic": "q_elf_1_done"
+  }
+ },
+ "elowen": {
+  "name": "엘로웬의 베틀",
+  "buy_markup": 1.0,
+  "sell_markdown": 0.5,
+  "stock": [
+   "cloth_elf_ranger",
+   "cloth_elf_gown",
+   "cloth_elf_robe",
+   "cloth_summer",
+   "dress_snow",
+   "hat_silver_circlet",
+   "hat_flower",
+   "hat_headband",
+   "dye_forest",
+   "dye_sky",
+   "dye_snow",
+   "dye_rose",
+   "elf_blade"
+  ],
+  "buys": [
+   "spider_silk",
+   "armor"
+  ],
+  "fact_gate": {
+   "cloth_elf_robe": "q_elf_1_done",
+   "hat_silver_circlet": "q_elf_1_done",
+   "elf_blade": "q_elf_2_done"
+  }
+ },
+ "marta": {
+  "name": "소금곶 주막",
+  "buy_markup": 1.0,
+  "sell_markdown": 0.4,
+  "stock": [
+   "ale",
+   "mead",
+   "fish_dried",
+   "stew",
+   "bread",
+   "crab_meat",
+   "salted_pork",
+   "cider",
+   "chestnut"
+  ],
+  "buys": [
+   "food",
+   "meat",
+   "crab_meat"
+  ],
+  "room": 6
+ },
+ "torgeir": {
+  "name": "토르게일의 대장간",
+  "buy_markup": 1.0,
+  "sell_markdown": 0.5,
+  "stock": [
+   "seax",
+   "axe_bearded",
+   "sword_viking",
+   "armor_gambeson",
+   "armor_shieldmaiden",
+   "cloth_viking",
+   "hat_horned",
+   "whetstone",
+   "armor_kit"
+  ],
+  "buys": [
+   "weapon",
+   "armor",
+   "material"
+  ],
+  "fact_gate": {
+   "sword_viking": "q_isle_3_done"
+  }
+ },
+ "aslaug": {
+  "name": "아스라우그의 교역소",
+  "buy_markup": 1.05,
+  "sell_markdown": 0.6,
+  "stock": [
+   "mead",
+   "fish_dried",
+   "cloth_fur_coat",
+   "cloth_viking",
+   "cloth_skald",
+   "cloth_sailor",
+   "hat_fur",
+   "hat_hood_fur",
+   "hat_bandana",
+   "dye_crimson",
+   "dye_char",
+   "dye_gold",
+   "amber",
+   "rune_charm",
+   "cloth_jarl",
+   "hat_gold_crown",
+   "salted_pork",
+   "feather",
+   "furn_brazier",
+   "furn_banner",
+   "furn_fireplace",
+   "furn_hay",
+   "camp_kit"
+  ],
+  "buys": [
+   "material",
+   "valuable",
+   "food"
+  ],
+  "fact_gate": {
+   "cloth_jarl": "q_isle_4_done",
+   "hat_gold_crown": "q_isle_4_done"
+  }
+ },
+ "heid": {
+  "name": "볼바의 오두막",
+  "buy_markup": 1.0,
+  "sell_markdown": 0.6,
+  "stock": [
+   "rune_charm",
+   "potion_mp",
+   "cloth_seer",
+   "hat_hood_fur",
+   "frostmoss"
+  ],
+  "buys": [
+   "frostmoss",
+   "crystal",
+   "draugr_ring",
+   "venom_sac"
+  ]
+ },
+ "ves_bianca": {
+  "name": "은고래 주막",
+  "buy_markup": 1.1,
+  "sell_markdown": 0.4,
+  "stock": [
+   "dish_fish_stew",
+   "dish_grilled_fish",
+   "bread",
+   "mead",
+   "ale",
+   "waterskin",
+   "wine_red",
+   "grapes",
+   "figs",
+   "olives",
+   "spiced_wine",
+   "cream_pastry"
+  ],
+  "buys": [
+   "food",
+   "material"
+  ],
+  "room": 7
+ },
+ "ves_teo": {
+  "name": "초승달 시장 — 테오의 좌판",
+  "buy_markup": 1.05,
+  "sell_markdown": 0.55,
+  "stock": [
+   "apple",
+   "bread",
+   "fish_dried",
+   "spice",
+   "crab_meat",
+   "waterskin",
+   "bandage",
+   "hat_straw",
+   "cloth_summer",
+   "cloth_sailor",
+   "dye_sky",
+   "dye_gold",
+   "peach",
+   "cherry",
+   "grape_juice",
+   "perfume",
+   "hand_mirror",
+   "furn_amphora",
+   "furn_flowerbox",
+   "furn_statue",
+   "furn_bed_blue"
+  ],
+  "buys": [
+   "material",
+   "valuable",
+   "food",
+   "weapon",
+   "armor",
+   "curio",
+   "gift"
+  ],
+  "buys_ids": [
+   "amber",
+   "pelt_wolf",
+   "frost_pelt",
+   "bear_pelt"
+  ]
+ },
+ "ves_mirella": {
+  "name": "미렐라 유리 공방",
+  "buy_markup": 1.15,
+  "sell_markdown": 0.6,
+  "stock": [
+   "potion_hp",
+   "potion_mp",
+   "potion_st",
+   "elf_tonic",
+   "gem",
+   "furn_mirror",
+   "pendant",
+   "perfume",
+   "glass_bead"
+  ],
+  "buys": [
+   "valuable",
+   "potion",
+   "curio"
+  ],
+  "buys_ids": [
+   "crystal",
+   "gem",
+   "amber"
+  ]
+ },
+ "au_livia": {
+  "name": "황금 이삭 역참",
+  "buy_markup": 1.1,
+  "sell_markdown": 0.4,
+  "stock": [
+   "stew",
+   "meat_cooked",
+   "bread",
+   "ale",
+   "mead",
+   "waterskin",
+   "bandage",
+   "ham",
+   "porridge",
+   "cider",
+   "spiced_wine"
+  ],
+  "buys": [
+   "food",
+   "material"
+  ],
+  "room": 6
+ },
+ "au_vera": {
+  "name": "베라의 빵 좌판",
+  "buy_markup": 1.25,
+  "sell_markdown": 0.5,
+  "stock": [
+   "bread",
+   "apple",
+   "elven_bread",
+   "spice",
+   "waterskin",
+   "honey_cake",
+   "apple_pie",
+   "berry_tart",
+   "cream_pastry"
+  ],
+  "buys": [
+   "food"
+  ],
+  "buys_ids": [
+   "wheat",
+   "apple"
+  ]
+ },
+ "au_drusus": {
+  "name": "베르나 곡물 창고",
+  "buy_markup": 1.4,
+  "sell_markdown": 0.6,
+  "stock": [
+   "wheat",
+   "seed_wheat",
+   "seed",
+   "turnip",
+   "nails",
+   "plank",
+   "cloth_tunic_ochre",
+   "hat_straw",
+   "carrot",
+   "onion",
+   "egg",
+   "milk",
+   "pear",
+   "plum",
+   "shovel",
+   "furn_long_table",
+   "furn_lectern",
+   "furn_barrel",
+   "furn_crate",
+   "furn_hay",
+   "hay_bale"
+  ],
+  "buys": [
+   "material",
+   "food",
+   "critter"
+  ],
+  "buys_ids": [
+   "wheat",
+   "turnip"
+  ]
+ },
+ "syl_galen": {
+  "name": "이끼 등불 객사",
+  "buy_markup": 1.1,
+  "sell_markdown": 0.4,
+  "stock": [
+   "elven_bread",
+   "stew",
+   "mead",
+   "apple",
+   "waterskin",
+   "tea_herb",
+   "mushroom_skewer",
+   "honey",
+   "berry_tart"
+  ],
+  "buys": [
+   "food",
+   "material"
+  ],
+  "room": 5
+ },
+ "syl_oren": {
+  "name": "오렌의 활방",
+  "buy_markup": 1.2,
+  "sell_markdown": 0.5,
+  "stock": [
+   "elf_blade",
+   "dagger",
+   "armor_hunter",
+   "cloth_elf_ranger",
+   "spider_silk",
+   "plank",
+   "figurine",
+   "furn_lantern_elf",
+   "furn_fern",
+   "furn_shrooms"
+  ],
+  "buys": [
+   "material",
+   "weapon"
+  ],
+  "buys_ids": [
+   "spider_silk",
+   "pelt_wolf",
+   "plank"
+  ]
+ },
+ "syl_nimue": {
+  "name": "니무에의 약초방",
+  "buy_markup": 1.1,
+  "sell_markdown": 0.6,
+  "stock": [
+   "elf_tonic",
+   "potion_hp",
+   "potion_mp",
+   "bandage",
+   "herb",
+   "moonpetal",
+   "tea_herb",
+   "candle_scented",
+   "bouquet"
+  ],
+  "buys": [
+   "potion",
+   "material",
+   "critter"
+  ],
+  "buys_ids": [
+   "herb",
+   "glowcap",
+   "moonpetal",
+   "frostmoss"
+  ]
+ },
+ "au_c_fortuna": {
+  "name": "붉은 투구 주점",
+  "buy_markup": 1.15,
+  "sell_markdown": 0.4,
+  "stock": [
+   "stew",
+   "ham",
+   "sausage",
+   "bread",
+   "wine_red",
+   "spiced_wine",
+   "cider",
+   "olives",
+   "waterskin"
+  ],
+  "buys": [
+   "food",
+   "drink"
+  ],
+  "room": 9
+ },
+ "au_c_vulcan": {
+  "name": "제국 대장간",
+  "buy_markup": 1.2,
+  "sell_markdown": 0.5,
+  "stock": [
+   "sword_steel",
+   "sword_iron",
+   "dagger",
+   "axe",
+   "armor_chain",
+   "armor_leather",
+   "armor_gambeson",
+   "shovel",
+   "whetstone",
+   "armor_kit",
+   "camp_kit"
+  ],
+  "buys": [
+   "weapon",
+   "armor",
+   "material"
+  ]
+ },
+ "au_c_marius": {
+  "name": "마리우스의 동방 물건",
+  "buy_markup": 1.35,
+  "sell_markdown": 0.55,
+  "stock": [
+   "perfume",
+   "music_box",
+   "locket",
+   "comb_silver",
+   "spice",
+   "gem",
+   "cloth_noble_gown",
+   "cloth_doublet",
+   "furn_tapestry",
+   "furn_statue",
+   "furn_globe"
+  ],
+  "buys": [
+   "valuable",
+   "gift",
+   "curio"
+  ]
+ }
+}

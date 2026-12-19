@@ -1,0 +1,191 @@
+{
+ "genres": {
+  "tragedy": "비극",
+  "romance": "연애담",
+  "adventure": "모험담",
+  "horror": "괴담",
+  "satire": "풍자극"
+ },
+ "inspirations": [
+  {
+   "id": "river",
+   "name": "강물의 노래",
+   "tags": [
+    "romance",
+    "adventure"
+   ],
+   "when": {
+    "counter_above": {
+     "fish_caught": 3
+    }
+   }
+  },
+  {
+   "id": "wolves",
+   "name": "늑대가 우는 밤",
+   "tags": [
+    "adventure",
+    "horror"
+   ],
+   "when": {
+    "counter_above": {
+     "kills_wolf": 3
+    }
+   }
+  },
+  {
+   "id": "jail",
+   "name": "감옥의 벽",
+   "tags": [
+    "tragedy",
+    "satire"
+   ],
+   "when": {
+    "jailed": 1
+   }
+  },
+  {
+   "id": "gallows",
+   "name": "교수대의 까마귀",
+   "tags": [
+    "horror",
+    "tragedy"
+   ],
+   "when": {
+    "zone_seen": "gallows_hill"
+   }
+  },
+  {
+   "id": "dead",
+   "name": "무덤에서 일어난 것",
+   "tags": [
+    "horror"
+   ],
+   "when": {
+    "counter_above": {
+     "kills_ghoul": 1
+    }
+   }
+  },
+  {
+   "id": "wedding",
+   "name": "세계수 아래 혼례",
+   "tags": [
+    "romance"
+   ],
+   "when": {
+    "fact": "married"
+   }
+  },
+  {
+   "id": "famine",
+   "name": "검게 마른 이삭",
+   "tags": [
+    "tragedy",
+    "satire"
+   ],
+   "when": {
+    "fact": "famine"
+   }
+  },
+  {
+   "id": "revolt",
+   "name": "광장의 횃불",
+   "tags": [
+    "tragedy",
+    "adventure",
+    "satire"
+   ],
+   "when": {
+    "counter_above": {
+     "battles_total": 1
+    }
+   }
+  },
+  {
+   "id": "slums",
+   "name": "까마귀 골목의 겨울",
+   "tags": [
+    "tragedy",
+    "satire"
+   ],
+   "when": {
+    "zone_seen": "slums"
+   }
+  },
+  {
+   "id": "nobles",
+   "name": "귀족 거리의 가면무도",
+   "tags": [
+    "satire",
+    "romance"
+   ],
+   "when": {
+    "zone_seen": "noble_row"
+   }
+  },
+  {
+   "id": "moor",
+   "name": "망자의 황야",
+   "tags": [
+    "horror",
+    "adventure"
+   ],
+   "when": {
+    "zone_seen": "barrow_moor"
+   }
+  },
+  {
+   "id": "festival",
+   "name": "강가 축제의 등불",
+   "tags": [
+    "romance"
+   ],
+   "when": {
+    "counter_above": {
+     "festivals_seen": 1
+    }
+   }
+  },
+  {
+   "id": "tax",
+   "name": "세리의 장부",
+   "tags": [
+    "satire"
+   ],
+   "when": {
+    "counter_above": {
+     "taxes_paid": 2
+    }
+   }
+  },
+  {
+   "id": "quarry",
+   "name": "옛 채석장의 룬",
+   "tags": [
+    "adventure",
+    "horror"
+   ],
+   "when": {
+    "zone_seen": "old_quarry"
+   }
+  }
+ ],
+ "places": {
+  "old_oak": "늙은 참나무",
+  "gallows_hill": "교수대 언덕",
+  "riverside": "강변",
+  "graveyard": "공동묘지",
+  "castle_gate": "성채 앞"
+ },
+ "sessions": 3,
+ "session_hours": 3,
+ "sale_weeks": 4,
+ "sale_mul": 7,
+ "censor_regimes": [
+  "junta",
+  "occupied",
+  "monarchy"
+ ],
+ "censor_chance": 0.5
+}

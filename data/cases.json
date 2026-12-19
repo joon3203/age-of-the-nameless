@@ -1,0 +1,45 @@
+{
+ "debt": {
+  "amount": 120,
+  "days": 7,
+  "work_shifts": 3,
+  "negotiate_trust": 20,
+  "negotiate_cha": 7,
+  "start_day": 2
+ },
+ "dispute": {
+  "start_day": 3,
+  "days": 5,
+  "split_cost": 15
+ },
+ "pendant": {
+  "start_day": 2,
+  "mira_pays": 60
+ },
+ "boat": {
+  "planks": 4,
+  "plank_price": 5,
+  "nails_price": 10,
+  "work": 2,
+  "orm_price": 80,
+  "trust": 25
+ },
+ "thief": {
+  "start_day": 4,
+  "watch_from": 22,
+  "watch_to": 2,
+  "reward": 30,
+  "orm_debt": 40,
+  "jail_days": 5
+ },
+ "toll": {
+  "start_day": 5,
+  "days": 5,
+  "signatures": [
+   "asbjorn",
+   "gunhild",
+   "sten"
+  ],
+  "compromise_council": 20
+ }
+}

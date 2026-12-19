@@ -1,0 +1,6305 @@
+{
+ "harald": {
+  "name": "하랄드",
+  "race": "human",
+  "job": "여관 주인",
+  "role": "inn",
+  "faction": "citizens",
+  "look": {
+   "body": "human",
+   "outfit": "tunic_red",
+   "hair": "beard",
+   "hair_color": "brown"
+  },
+  "home": "house1",
+  "personality": "jovial",
+  "likes": [
+   "ale",
+   "meat_cooked",
+   "cheese",
+   "sausage"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 300,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 23,
+    "at": "inn_counter"
+   },
+   {
+    "from": 23,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "family": {
+   "daughter": "inga"
+  },
+  "desire": "여관을 룬하임 최고의 쉼터로 만드는 것",
+  "friends": [
+   "sten",
+   "torbjorn",
+   "farmer"
+  ],
+  "rivals": [
+   "brun"
+  ],
+  "values": "손님 대접, 평화",
+  "activity": "요리",
+  "hates_acts": [
+   "brawl"
+  ],
+  "problem": "화덕이 다시 갈라졌다. 브룬이 엉터리로 고친 탓이라고 믿는다.",
+  "likes_act": "요리, 노래 듣기",
+  "hates_act": "싸움, 음식 낭비",
+  "invite": "meal",
+  "core": true
+ },
+ "inga": {
+  "name": "잉가",
+  "race": "human",
+  "job": "여관 일꾼",
+  "role": "citizen",
+  "faction": "citizens",
+  "look": {
+   "body": "human",
+   "outfit": "dress_green",
+   "hair": "bun",
+   "hair_color": "blond"
+  },
+  "home": "house1",
+  "personality": "curious",
+  "likes": [
+   "flower",
+   "apple",
+   "book_bestiary",
+   "bouquet",
+   "ribbon_silk"
+  ],
+  "dislikes": [
+   "fang"
+  ],
+  "wealth": 20,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 9,
+    "at": "well"
+   },
+   {
+    "from": 9,
+    "to": 12,
+    "at": "inn_floor"
+   },
+   {
+    "from": 12,
+    "to": 14,
+    "at": "market"
+   },
+   {
+    "from": 14,
+    "to": 21,
+    "at": "inn_floor"
+   },
+   {
+    "from": 21,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "family": {
+   "father": "harald"
+  },
+  "desire": "마을 밖 세상을 보는 것",
+  "romance": true
+ },
+ "brun": {
+  "name": "브룬",
+  "race": "dwarf",
+  "job": "대장장이",
+  "role": "smith",
+  "faction": "citizens",
+  "look": {
+   "body": "dwarf",
+   "outfit": "smith",
+   "hair": "bald_beard",
+   "hair_color": "red"
+  },
+  "home": "house4",
+  "personality": "gruff",
+  "likes": [
+   "iron_ore",
+   "ale",
+   "tusk"
+  ],
+  "dislikes": [
+   "flower"
+  ],
+  "wealth": 400,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 19,
+    "at": "smithy_anvil"
+   },
+   {
+    "from": 19,
+    "to": 22,
+    "at": "inn_floor"
+   },
+   {
+    "from": 22,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "드워프도 길드 의원이 될 수 있다는 걸 증명하는 것",
+  "friends": [
+   "gunnar",
+   "sten"
+  ],
+  "rivals": [
+   "harald"
+  ]
+ },
+ "solveig": {
+  "name": "솔베이그",
+  "race": "human",
+  "job": "잡화상",
+  "role": "shop",
+  "faction": "citizens",
+  "xenophobe": true,
+  "look": {
+   "body": "human",
+   "outfit": "apron",
+   "hair": "bob",
+   "hair_color": "red"
+  },
+  "home": "house2",
+  "personality": "shrewd",
+  "likes": [
+   "gem",
+   "coin_pouch",
+   "honey",
+   "music_box"
+  ],
+  "dislikes": [
+   "gel",
+   "meat"
+  ],
+  "wealth": 600,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 19,
+    "at": "shop_counter"
+   },
+   {
+    "from": 19,
+    "to": 21,
+    "at": "market"
+   },
+   {
+    "from": 21,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "돈, 그리고 안정",
+  "friends": [
+   "liv",
+   "odil"
+  ],
+  "rivals": [
+   "farmer"
+  ]
+ },
+ "torbjorn": {
+  "name": "토르비에른",
+  "race": "human",
+  "job": "헌터 길드장",
+  "role": "guild",
+  "faction": "guild",
+  "look": {
+   "body": "human",
+   "outfit": "leather",
+   "hair": "beard",
+   "hair_color": "gray"
+  },
+  "home": "house5",
+  "personality": "stern",
+  "likes": [
+   "pelt_mut",
+   "ale",
+   "fang"
+  ],
+  "dislikes": [],
+  "wealth": 500,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "guild_desk"
+   },
+   {
+    "from": 20,
+    "to": 23,
+    "at": "inn_floor"
+   },
+   {
+    "from": 23,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "검은 숲을 다시 사람의 땅으로",
+  "friends": [
+   "harald",
+   "sigrid"
+  ],
+  "problem": "쓸 만한 헌터가 모자라다.",
+  "values": "용기, 책임",
+  "likes_act": "사냥 이야기, 술",
+  "hates_act": "비겁함, 의뢰 포기",
+  "invite": "meal",
+  "rivals": [
+   "helga"
+  ],
+  "core": true
+ },
+ "sigrid": {
+  "name": "시그리드",
+  "race": "human2",
+  "job": "B급 헌터",
+  "role": "hunter",
+  "faction": "guild",
+  "look": {
+   "body": "human2",
+   "outfit": "hunter",
+   "hair": "long",
+   "hair_color": "red"
+  },
+  "home": "house5",
+  "personality": "proud",
+  "likes": [
+   "sword_iron",
+   "potion_hp",
+   "pelt_wolf",
+   "sausage",
+   "ham"
+  ],
+  "dislikes": [
+   "flower"
+  ],
+  "wealth": 150,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 9,
+    "at": "guild_floor"
+   },
+   {
+    "from": 9,
+    "to": 16,
+    "at": "north_gate"
+   },
+   {
+    "from": 16,
+    "to": 20,
+    "at": "guild_floor"
+   },
+   {
+    "from": 20,
+    "to": 23,
+    "at": "inn_floor"
+   },
+   {
+    "from": 23,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "S급 헌터",
+  "romance": true,
+  "friends": [
+   "torbjorn"
+  ]
+ },
+ "einar": {
+  "name": "에이나르 교수",
+  "race": "human",
+  "job": "생물학 교수",
+  "role": "professor",
+  "faction": "university",
+  "look": {
+   "body": "human",
+   "outfit": "robe_master",
+   "hair": "bald_beard",
+   "hair_color": "white"
+  },
+  "home": "house3",
+  "personality": "pedantic",
+  "likes": [
+   "pelt_mut",
+   "gel_mut",
+   "book_old",
+   "fossil_shell",
+   "fossil_fern",
+   "beetle_jewel"
+  ],
+  "dislikes": [
+   "ale"
+  ],
+  "wealth": 350,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 12,
+    "at": "uni_podium"
+   },
+   {
+    "from": 12,
+    "to": 13,
+    "at": "inn_floor"
+   },
+   {
+    "from": 13,
+    "to": 18,
+    "at": "uni_desk"
+   },
+   {
+    "from": 18,
+    "to": 22,
+    "at": "library_desk"
+   },
+   {
+    "from": 22,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "desire": "변이 현상의 법칙을 밝히는 것",
+  "friends": [
+   "astrid",
+   "kael"
+  ],
+  "problem": "연구비가 끊길까 봐 늘 초조하다.",
+  "values": "증거, 호기심",
+  "likes_act": "토론, 표본 관찰",
+  "hates_act": "미신, 연구 방해",
+  "invite": "meal",
+  "rivals": [
+   "helga",
+   "roan"
+  ],
+  "core": true
+ },
+ "astrid": {
+  "name": "아스트리드",
+  "race": "human",
+  "job": "사서",
+  "role": "librarian",
+  "faction": "university",
+  "look": {
+   "body": "human",
+   "outfit": "robe_student",
+   "hair": "bun",
+   "hair_color": "silver"
+  },
+  "home": "house3",
+  "personality": "quiet",
+  "likes": [
+   "book_method",
+   "flower",
+   "herb",
+   "poem_book",
+   "candle_scented"
+  ],
+  "dislikes": [
+   "meat"
+  ],
+  "wealth": 80,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 21,
+    "at": "library_counter"
+   },
+   {
+    "from": 21,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "아무도 책을 훔치지 않는 것",
+  "romance": true,
+  "friends": [
+   "einar"
+  ]
+ },
+ "roan": {
+  "name": "로안",
+  "race": "human2",
+  "job": "대학생",
+  "role": "student",
+  "faction": "university",
+  "look": {
+   "body": "human2",
+   "outfit": "robe_student",
+   "hair": "spiky",
+   "hair_color": "black"
+  },
+  "home": "inn",
+  "personality": "competitive",
+  "likes": [
+   "book_method",
+   "ale",
+   "cider",
+   "old_coin"
+  ],
+  "dislikes": [],
+  "wealth": 15,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 12,
+    "at": "uni_seat"
+   },
+   {
+    "from": 12,
+    "to": 14,
+    "at": "market"
+   },
+   {
+    "from": 14,
+    "to": 19,
+    "at": "library_seat"
+   },
+   {
+    "from": 19,
+    "to": 23,
+    "at": "inn_floor"
+   },
+   {
+    "from": 23,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "desire": "너보다 먼저 학사가 되는 것",
+  "romance": true
+ },
+ "ilianel": {
+  "name": "일리아넬",
+  "race": "elf",
+  "job": "마법학교 교장",
+  "role": "headmaster",
+  "faction": "mages",
+  "look": {
+   "body": "elf",
+   "outfit": "robe_master",
+   "hair": "long",
+   "hair_color": "white"
+  },
+  "home": "mage",
+  "personality": "aloof",
+  "likes": [
+   "crystal",
+   "glowcap",
+   "gel_mut"
+  ],
+  "dislikes": [
+   "axe"
+  ],
+  "wealth": 700,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 22,
+    "at": "mage_office"
+   },
+   {
+    "from": 22,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "마법이 과학의 하위 학문으로 취급되지 않게 하는 것"
+ },
+ "kael": {
+  "name": "카엘",
+  "race": "human",
+  "job": "마법 교사",
+  "role": "teacher",
+  "faction": "mages",
+  "look": {
+   "body": "human",
+   "outfit": "robe_mage",
+   "hair": "short",
+   "hair_color": "black"
+  },
+  "home": "mage",
+  "personality": "kind",
+  "likes": [
+   "crystal",
+   "potion_mp",
+   "stew",
+   "figurine",
+   "arrowhead"
+  ],
+  "dislikes": [],
+  "wealth": 120,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 12,
+    "at": "mage_lectern"
+   },
+   {
+    "from": 12,
+    "to": 13,
+    "at": "market"
+   },
+   {
+    "from": 13,
+    "to": 18,
+    "at": "mage_circle"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "inn_floor"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "desire": "평민 출신 마법사를 길러내는 것",
+  "romance": true
+ },
+ "helga": {
+  "name": "헬가 고위사제",
+  "race": "human",
+  "job": "고위사제",
+  "role": "priest",
+  "faction": "temple",
+  "look": {
+   "body": "human",
+   "outfit": "robe_priest",
+   "hair": "long",
+   "hair_color": "gray"
+  },
+  "home": "temple",
+  "personality": "devout",
+  "likes": [
+   "herb",
+   "flower",
+   "bread",
+   "candle_scented",
+   "bouquet"
+  ],
+  "dislikes": [
+   "gel_mut",
+   "pelt_mut",
+   "crystal"
+  ],
+  "wealth": 200,
+  "schedule": [
+   {
+    "from": 5,
+    "to": 21,
+    "at": "temple_altar"
+   },
+   {
+    "from": 21,
+    "to": 5,
+    "at": "home"
+   }
+  ],
+  "desire": "신들의 질서를 지키는 것",
+  "problem": "신전의 세계수 펜던트가 사라졌다.",
+  "values": "믿음, 자비",
+  "likes_act": "기도, 순례자 돌보기",
+  "hates_act": "신성 모독, 도둑질",
+  "invite": "meal",
+  "friends": [
+   "tove",
+   "ragnhild"
+  ],
+  "rivals": [
+   "einar",
+   "torbjorn"
+  ],
+  "core": true
+ },
+ "odil": {
+  "name": "오딜 의원",
+  "race": "human",
+  "job": "시의원·세무관",
+  "role": "clerk",
+  "faction": "council",
+  "xenophobe": true,
+  "look": {
+   "body": "human",
+   "outfit": "noble",
+   "hair": "short",
+   "hair_color": "blond"
+  },
+  "home": "house2",
+  "personality": "ambitious",
+  "likes": [
+   "gem",
+   "trophy",
+   "coin_pouch"
+  ],
+  "dislikes": [
+   "gel",
+   "meat"
+  ],
+  "wealth": 1500,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 17,
+    "at": "hall_desk"
+   },
+   {
+    "from": 17,
+    "to": 20,
+    "at": "plaza"
+   },
+   {
+    "from": 20,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "desire": "룬하임의 수장이 되는 것",
+  "problem": "의회에서 표가 모자라다.",
+  "values": "질서, 야망",
+  "likes_act": "연설, 좋은 포도주",
+  "hates_act": "무능, 추문",
+  "invite": "meal",
+  "friends": [
+   "bern",
+   "noble"
+  ],
+  "rivals": [
+   "harald",
+   "asbjorn"
+  ],
+  "core": true
+ },
+ "bern": {
+  "name": "베른 경비대장",
+  "race": "human",
+  "job": "경비대장",
+  "role": "captain",
+  "faction": "guards",
+  "look": {
+   "body": "human",
+   "outfit": "guard",
+   "hair": "short",
+   "hair_color": "brown"
+  },
+  "home": "jail",
+  "personality": "stern",
+  "likes": [
+   "ale",
+   "sword_iron"
+  ],
+  "dislikes": [
+   "armor_outlaw"
+  ],
+  "wealth": 250,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 14,
+    "at": "plaza"
+   },
+   {
+    "from": 14,
+    "to": 22,
+    "at": "jail_desk"
+   },
+   {
+    "from": 22,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "guard": true,
+  "desire": "밤에도 문을 잠그지 않는 도시",
+  "problem": "시장에서 밤마다 물건이 사라진다.",
+  "values": "질서, 공정",
+  "likes_act": "순찰, 맥주",
+  "hates_act": "거짓말, 뇌물",
+  "invite": "meal",
+  "friends": [
+   "odil",
+   "guard1"
+  ],
+  "rivals": [
+   "mira"
+  ],
+  "core": true
+ },
+ "mira": {
+  "name": "미라",
+  "race": "elf",
+  "job": "뒷골목 장물아비",
+  "role": "fence",
+  "faction": "underworld",
+  "look": {
+   "body": "elf",
+   "outfit": "outlaw",
+   "hair": "bob",
+   "hair_color": "purple"
+  },
+  "home": "alley",
+  "personality": "sly",
+  "likes": [
+   "gem",
+   "trophy",
+   "dagger"
+  ],
+  "dislikes": [],
+  "wealth": 300,
+  "schedule": [
+   {
+    "from": 10,
+    "to": 4,
+    "at": "alley"
+   },
+   {
+    "from": 4,
+    "to": 10,
+    "at": "home"
+   }
+  ],
+  "desire": "누구에게도 빚지지 않는 것",
+  "problem": "빚진 놈들이 자꾸 도망친다.",
+  "values": "계약, 침묵",
+  "likes_act": "카드놀이, 정보",
+  "hates_act": "밀고, 공짜",
+  "invite": "meal",
+  "friends": [
+   "liv"
+  ],
+  "rivals": [
+   "bern"
+  ],
+  "core": true
+ },
+ "guard1": {
+  "name": "경비병 울프",
+  "race": "human",
+  "job": "경비병",
+  "role": "guard",
+  "faction": "guards",
+  "look": {
+   "body": "human",
+   "outfit": "guard",
+   "hair": "short",
+   "hair_color": "black"
+  },
+  "home": "jail",
+  "personality": "dutiful",
+  "likes": [
+   "ale"
+  ],
+  "dislikes": [],
+  "wealth": 40,
+  "guard": true,
+  "patrol": [
+   "plaza",
+   "north_gate",
+   "market",
+   "east_road",
+   "plaza",
+   "south_road"
+  ],
+  "schedule": [
+   {
+    "from": 6,
+    "to": 22,
+    "at": "patrol"
+   },
+   {
+    "from": 22,
+    "to": 6,
+    "at": "plaza"
+   }
+  ]
+ },
+ "guard2": {
+  "name": "경비병 다그",
+  "race": "human2",
+  "job": "경비병",
+  "role": "guard",
+  "faction": "guards",
+  "look": {
+   "body": "human2",
+   "outfit": "guard",
+   "hair": "short",
+   "hair_color": "brown"
+  },
+  "home": "jail",
+  "personality": "dutiful",
+  "likes": [
+   "ale"
+  ],
+  "dislikes": [],
+  "wealth": 40,
+  "guard": true,
+  "patrol": [
+   "south_road",
+   "market",
+   "west_road",
+   "plaza",
+   "east_road"
+  ],
+  "schedule": [
+   {
+    "from": 14,
+    "to": 6,
+    "at": "patrol"
+   },
+   {
+    "from": 6,
+    "to": 14,
+    "at": "jail_desk"
+   }
+  ]
+ },
+ "farmer": {
+  "name": "농부 게이르",
+  "race": "human",
+  "job": "농부",
+  "role": "farmer",
+  "faction": "citizens",
+  "look": {
+   "body": "human",
+   "outfit": "tunic_green",
+   "hair": "short",
+   "hair_color": "brown"
+  },
+  "home": "farmhouse",
+  "personality": "weary",
+  "likes": [
+   "bread",
+   "seed"
+  ],
+  "dislikes": [],
+  "wealth": 60,
+  "schedule": [
+   {
+    "from": 5,
+    "to": 12,
+    "at": "farm_field"
+   },
+   {
+    "from": 12,
+    "to": 13,
+    "at": "farm_house_front"
+   },
+   {
+    "from": 13,
+    "to": 19,
+    "at": "farm_field"
+   },
+   {
+    "from": 19,
+    "to": 22,
+    "at": "inn_floor"
+   },
+   {
+    "from": 22,
+    "to": 5,
+    "at": "home"
+   }
+  ],
+  "desire": "딸에게 빚 없는 밭을 물려주는 것",
+  "problem": "솔베이그에게 씨앗 값 120G를 빚졌다. 기한 안에 못 갚으면 밭을 넘겨야 한다.",
+  "values": "성실, 체면",
+  "likes_act": "밭일, 여관에서 한 잔",
+  "hates_act": "거짓말, 게으름",
+  "invite": "farm",
+  "friends": [
+   "harald",
+   "sten"
+  ],
+  "rivals": [
+   "solveig"
+  ],
+  "core": true
+ },
+ "kid": {
+  "name": "꼬마 피아",
+  "race": "human2",
+  "job": "아이",
+  "role": "citizen",
+  "faction": "citizens",
+  "look": {
+   "body": "human2",
+   "outfit": "tunic_blue",
+   "hair": "bob",
+   "hair_color": "black"
+  },
+  "home": "house4",
+  "personality": "curious",
+  "likes": [
+   "apple",
+   "flower"
+  ],
+  "dislikes": [],
+  "wealth": 2,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 12,
+    "at": "plaza"
+   },
+   {
+    "from": 12,
+    "to": 13,
+    "at": "market"
+   },
+   {
+    "from": 13,
+    "to": 18,
+    "at": "riverside"
+   },
+   {
+    "from": 18,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "friends": [
+   "ylva",
+   "kalle"
+  ]
+ },
+ "noble": {
+  "name": "귀부인 레기나",
+  "race": "human",
+  "job": "후원가 귀족",
+  "role": "patron",
+  "faction": "council",
+  "look": {
+   "body": "human",
+   "outfit": "dress_red",
+   "hair": "long",
+   "hair_color": "blond"
+  },
+  "home": "house6",
+  "personality": "vain",
+  "likes": [
+   "gem",
+   "trophy",
+   "book_method"
+  ],
+  "dislikes": [
+   "meat",
+   "gel"
+  ],
+  "wealth": 3000,
+  "schedule": [
+   {
+    "from": 10,
+    "to": 13,
+    "at": "market"
+   },
+   {
+    "from": 13,
+    "to": 16,
+    "at": "plaza"
+   },
+   {
+    "from": 16,
+    "to": 19,
+    "at": "library_seat"
+   },
+   {
+    "from": 19,
+    "to": 10,
+    "at": "home"
+   }
+  ]
+ },
+ "hakon": {
+  "name": "짐꾼 하콘",
+  "race": "human",
+  "job": "짐꾼",
+  "role": "citizen",
+  "faction": "citizens",
+  "look": {
+   "body": "human",
+   "outfit": "tunic_gray",
+   "hair": "short",
+   "hair_color": "brown"
+  },
+  "home": "house8",
+  "personality": "weary",
+  "likes": [
+   "flower",
+   "bread"
+  ],
+  "dislikes": [],
+  "wealth": 33,
+  "patrol": [
+   "plaza",
+   "market",
+   "door_shop",
+   "well",
+   "door_inn"
+  ],
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "patrol"
+   },
+   {
+    "from": 20,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "extra": true
+ },
+ "ylva": {
+  "name": "빨래꾼 윌바",
+  "race": "human",
+  "job": "빨래꾼",
+  "role": "citizen",
+  "faction": "citizens",
+  "look": {
+   "body": "human2",
+   "outfit": "dress_blue",
+   "hair": "bun",
+   "hair_color": "black"
+  },
+  "home": "house10",
+  "personality": "jovial",
+  "likes": [
+   "herb",
+   "apple"
+  ],
+  "dislikes": [],
+  "wealth": 12,
+  "patrol": [
+   "well",
+   "riverside",
+   "door_house10",
+   "market"
+  ],
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "patrol"
+   },
+   {
+    "from": 20,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "extra": true,
+  "friends": [
+   "sten"
+  ]
+ },
+ "ragnhild": {
+  "name": "노파 라그닐",
+  "race": "human",
+  "job": "노파",
+  "role": "citizen",
+  "faction": "citizens",
+  "look": {
+   "body": "human",
+   "outfit": "dress_green",
+   "hair": "bun",
+   "hair_color": "gray"
+  },
+  "home": "house10",
+  "personality": "curious",
+  "likes": [
+   "stew",
+   "apple"
+  ],
+  "dislikes": [],
+  "wealth": 31,
+  "patrol": [
+   "plaza",
+   "door_temple",
+   "well"
+  ],
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "patrol"
+   },
+   {
+    "from": 20,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "extra": true
+ },
+ "sten": {
+  "name": "어부 스텐",
+  "race": "human",
+  "job": "어부",
+  "role": "fisher",
+  "faction": "citizens",
+  "look": {
+   "body": "human",
+   "outfit": "tunic_green",
+   "hair": "beard",
+   "hair_color": "blond"
+  },
+  "home": "house9",
+  "personality": "gruff",
+  "likes": [
+   "stew",
+   "apple"
+  ],
+  "dislikes": [],
+  "wealth": 40,
+  "patrol": [
+   "riverside",
+   "door_house9",
+   "riverside",
+   "market",
+   "door_inn"
+  ],
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "patrol"
+   },
+   {
+    "from": 20,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "extra": true,
+  "desire": "강이 예전처럼 살아나는 것",
+  "values": "정직, 인내",
+  "friends": [
+   "harald",
+   "ylva",
+   "asbjorn"
+  ],
+  "rivals": [
+   "liv"
+  ],
+  "activity": "새벽 낚시",
+  "hates_acts": [
+   "waste",
+   "lie"
+  ],
+  "core": true,
+  "invite": "fish",
+  "problem": "아버지의 낡은 배가 강가에서 썩어 간다.",
+  "likes_act": "새벽 낚시"
+ },
+ "liv": {
+  "name": "행상 리브",
+  "race": "human",
+  "job": "행상",
+  "role": "citizen",
+  "faction": "citizens",
+  "look": {
+   "body": "human",
+   "outfit": "tunic_red",
+   "hair": "long",
+   "hair_color": "red"
+  },
+  "home": "house11",
+  "personality": "shrewd",
+  "likes": [
+   "bread",
+   "apple"
+  ],
+  "dislikes": [],
+  "wealth": 13,
+  "patrol": [
+   "market",
+   "door_shop",
+   "door_smithy",
+   "plaza",
+   "door_inn"
+  ],
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "patrol"
+   },
+   {
+    "from": 20,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "extra": true,
+  "friends": []
+ },
+ "orm": {
+  "name": "수습 목수 오름",
+  "race": "human",
+  "job": "수습",
+  "role": "carpenter",
+  "faction": "citizens",
+  "look": {
+   "body": "human2",
+   "outfit": "apron",
+   "hair": "spiky",
+   "hair_color": "black"
+  },
+  "home": "house8",
+  "personality": "competitive",
+  "likes": [
+   "ale",
+   "herb"
+  ],
+  "dislikes": [],
+  "wealth": 12,
+  "patrol": [
+   "door_house8",
+   "door_smithy",
+   "door_guild",
+   "plaza"
+  ],
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "patrol"
+   },
+   {
+    "from": 20,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "extra": true,
+  "desire": "자기 공방을 갖는 것",
+  "problem": "미라에게 노름빚 40G가 있다.",
+  "friends": [
+   "hakon"
+  ],
+  "rivals": []
+ },
+ "frida": {
+  "name": "하녀 프리다",
+  "race": "human",
+  "job": "하녀",
+  "role": "citizen",
+  "faction": "citizens",
+  "look": {
+   "body": "human",
+   "outfit": "dress_red",
+   "hair": "bob",
+   "hair_color": "brown"
+  },
+  "home": "house6",
+  "personality": "quiet",
+  "likes": [
+   "bread",
+   "apple"
+  ],
+  "dislikes": [],
+  "wealth": 43,
+  "patrol": [
+   "door_house6",
+   "market",
+   "door_townhall",
+   "well"
+  ],
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "patrol"
+   },
+   {
+    "from": 20,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "extra": true
+ },
+ "eyvind": {
+  "name": "음유시인 에이빈",
+  "race": "elf",
+  "job": "음유시인",
+  "role": "citizen",
+  "faction": "citizens",
+  "look": {
+   "body": "elf",
+   "outfit": "noble",
+   "hair": "long",
+   "hair_color": "blond"
+  },
+  "home": "inn",
+  "personality": "jovial",
+  "likes": [
+   "ale",
+   "apple"
+  ],
+  "dislikes": [],
+  "wealth": 60,
+  "patrol": [
+   "door_inn",
+   "plaza",
+   "market",
+   "door_temple"
+  ],
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "patrol"
+   },
+   {
+    "from": 20,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "extra": true
+ },
+ "gunnar": {
+  "name": "물지게꾼 군나르",
+  "race": "dwarf",
+  "job": "물지게꾼",
+  "role": "citizen",
+  "faction": "citizens",
+  "look": {
+   "body": "dwarf",
+   "outfit": "smith",
+   "hair": "beard",
+   "hair_color": "red"
+  },
+  "home": "house9",
+  "personality": "gruff",
+  "likes": [
+   "stew",
+   "apple"
+  ],
+  "dislikes": [],
+  "wealth": 22,
+  "patrol": [
+   "well",
+   "door_inn",
+   "door_smithy",
+   "riverside",
+   "well"
+  ],
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "patrol"
+   },
+   {
+    "from": 20,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "extra": true,
+  "friends": [
+   "brun"
+  ]
+ },
+ "tove": {
+  "name": "순례자 토베",
+  "race": "human",
+  "job": "순례자",
+  "role": "citizen",
+  "faction": "citizens",
+  "look": {
+   "body": "human",
+   "outfit": "robe_student",
+   "hair": "hood",
+   "hair_color": "brown"
+  },
+  "home": "temple",
+  "personality": "devout",
+  "likes": [
+   "herb",
+   "stew"
+  ],
+  "dislikes": [],
+  "wealth": 11,
+  "patrol": [
+   "door_temple",
+   "plaza",
+   "door_library",
+   "door_temple"
+  ],
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "patrol"
+   },
+   {
+    "from": 20,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "extra": true
+ },
+ "bjarke": {
+  "name": "경비 견습 비야르케",
+  "race": "human",
+  "job": "경비",
+  "role": "citizen",
+  "faction": "citizens",
+  "look": {
+   "body": "human2",
+   "outfit": "leather",
+   "hair": "short",
+   "hair_color": "black"
+  },
+  "home": "jail",
+  "personality": "dutiful",
+  "likes": [
+   "stew",
+   "herb"
+  ],
+  "dislikes": [],
+  "wealth": 33,
+  "patrol": [
+   "door_jail",
+   "plaza",
+   "west_road",
+   "door_jail",
+   "east_road"
+  ],
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "patrol"
+   },
+   {
+    "from": 20,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "extra": true
+ },
+ "signe": {
+  "name": "꽃 파는 시그네",
+  "race": "human",
+  "job": "꽃",
+  "role": "citizen",
+  "faction": "citizens",
+  "look": {
+   "body": "human",
+   "outfit": "dress_green",
+   "hair": "long",
+   "hair_color": "blond"
+  },
+  "home": "house7",
+  "personality": "kind",
+  "likes": [
+   "apple",
+   "bread"
+  ],
+  "dislikes": [],
+  "wealth": 10,
+  "patrol": [
+   "plaza",
+   "market",
+   "door_university",
+   "plaza"
+  ],
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "patrol"
+   },
+   {
+    "from": 20,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "extra": true
+ },
+ "asbjorn": {
+  "name": "뱃사공 아스비에른",
+  "race": "human",
+  "job": "뱃사공",
+  "role": "ferry",
+  "faction": "citizens",
+  "look": {
+   "body": "human",
+   "outfit": "hunter",
+   "hair": "beard",
+   "hair_color": "gray"
+  },
+  "home": "dock_house",
+  "personality": "gruff",
+  "likes": [
+   "ale",
+   "fish_eel"
+  ],
+  "dislikes": [],
+  "wealth": 60,
+  "friends": [
+   "sten",
+   "gunhild"
+  ],
+  "rivals": [
+   "odil"
+  ],
+  "core": false,
+  "desire": "강 위에서 죽는 것",
+  "problem": "의회가 부두에 통행세를 매기려 한다.",
+  "schedule": [
+   {
+    "from": 6,
+    "to": 20,
+    "at": "dock_pier"
+   },
+   {
+    "from": 20,
+    "to": 6,
+    "at": "home"
+   }
+  ]
+ },
+ "gunhild": {
+  "name": "생선장수 군힐드",
+  "race": "human2",
+  "job": "생선장수",
+  "role": "fishmonger",
+  "faction": "citizens",
+  "look": {
+   "body": "human2",
+   "outfit": "apron",
+   "hair": "bun",
+   "hair_color": "red"
+  },
+  "home": "dock_house",
+  "personality": "shrewd",
+  "likes": [
+   "dish_fish_pie",
+   "flower"
+  ],
+  "dislikes": [
+   "fish_blackscale"
+  ],
+  "wealth": 140,
+  "friends": [
+   "harald",
+   "asbjorn"
+  ],
+  "rivals": [
+   "liv"
+  ],
+  "desire": "룬하임 사람들이 생선을 즐겨 먹게 하는 것",
+  "problem": "통행세가 붙으면 생선값을 올려야 한다.",
+  "schedule": [
+   {
+    "from": 7,
+    "to": 18,
+    "at": "fish_stall"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "inn_floor"
+   },
+   {
+    "from": 21,
+    "to": 7,
+    "at": "home"
+   }
+  ]
+ },
+ "bardo": {
+  "name": "외지 상인 바르도",
+  "race": "dwarf",
+  "job": "떠돌이 상인",
+  "role": "trader",
+  "faction": "citizens",
+  "look": {
+   "body": "dwarf",
+   "outfit": "noble",
+   "hair": "beard",
+   "hair_color": "black"
+  },
+  "home": "inn",
+  "personality": "jovial",
+  "likes": [
+   "gem",
+   "ale"
+  ],
+  "dislikes": [],
+  "wealth": 400,
+  "friends": [
+   "solveig"
+  ],
+  "rivals": [
+   "bern"
+  ],
+  "desire": "남쪽 왕국까지 가는 강 무역로",
+  "problem": "통행세가 붙으면 다음부턴 룬하임에 안 들를지도.",
+  "schedule": [
+   {
+    "from": 8,
+    "to": 19,
+    "at": "dock_square"
+   },
+   {
+    "from": 19,
+    "to": 8,
+    "at": "home"
+   }
+  ]
+ },
+ "kalle": {
+  "name": "어부 아이 칼레",
+  "race": "human",
+  "job": "아이",
+  "role": "citizen",
+  "faction": "citizens",
+  "look": {
+   "body": "human",
+   "outfit": "rags",
+   "hair": "spiky",
+   "hair_color": "blond"
+  },
+  "home": "dock_house",
+  "personality": "curious",
+  "likes": [
+   "apple",
+   "fish_minnow"
+  ],
+  "dislikes": [],
+  "wealth": 1,
+  "friends": [
+   "kid"
+  ],
+  "rivals": [],
+  "patrol": [
+   "dock_pier",
+   "dock_square",
+   "fish_stall",
+   "dock_crates"
+  ],
+  "schedule": [
+   {
+    "from": 8,
+    "to": 19,
+    "at": "patrol"
+   },
+   {
+    "from": 19,
+    "to": 8,
+    "at": "home"
+   }
+  ]
+ },
+ "elin": {
+  "name": "재단사 엘린",
+  "race": "human",
+  "job": "재단사",
+  "role": "tailor",
+  "faction": "citizens",
+  "look": {
+   "body": "human",
+   "outfit": "dress_blue",
+   "hair": "bun",
+   "hair_color": "gray"
+  },
+  "home": "th_w1_1",
+  "personality": "shrewd",
+  "likes": [
+   "flower",
+   "ring"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 160,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 19,
+    "at": "west_market"
+   },
+   {
+    "from": 19,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "extra": true,
+  "friends": [
+   "solveig"
+  ]
+ },
+ "grim": {
+  "name": "선술집 주인 그림",
+  "race": "human",
+  "job": "검은 까마귀 주인",
+  "role": "barkeep",
+  "faction": "underworld",
+  "look": {
+   "body": "human2",
+   "outfit": "apron",
+   "hair": "bald_beard",
+   "hair_color": "black"
+  },
+  "home": "tavern_crow",
+  "personality": "gruff",
+  "likes": [
+   "ale",
+   "coin_pouch"
+  ],
+  "dislikes": [
+   "flower"
+  ],
+  "wealth": 90,
+  "schedule": [
+   {
+    "from": 12,
+    "to": 3,
+    "at": "crow_door"
+   },
+   {
+    "from": 3,
+    "to": 12,
+    "at": "home"
+   }
+  ],
+  "extra": true,
+  "friends": [
+   "mira"
+  ]
+ },
+ "magnus": {
+  "name": "법률가 마그누스",
+  "race": "human",
+  "job": "변호인",
+  "role": "lawyer",
+  "faction": "council",
+  "look": {
+   "body": "human",
+   "outfit": "robe_master",
+   "hair": "short",
+   "hair_color": "gray"
+  },
+  "home": "manor_2",
+  "personality": "shrewd",
+  "likes": [
+   "book",
+   "ring"
+  ],
+  "dislikes": [
+   "ale"
+  ],
+  "wealth": 600,
+  "schedule": [
+   {
+    "from": 9,
+    "to": 18,
+    "at": "door_townhall"
+   },
+   {
+    "from": 18,
+    "to": 9,
+    "at": "home"
+   }
+  ],
+  "extra": true,
+  "friends": [
+   "odil"
+  ]
+ },
+ "torvald": {
+  "name": "공장주 토르발",
+  "race": "human",
+  "job": "방직 공방 주인",
+  "role": "factory",
+  "faction": "council",
+  "look": {
+   "body": "human2",
+   "outfit": "leather",
+   "hair": "beard",
+   "hair_color": "gray"
+  },
+  "home": "warehouse_w",
+  "personality": "shrewd",
+  "likes": [
+   "ale",
+   "coin_pouch"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 700,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 18,
+    "at": "warehouse_door"
+   },
+   {
+    "from": 18,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "extra": true,
+  "friends": [
+   "solveig"
+  ]
+ },
+ "arne": {
+  "name": "아르네 교수",
+  "race": "human",
+  "job": "철학과 교수",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "human",
+   "outfit": "gown_scholar",
+   "hair": "bald_beard",
+   "hair_color": "gray",
+   "hat": "scholar_cap"
+  },
+  "home": "dormitory",
+  "personality": "pedantic",
+  "likes": [
+   "flower",
+   "book_bestiary"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 9,
+    "at": "col_humanities_office"
+   },
+   {
+    "from": 9,
+    "to": 11,
+    "at": "col_humanities_podium"
+   },
+   {
+    "from": 11,
+    "to": 18,
+    "at": "col_humanities_office"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "library_seat"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_humanities",
+  "dept": "philosophy",
+  "lecture": [
+   9,
+   11
+  ],
+  "desire": "왜 사람이 이름을 원하는지 증명하는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "signa": {
+  "name": "시그나 교수",
+  "race": "human",
+  "job": "역사학과 교수",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "human2",
+   "outfit": "gown_scholar",
+   "hair": "bun",
+   "hair_color": "black",
+   "hat": ""
+  },
+  "home": "dormitory",
+  "personality": "kind",
+  "likes": [
+   "book_method",
+   "ale"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 11,
+    "at": "col_humanities_office"
+   },
+   {
+    "from": 11,
+    "to": 13,
+    "at": "col_humanities_podium"
+   },
+   {
+    "from": 13,
+    "to": 18,
+    "at": "campus_quad"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "campus_quad"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_humanities",
+  "dept": "history",
+  "lecture": [
+   11,
+   13
+  ],
+  "desire": "룬하임 건국 연대기를 바로잡는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "eskil": {
+  "name": "에스킬 교수",
+  "race": "elf",
+  "job": "문학과 교수",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "elf",
+   "outfit": "gown_scholar",
+   "hair": "long",
+   "hair_color": "silver",
+   "hat": "scholar_cap"
+  },
+  "home": "dormitory",
+  "personality": "aloof",
+  "likes": [
+   "flower",
+   "book_bestiary"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 13,
+    "at": "col_humanities_office"
+   },
+   {
+    "from": 13,
+    "to": 15,
+    "at": "col_humanities_podium"
+   },
+   {
+    "from": 15,
+    "to": 18,
+    "at": "col_humanities_office"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "library_seat"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_humanities",
+  "dept": "literature",
+  "lecture": [
+   13,
+   15
+  ],
+  "desire": "엘프 서사시를 인간의 말로 옮기는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "ragnar": {
+  "name": "라그나르 교수",
+  "race": "dwarf",
+  "job": "수학과 교수",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "dwarf",
+   "outfit": "gown_scholar",
+   "hair": "long_beard",
+   "hair_color": "red",
+   "hat": "scholar_cap"
+  },
+  "home": "dormitory",
+  "personality": "gruff",
+  "likes": [
+   "flower",
+   "book_bestiary"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 9,
+    "at": "col_science_office"
+   },
+   {
+    "from": 9,
+    "to": 11,
+    "at": "col_science_podium"
+   },
+   {
+    "from": 11,
+    "to": 18,
+    "at": "col_science_office"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "library_seat"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_science",
+  "dept": "mathematics",
+  "lecture": [
+   9,
+   11
+  ],
+  "desire": "돌림판 문제의 해를 찾는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "ida": {
+  "name": "이다 강사",
+  "race": "human",
+  "job": "수학과 강사",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "human",
+   "outfit": "gown_scholar",
+   "hair": "ponytail",
+   "hair_color": "blond",
+   "hat": ""
+  },
+  "home": "dormitory",
+  "personality": "curious",
+  "likes": [
+   "book_method",
+   "ale"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 15,
+    "at": "col_science_office"
+   },
+   {
+    "from": 15,
+    "to": 17,
+    "at": "col_science_podium"
+   },
+   {
+    "from": 17,
+    "to": 18,
+    "at": "campus_quad"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "campus_quad"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_science",
+  "dept": "mathematics",
+  "lecture": [
+   15,
+   17
+  ],
+  "desire": "돌림판 문제의 해를 찾는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "svein": {
+  "name": "스바인 교수",
+  "race": "human",
+  "job": "자연철학과 교수",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "human2",
+   "outfit": "gown_scholar",
+   "hair": "curly",
+   "hair_color": "brown",
+   "hat": ""
+  },
+  "home": "dormitory",
+  "personality": "competitive",
+  "likes": [
+   "book_method",
+   "ale"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 11,
+    "at": "col_science_office"
+   },
+   {
+    "from": 11,
+    "to": 13,
+    "at": "col_science_podium"
+   },
+   {
+    "from": 13,
+    "to": 18,
+    "at": "campus_quad"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "campus_quad"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_science",
+  "dept": "physics",
+  "lecture": [
+   11,
+   13
+  ],
+  "desire": "물레의 힘을 숫자로 적는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "soli": {
+  "name": "솔리 교수",
+  "race": "elf",
+  "job": "천문학과 교수",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "elf",
+   "outfit": "gown_scholar",
+   "hair": "braid",
+   "hair_color": "white",
+   "hat": "scholar_cap"
+  },
+  "home": "dormitory",
+  "personality": "quiet",
+  "likes": [
+   "flower",
+   "book_bestiary"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 13,
+    "at": "col_science_office"
+   },
+   {
+    "from": 13,
+    "to": 15,
+    "at": "col_science_podium"
+   },
+   {
+    "from": 15,
+    "to": 18,
+    "at": "col_science_office"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "library_seat"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_science",
+  "dept": "astronomy",
+  "lecture": [
+   13,
+   15
+  ],
+  "desire": "서리바다 위의 떠돌이별을 기록하는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "benedikta": {
+  "name": "베네딕타 교수",
+  "race": "human",
+  "job": "신학과 교수",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "human",
+   "outfit": "gown_scholar",
+   "hair": "bun",
+   "hair_color": "gray",
+   "hat": "scholar_cap"
+  },
+  "home": "dormitory",
+  "personality": "devout",
+  "likes": [
+   "flower",
+   "book_bestiary"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 9,
+    "at": "col_theology_office"
+   },
+   {
+    "from": 9,
+    "to": 11,
+    "at": "col_theology_podium"
+   },
+   {
+    "from": 11,
+    "to": 18,
+    "at": "col_theology_office"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "library_seat"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_theology",
+  "dept": "theology",
+  "lecture": [
+   9,
+   11
+  ],
+  "desire": "세계수 신앙의 가장 오래된 기도를 찾는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "ulfhild": {
+  "name": "울프힐드 교수",
+  "race": "elf",
+  "job": "룬학과 교수",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "elf",
+   "outfit": "gown_scholar",
+   "hair": "long",
+   "hair_color": "purple",
+   "hat": "scholar_cap"
+  },
+  "home": "dormitory",
+  "personality": "shrewd",
+  "likes": [
+   "flower",
+   "book_bestiary"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 13,
+    "at": "col_theology_office"
+   },
+   {
+    "from": 13,
+    "to": 15,
+    "at": "col_theology_podium"
+   },
+   {
+    "from": 15,
+    "to": 18,
+    "at": "col_theology_office"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "library_seat"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_theology",
+  "dept": "runes",
+  "lecture": [
+   13,
+   15
+  ],
+  "desire": "섬사람들의 룬과 마법학교의 룬이 같은 뿌리임을 밝히는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "margret": {
+  "name": "마르그레트 교수",
+  "race": "human",
+  "job": "생물학과 교수",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "human",
+   "outfit": "gown_scholar",
+   "hair": "bob",
+   "hair_color": "red",
+   "hat": ""
+  },
+  "home": "dormitory",
+  "personality": "curious",
+  "likes": [
+   "book_method",
+   "ale"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 11,
+    "at": "col_life_office"
+   },
+   {
+    "from": 11,
+    "to": 13,
+    "at": "col_life_podium"
+   },
+   {
+    "from": 13,
+    "to": 18,
+    "at": "campus_quad"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "campus_quad"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_life",
+  "dept": "biology",
+  "lecture": [
+   11,
+   13
+  ],
+  "desire": "변이의 원인을 밝히는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "niels": {
+  "name": "닐스 교수",
+  "race": "elf",
+  "job": "약초학과 교수",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "elf",
+   "outfit": "gown_scholar",
+   "hair": "ponytail",
+   "hair_color": "blond",
+   "hat": ""
+  },
+  "home": "dormitory",
+  "personality": "kind",
+  "likes": [
+   "book_method",
+   "ale"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 15,
+    "at": "col_life_office"
+   },
+   {
+    "from": 15,
+    "to": 17,
+    "at": "col_life_podium"
+   },
+   {
+    "from": 17,
+    "to": 18,
+    "at": "campus_quad"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "campus_quad"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_life",
+  "dept": "herbalism",
+  "lecture": [
+   15,
+   17
+  ],
+  "desire": "달꽃잎을 도시에서 기르는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "dorothea": {
+  "name": "도로테아 교수",
+  "race": "human",
+  "job": "의학과 교수",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "human2",
+   "outfit": "gown_scholar",
+   "hair": "bun",
+   "hair_color": "black",
+   "hat": "scholar_cap"
+  },
+  "home": "dormitory",
+  "personality": "stern",
+  "likes": [
+   "flower",
+   "book_bestiary"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 9,
+    "at": "col_medicine_office"
+   },
+   {
+    "from": 9,
+    "to": 11,
+    "at": "col_medicine_podium"
+   },
+   {
+    "from": 11,
+    "to": 18,
+    "at": "col_medicine_office"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "library_seat"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_medicine",
+  "dept": "medicine",
+  "lecture": [
+   9,
+   11
+  ],
+  "desire": "빈민가에 무료 진료소를 여는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "karl": {
+  "name": "칼 강사",
+  "race": "human",
+  "job": "의학과 강사",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "human",
+   "outfit": "gown_scholar",
+   "hair": "short",
+   "hair_color": "brown",
+   "hat": "scholar_cap"
+  },
+  "home": "dormitory",
+  "personality": "weary",
+  "likes": [
+   "flower",
+   "book_bestiary"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 13,
+    "at": "col_medicine_office"
+   },
+   {
+    "from": 13,
+    "to": 15,
+    "at": "col_medicine_podium"
+   },
+   {
+    "from": 15,
+    "to": 18,
+    "at": "col_medicine_office"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "library_seat"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_medicine",
+  "dept": "medicine",
+  "lecture": [
+   13,
+   15
+  ],
+  "desire": "빈민가에 무료 진료소를 여는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "per": {
+  "name": "페르 교수",
+  "race": "dwarf",
+  "job": "약학과 교수",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "dwarf",
+   "outfit": "gown_scholar",
+   "hair": "beard",
+   "hair_color": "gray",
+   "hat": ""
+  },
+  "home": "dormitory",
+  "personality": "jovial",
+  "likes": [
+   "book_method",
+   "ale"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 11,
+    "at": "col_medicine_office"
+   },
+   {
+    "from": 11,
+    "to": 13,
+    "at": "col_medicine_podium"
+   },
+   {
+    "from": 13,
+    "to": 18,
+    "at": "campus_quad"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "campus_quad"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_medicine",
+  "dept": "pharmacy",
+  "lecture": [
+   11,
+   13
+  ],
+  "desire": "누구나 살 수 있는 값싼 해열제를 만드는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "gertrud": {
+  "name": "게르트루드 교수",
+  "race": "human",
+  "job": "법학과 교수",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "human",
+   "outfit": "gown_scholar",
+   "hair": "bun",
+   "hair_color": "white",
+   "hat": "scholar_cap"
+  },
+  "home": "dormitory",
+  "personality": "stern",
+  "likes": [
+   "flower",
+   "book_bestiary"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 9,
+    "at": "col_law_office"
+   },
+   {
+    "from": 9,
+    "to": 11,
+    "at": "col_law_podium"
+   },
+   {
+    "from": 11,
+    "to": 18,
+    "at": "col_law_office"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "library_seat"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_law",
+  "dept": "law",
+  "lecture": [
+   9,
+   11
+  ],
+  "desire": "귀족도 같은 법정에 세우는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "lars": {
+  "name": "라스 강사",
+  "race": "human",
+  "job": "법학과 강사",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "human2",
+   "outfit": "gown_scholar",
+   "hair": "short",
+   "hair_color": "black",
+   "hat": ""
+  },
+  "home": "dormitory",
+  "personality": "ambitious",
+  "likes": [
+   "book_method",
+   "ale"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 15,
+    "at": "col_law_office"
+   },
+   {
+    "from": 15,
+    "to": 17,
+    "at": "col_law_podium"
+   },
+   {
+    "from": 17,
+    "to": 18,
+    "at": "campus_quad"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "campus_quad"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_law",
+  "dept": "law",
+  "lecture": [
+   15,
+   17
+  ],
+  "desire": "귀족도 같은 법정에 세우는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "halvor": {
+  "name": "할보르 교수",
+  "race": "human",
+  "job": "정치학과 교수",
+  "role": "lecturer",
+  "faction": "university",
+  "look": {
+   "body": "human",
+   "outfit": "gown_scholar",
+   "hair": "beard",
+   "hair_color": "brown",
+   "hat": ""
+  },
+  "home": "dormitory",
+  "personality": "sly",
+  "likes": [
+   "book_method",
+   "ale"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 11,
+    "at": "col_law_office"
+   },
+   {
+    "from": 11,
+    "to": 13,
+    "at": "col_law_podium"
+   },
+   {
+    "from": 13,
+    "to": 18,
+    "at": "campus_quad"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "campus_quad"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "college": "col_law",
+  "dept": "politics",
+  "lecture": [
+   11,
+   13
+  ],
+  "desire": "의회가 시민의 목소리를 듣게 만드는 것",
+  "values": "배움, 정직",
+  "activity": "강의"
+ },
+ "serendiel": {
+  "name": "세렌디엘",
+  "race": "elf",
+  "job": "엘프 장로",
+  "role": "elf_elder",
+  "faction": "elves",
+  "look": {
+   "body": "elf",
+   "outfit": "elf_robe",
+   "hair": "long",
+   "hair_color": "white",
+   "hat": "silver_circlet"
+  },
+  "home": "elf_tree",
+  "personality": "quiet",
+  "likes": [
+   "moonpetal",
+   "flower",
+   "book_elf_songs"
+  ],
+  "dislikes": [
+   "axe",
+   "pelt_wolf"
+  ],
+  "wealth": 150,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 9,
+    "at": "elf_well"
+   },
+   {
+    "from": 9,
+    "to": 19,
+    "at": "elf_elder_seat"
+   },
+   {
+    "from": 19,
+    "to": 23,
+    "at": "elf_fire"
+   },
+   {
+    "from": 23,
+    "to": 6,
+    "at": "elf_elder_seat"
+   }
+  ],
+  "desire": "숲과 도시가 서로를 잊지 않는 것",
+  "core": false,
+  "values": ""
+ },
+ "taurien": {
+  "name": "타우리엔",
+  "race": "elf",
+  "job": "엘프 레인저",
+  "role": "elf_ranger",
+  "faction": "elves",
+  "look": {
+   "body": "elf",
+   "outfit": "elf_ranger",
+   "hair": "ponytail",
+   "hair_color": "blond",
+   "hat": ""
+  },
+  "home": "elf_tree",
+  "personality": "competitive",
+  "likes": [
+   "fang",
+   "pelt_wolf",
+   "meat_cooked"
+  ],
+  "dislikes": [
+   "gel_mut"
+  ],
+  "wealth": 80,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 12,
+    "at": "elf_range"
+   },
+   {
+    "from": 12,
+    "to": 14,
+    "at": "elf_fire"
+   },
+   {
+    "from": 14,
+    "to": 20,
+    "at": "elf_gate"
+   },
+   {
+    "from": 20,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "북쪽 숲의 거미 둥지를 모두 불태우는 것",
+  "romance": true,
+  "values": ""
+ },
+ "nimril": {
+  "name": "니므릴",
+  "race": "elf",
+  "job": "약초사",
+  "role": "merchant",
+  "faction": "elves",
+  "look": {
+   "body": "elf",
+   "outfit": "elf_gown",
+   "hair": "braid",
+   "hair_color": "red",
+   "hat": "flower_crown"
+  },
+  "home": "elf_tree",
+  "personality": "kind",
+  "likes": [
+   "herb",
+   "glowcap",
+   "moonpetal"
+  ],
+  "dislikes": [
+   "ale"
+  ],
+  "wealth": 120,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 21,
+    "at": "elf_well"
+   },
+   {
+    "from": 21,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "약초 지식을 도시 의사들과 나누는 것",
+  "values": ""
+ },
+ "elowen": {
+  "name": "엘로웬",
+  "race": "elf",
+  "job": "직조공",
+  "role": "merchant",
+  "faction": "elves",
+  "look": {
+   "body": "elf",
+   "outfit": "elf_gown",
+   "hair": "long",
+   "hair_color": "black",
+   "hat": "silver_circlet"
+  },
+  "home": "elf_tree",
+  "personality": "vain",
+  "likes": [
+   "spider_silk",
+   "flower",
+   "amber"
+  ],
+  "dislikes": [
+   "pelt_boar"
+  ],
+  "wealth": 200,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 20,
+    "at": "elf_tent"
+   },
+   {
+    "from": 20,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "desire": "룬하임 귀족들이 엘프 옷을 입게 만드는 것",
+  "romance": true,
+  "values": ""
+ },
+ "ulf": {
+  "name": "울프",
+  "race": "human",
+  "job": "항만 관리인",
+  "role": "harbor_master",
+  "faction": "citizens",
+  "look": {
+   "body": "human",
+   "outfit": "captain_coat",
+   "hair": "beard",
+   "hair_color": "gray",
+   "hat": "wide_hat"
+  },
+  "home": "harbor_office",
+  "personality": "dutiful",
+  "likes": [
+   "ale",
+   "fish_dried"
+  ],
+  "dislikes": [
+   "junk_boot"
+  ],
+  "wealth": 260,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 18,
+    "at": "harbor_pier"
+   },
+   {
+    "from": 18,
+    "to": 22,
+    "at": "harbor_tavern_floor"
+   },
+   {
+    "from": 22,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "소금곶을 왕국 최고의 항구로 만드는 것",
+  "values": ""
+ },
+ "brand": {
+  "name": "브란드 선장",
+  "race": "human",
+  "job": "바다까마귀호 선장",
+  "role": "skipper",
+  "faction": "citizens",
+  "look": {
+   "body": "human2",
+   "outfit": "sailor",
+   "hair": "long_beard",
+   "hair_color": "black",
+   "hat": "bandana"
+  },
+  "home": "boathouse",
+  "personality": "jovial",
+  "likes": [
+   "mead",
+   "ale",
+   "amber"
+  ],
+  "dislikes": [
+   "gel"
+  ],
+  "wealth": 300,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 19,
+    "at": "harbor_quay"
+   },
+   {
+    "from": 19,
+    "to": 23,
+    "at": "harbor_tavern_floor"
+   },
+   {
+    "from": 23,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "언젠가 서리바다 끝까지 항해하는 것",
+  "values": ""
+ },
+ "marta": {
+  "name": "마르타",
+  "race": "human",
+  "job": "소금곶 주막 주인",
+  "role": "merchant",
+  "faction": "citizens",
+  "look": {
+   "body": "human",
+   "outfit": "apron",
+   "hair": "curly",
+   "hair_color": "red",
+   "hat": "bandana"
+  },
+  "home": "harbor_tavern",
+  "personality": "jovial",
+  "likes": [
+   "flower",
+   "fish_trout"
+  ],
+  "dislikes": [
+   "brawl"
+  ],
+  "wealth": 180,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 24,
+    "at": "marta_counter"
+   },
+   {
+    "from": 0,
+    "to": 6,
+    "at": "marta_counter"
+   }
+  ],
+  "desire": "주막에 2층을 올리는 것",
+  "values": ""
+ },
+ "halfdan": {
+  "name": "할프단 야를",
+  "race": "human",
+  "job": "링홀름의 야를",
+  "role": "jarl",
+  "faction": "norse",
+  "look": {
+   "body": "human",
+   "outfit": "jarl",
+   "hair": "long_beard",
+   "hair_color": "blond",
+   "hat": "gold_crown"
+  },
+  "home": "mead_hall",
+  "personality": "proud",
+  "likes": [
+   "mead",
+   "axe_bearded",
+   "draugr_crown"
+  ],
+  "dislikes": [
+   "book_method"
+  ],
+  "wealth": 900,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 22,
+    "at": "jarl_throne"
+   },
+   {
+    "from": 22,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "desire": "고분의 망자들을 바다 밑으로 돌려보내는 것",
+  "values": ""
+ },
+ "sigrun": {
+  "name": "시그룬",
+  "race": "human",
+  "job": "방패처녀",
+  "role": "shieldmaiden",
+  "faction": "norse",
+  "look": {
+   "body": "human",
+   "outfit": "shieldmaiden",
+   "hair": "braid",
+   "hair_color": "red",
+   "hat": "headband"
+  },
+  "home": "longhouse_4",
+  "personality": "competitive",
+  "likes": [
+   "sword_viking",
+   "meat_cooked",
+   "mead"
+  ],
+  "dislikes": [
+   "flower"
+  ],
+  "wealth": 90,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 13,
+    "at": "shield_yard"
+   },
+   {
+    "from": 13,
+    "to": 15,
+    "at": "mead_floor"
+   },
+   {
+    "from": 15,
+    "to": 20,
+    "at": "shield_yard"
+   },
+   {
+    "from": 20,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "트롤을 혼자 쓰러뜨려 노래에 남는 것",
+  "romance": true,
+  "values": ""
+ },
+ "orn": {
+  "name": "외른",
+  "race": "human",
+  "job": "스칼드 (시인)",
+  "role": "skald",
+  "faction": "norse",
+  "look": {
+   "body": "human2",
+   "outfit": "skald",
+   "hair": "long",
+   "hair_color": "brown",
+   "hat": "feather_cap"
+  },
+  "home": "longhouse_2",
+  "personality": "jovial",
+  "likes": [
+   "mead",
+   "book_saga",
+   "amber"
+  ],
+  "dislikes": [
+   "junk_boot"
+  ],
+  "wealth": 40,
+  "schedule": [
+   {
+    "from": 9,
+    "to": 14,
+    "at": "ringholm_green"
+   },
+   {
+    "from": 14,
+    "to": 24,
+    "at": "skald_spot"
+   },
+   {
+    "from": 0,
+    "to": 9,
+    "at": "home"
+   }
+  ],
+  "desire": "당신의 이야기를 노래로 만드는 것",
+  "values": ""
+ },
+ "torgeir": {
+  "name": "토르게일",
+  "race": "dwarf",
+  "job": "섬의 대장장이",
+  "role": "merchant",
+  "faction": "norse",
+  "look": {
+   "body": "dwarf",
+   "outfit": "smith",
+   "hair": "long_beard",
+   "hair_color": "black",
+   "hat": ""
+  },
+  "home": "longhouse_0",
+  "personality": "gruff",
+  "likes": [
+   "iron_ore",
+   "mead",
+   "troll_hide"
+  ],
+  "dislikes": [
+   "flower"
+  ],
+  "wealth": 380,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 20,
+    "at": "isle_smithy"
+   },
+   {
+    "from": 20,
+    "to": 23,
+    "at": "mead_floor"
+   },
+   {
+    "from": 23,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "룬하임의 브룬보다 좋은 도끼를 만드는 것",
+  "values": ""
+ },
+ "aslaug": {
+  "name": "아스라우그",
+  "race": "human",
+  "job": "교역상",
+  "role": "merchant",
+  "faction": "norse",
+  "look": {
+   "body": "human",
+   "outfit": "fur_coat",
+   "hair": "braid",
+   "hair_color": "blond",
+   "hat": "fur_hat"
+  },
+  "home": "longhouse_1",
+  "personality": "shrewd",
+  "likes": [
+   "amber",
+   "spider_silk",
+   "potion_hp"
+  ],
+  "dislikes": [
+   "junk_boot"
+  ],
+  "wealth": 600,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "isle_trade"
+   },
+   {
+    "from": 20,
+    "to": 23,
+    "at": "mead_floor"
+   },
+   {
+    "from": 23,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "섬과 본토를 잇는 정기 교역로를 여는 것",
+  "values": ""
+ },
+ "heid": {
+  "name": "볼바 헤이드",
+  "race": "human",
+  "job": "룬 예언자",
+  "role": "seer",
+  "faction": "norse",
+  "look": {
+   "body": "human2",
+   "outfit": "seer_robe",
+   "hair": "long",
+   "hair_color": "white",
+   "hat": "hood_fur"
+  },
+  "home": "seer_hut",
+  "personality": "aloof",
+  "likes": [
+   "frostmoss",
+   "crystal",
+   "draugr_ring"
+  ],
+  "dislikes": [
+   "ale"
+  ],
+  "wealth": 120,
+  "schedule": [
+   {
+    "from": 0,
+    "to": 24,
+    "at": "seer_seat"
+   }
+  ],
+  "desire": "까마귀바위의 군주가 다시 눈뜨지 않게 하는 것",
+  "values": ""
+ },
+ "egil": {
+  "name": "에길 의장",
+  "race": "human",
+  "job": "의회 의장",
+  "role": "speaker",
+  "faction": "council",
+  "look": {
+   "body": "human",
+   "outfit": "noble",
+   "hair": "bald_beard",
+   "hair_color": "white",
+   "hat": ""
+  },
+  "home": "manor_0",
+  "personality": "dutiful",
+  "likes": [
+   "book_law",
+   "ale"
+  ],
+  "dislikes": [
+   "junk_boot"
+  ],
+  "wealth": 700,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 17,
+    "at": "parl_speaker"
+   },
+   {
+    "from": 17,
+    "to": 20,
+    "at": "noble_row"
+   },
+   {
+    "from": 20,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "desire": "의회가 싸움터가 아니라 대화의 장이 되는 것",
+  "values": ""
+ },
+ "brenna": {
+  "name": "브렌나",
+  "race": "human",
+  "job": "연금술 교사",
+  "role": "teacher_alchemy",
+  "faction": "mages",
+  "look": {
+   "body": "human2",
+   "outfit": "robe_mage",
+   "hair": "curly",
+   "hair_color": "black",
+   "hat": ""
+  },
+  "home": "mage",
+  "personality": "curious",
+  "likes": [
+   "glowcap",
+   "crystal",
+   "gel_mut"
+  ],
+  "dislikes": [
+   "junk_boot"
+  ],
+  "wealth": 160,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "mage_alchemy"
+   },
+   {
+    "from": 20,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "변이 젤로 상처를 낫게 하는 약을 만드는 것",
+  "values": ""
+ },
+ "ves_bianca": {
+  "name": "비앙카",
+  "race": "human",
+  "job": "은고래 주막 주인",
+  "role": "merchant",
+  "faction": "ves_citizens",
+  "region": "vespera",
+  "look": {
+   "body": "human2",
+   "outfit": "apron",
+   "hair": "curly",
+   "hair_color": "black",
+   "hat": "bandana"
+  },
+  "home": "ves_tavern",
+  "personality": "jovial",
+  "likes": [
+   "flower",
+   "spice"
+  ],
+  "dislikes": [],
+  "wealth": 220,
+  "schedule": [
+   {
+    "from": 0,
+    "to": 24,
+    "at": "ves_bianca_counter"
+   }
+  ],
+  "desire": "북쪽 손님도 반할 생선 스튜를 끓이는 것",
+  "values": "",
+  "greet": [
+   "어서 와요, 북쪽 손님!",
+   "배고픈 얼굴이네. 앉아요."
+  ],
+  "lines": [
+   "스튜는 생선 머리를 넣어야 맛이 나요. 북쪽 사람들은 그걸 버린다면서요?",
+   "주막이 조용하면 항구에 탈이 난 거예요."
+  ]
+ },
+ "ves_lucio": {
+  "name": "루치오 세관장",
+  "race": "human",
+  "job": "베스페라 세관장",
+  "role": "ves_customs",
+  "faction": "ves_customs",
+  "region": "vespera",
+  "look": {
+   "body": "human",
+   "outfit": "captain_coat",
+   "hair": "short",
+   "hair_color": "gray"
+  },
+  "home": "ves_customs",
+  "personality": "stern",
+  "likes": [
+   "mead",
+   "book_law"
+  ],
+  "dislikes": [],
+  "wealth": 400,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 19,
+    "at": "ves_customs_counter"
+   },
+   {
+    "from": 19,
+    "to": 22,
+    "at": "ves_tavern_table"
+   },
+   {
+    "from": 22,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "장부가 하루도 틀리지 않는 것",
+  "values": "",
+  "core": false,
+  "greet": [
+   "용건을 말씀하시오.",
+   "서류는 갖추셨소?"
+  ],
+  "lines": [
+   "장부는 거짓말을 안 하오. 사람이 장부에 거짓말을 적을 뿐.",
+   "조합이든 왕실이든, 내 창고에서는 숫자가 맞아야 하오."
+  ]
+ },
+ "ves_serafina": {
+  "name": "세라피나",
+  "race": "human",
+  "job": "해운 조합 대표",
+  "role": "ves_guild",
+  "faction": "ves_guild",
+  "region": "vespera",
+  "look": {
+   "body": "human",
+   "outfit": "noble_gown",
+   "hair": "long",
+   "hair_color": "red"
+  },
+  "home": "ves_guild",
+  "personality": "shrewd",
+  "likes": [
+   "gem",
+   "amber"
+  ],
+  "dislikes": [],
+  "wealth": 900,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 20,
+    "at": "ves_guild_desk"
+   },
+   {
+    "from": 20,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "desire": "내해의 모든 선적이 조합 도장을 거치는 것",
+  "values": "",
+  "greet": [
+   "시간은 금이에요. 짧게.",
+   "북쪽 분이군요. 호박(琥珀)은 좀 가져오셨나요?"
+  ],
+  "lines": [
+   "도장 한 번이 비싸 보여도, 가라앉은 배보다는 싸요.",
+   "왕관은 물려받지만 장부는 벌어야 하죠."
+  ]
+ },
+ "ves_alma": {
+  "name": "의사 알마",
+  "race": "human",
+  "job": "항구 의사",
+  "role": "ves_doctor",
+  "faction": "ves_citizens",
+  "region": "vespera",
+  "look": {
+   "body": "human2",
+   "outfit": "robe_mage_white",
+   "hair": "bun",
+   "hair_color": "brown"
+  },
+  "home": "ves_house_b0",
+  "personality": "kind",
+  "likes": [
+   "herb",
+   "moonpetal"
+  ],
+  "dislikes": [],
+  "wealth": 90,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 19,
+    "at": "ves_market2"
+   },
+   {
+    "from": 19,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "열병이 번지기 전에 약을 푸는 것",
+  "values": "",
+  "greet": [
+   "어디 아픈 데는 없죠?",
+   "아, 안녕하세요."
+  ],
+  "lines": [
+   "열병은 부두에서 시작해요. 물이 고이는 데서요.",
+   "북쪽 약초는 향이 세다면서요. 한번 써 보고 싶어요."
+  ]
+ },
+ "ves_nico": {
+  "name": "니코",
+  "race": "human",
+  "job": "부두 인부",
+  "role": "ves_smuggler",
+  "faction": "ves_citizens",
+  "region": "vespera",
+  "look": {
+   "body": "human",
+   "outfit": "sailor",
+   "hair": "spiky",
+   "hair_color": "brown"
+  },
+  "home": "ves_house_q1",
+  "personality": "sly",
+  "likes": [
+   "ale",
+   "coin_pouch"
+  ],
+  "dislikes": [],
+  "wealth": 30,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 18,
+    "at": "ves_quay_west"
+   },
+   {
+    "from": 18,
+    "to": 24,
+    "at": "ves_tavern_floor"
+   },
+   {
+    "from": 0,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "조합 눈치 안 보고 제 배를 한 척 갖는 것",
+  "values": "",
+  "greet": [
+   "뭐 나를 짐 있어요?",
+   "쉿. 목소리 낮춰요."
+  ],
+  "lines": [
+   "짐 나르고, 밧줄 감고, 입 다물고. 셋째가 제일 돈이 돼요.",
+   "조합 배지 없으면 이 부두에선 평생 남의 짐이나 져요."
+  ]
+ },
+ "ves_teo": {
+  "name": "테오",
+  "race": "human",
+  "job": "시장 상인",
+  "role": "merchant",
+  "faction": "ves_citizens",
+  "region": "vespera",
+  "look": {
+   "body": "human",
+   "outfit": "merchant_coat",
+   "hair": "beard",
+   "hair_color": "black",
+   "hat": "straw_hat"
+  },
+  "home": "ves_house_b2",
+  "personality": "jovial",
+  "likes": [
+   "apple",
+   "spice"
+  ],
+  "dislikes": [],
+  "wealth": 260,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 20,
+    "at": "ves_market"
+   },
+   {
+    "from": 20,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "북쪽 호박(琥珀)을 직접 들여오는 것",
+  "values": "",
+  "greet": [
+   "어서 옵쇼! 오늘 무화과가 달아요!",
+   "북쪽 손님! 뭐 가져오셨소?"
+  ],
+  "lines": [
+   "북쪽 모피는 여기서 두 배요. 여기 향신료는 북쪽에서 세 배고. 배만 안 가라앉으면 다 부자지.",
+   "시장은 아침에 사고 저녁에 팔아야 남소."
+  ]
+ },
+ "ves_mirella": {
+  "name": "미렐라",
+  "race": "human",
+  "job": "유리 장인",
+  "role": "merchant",
+  "faction": "ves_citizens",
+  "region": "vespera",
+  "look": {
+   "body": "human",
+   "outfit": "summer_dress",
+   "hair": "braid",
+   "hair_color": "blond"
+  },
+  "home": "ves_glass",
+  "personality": "curious",
+  "likes": [
+   "crystal",
+   "gem",
+   "sea_glass",
+   "glass_bead",
+   "perfume"
+  ],
+  "dislikes": [],
+  "wealth": 340,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 20,
+    "at": "ves_glass_counter"
+   },
+   {
+    "from": 20,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "desire": "바닷빛을 그대로 가둔 유리를 부는 것",
+  "values": "",
+  "romance": true,
+  "schedule_away": [
+   {
+    "from": 8,
+    "to": 19,
+    "at": "market"
+   },
+   {
+    "from": 19,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "greet": [
+   "어, 잠깐만요. 지금 식히는 중이라.",
+   "안녕하세요! 유리 보러 오셨어요?"
+  ],
+  "lines": [
+   "바다는 하루에 색이 열두 번 바뀌어요. 전 아직 세 가지밖에 못 가뒀어요.",
+   "북쪽 호수는 겨울에 통째로 언다면서요? 그게 유리랑 뭐가 다른지 보고 싶어요."
+  ]
+ },
+ "ves_dario": {
+  "name": "경비대원 다리오",
+  "race": "human",
+  "job": "항만 경비대원",
+  "role": "guard",
+  "faction": "ves_customs",
+  "region": "vespera",
+  "look": {
+   "body": "human2",
+   "outfit": "guard",
+   "hair": "short",
+   "hair_color": "black"
+  },
+  "home": "ves_customs",
+  "personality": "dutiful",
+  "likes": [
+   "ale"
+  ],
+  "dislikes": [],
+  "wealth": 40,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 22,
+    "at": "patrol"
+   },
+   {
+    "from": 22,
+    "to": 6,
+    "at": "ves_quay"
+   }
+  ],
+  "desire": "",
+  "values": "",
+  "guard": true,
+  "patrol": [
+   "ves_quay",
+   "ves_quay_east",
+   "ves_plaza",
+   "ves_quay_west",
+   "ves_quay"
+  ],
+  "greet": [
+   "부두에서는 뛰지 마시오.",
+   "무슨 일이오?"
+  ],
+  "lines": [
+   "밤 부두는 낮 부두랑 다른 나라요.",
+   "경비대는 봉급이 짜도 제복은 다려 입소."
+  ]
+ },
+ "ves_orso": {
+  "name": "오르소 선장",
+  "race": "human",
+  "job": "흰갈매기호 선장",
+  "role": "ves_skipper",
+  "faction": "ves_citizens",
+  "region": "vespera",
+  "look": {
+   "body": "human",
+   "outfit": "captain_coat",
+   "hair": "long_beard",
+   "hair_color": "white",
+   "hat": "wide_hat"
+  },
+  "home": "ves_tavern",
+  "personality": "gruff",
+  "likes": [
+   "mead",
+   "fish_dried"
+  ],
+  "dislikes": [],
+  "wealth": 300,
+  "schedule": [
+   {
+    "from": 5,
+    "to": 21,
+    "at": "ves_pier"
+   },
+   {
+    "from": 21,
+    "to": 5,
+    "at": "ves_tavern_floor"
+   }
+  ],
+  "desire": "은퇴 전에 폭풍 없는 한 해를 보내는 것",
+  "values": "",
+  "greet": [
+   "배 탈 거요, 구경이요?",
+   "바람이 좋소."
+  ],
+  "lines": [
+   "북쪽 바다는 차고, 여기 바다는 속이 깊지.",
+   "마흔 해를 탔는데 아직도 출항 전날은 잠이 안 오오."
+  ]
+ },
+ "ves_isadora": {
+  "name": "이사도라 여왕",
+  "race": "human",
+  "job": "베스페라의 여왕",
+  "role": "ves_queen",
+  "faction": "ves_crown",
+  "region": "vespera",
+  "look": {
+   "body": "human",
+   "outfit": "dress_gold",
+   "hair": "long",
+   "hair_color": "black",
+   "hat": "gold_crown"
+  },
+  "home": "ves_palace",
+  "personality": "regal",
+  "likes": [
+   "gem",
+   "book_law"
+  ],
+  "dislikes": [],
+  "wealth": 5000,
+  "schedule": [
+   {
+    "from": 9,
+    "to": 18,
+    "at": "ves_throne"
+   },
+   {
+    "from": 18,
+    "to": 9,
+    "at": "home"
+   }
+  ],
+  "desire": "왕관이 조합의 장부보다 무거운 나라",
+  "values": "",
+  "greet": [
+   "말하라.",
+   "북쪽에서 온 이로군."
+  ],
+  "lines": [
+   "왕관은 머리가 아니라 목으로 쓰는 것이다. 무겁거든.",
+   "선왕은 바다를 사랑했고, 바다는 선왕을 돌려주지 않았다."
+  ]
+ },
+ "ves_ottavio": {
+  "name": "재상 오타비오",
+  "race": "human",
+  "job": "진주궁 재상",
+  "role": "ves_chancellor",
+  "faction": "ves_crown",
+  "region": "vespera",
+  "look": {
+   "body": "human",
+   "outfit": "noble",
+   "hair": "short",
+   "hair_color": "gray"
+  },
+  "home": "ves_palace",
+  "personality": "shrewd",
+  "likes": [
+   "book_law",
+   "mead"
+  ],
+  "dislikes": [],
+  "wealth": 1200,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 20,
+    "at": "ves_chancel_desk"
+   },
+   {
+    "from": 20,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "desire": "여왕의 치세가 한 세대는 조용한 것",
+  "values": "",
+  "greet": [
+   "폐하의 시간은 귀합니다. 제 시간은 덜 귀하니, 제게 말씀하시지요.",
+   "어서 오십시오."
+  ],
+  "lines": [
+   "궁에서 제일 위험한 건 칼이 아니라 듣기 좋은 말입니다.",
+   "조합이 없으면 항구가 굶고, 왕관이 없으면 조합끼리 물어뜯지요."
+  ]
+ },
+ "ves_paolo": {
+  "name": "근위병 파올로",
+  "race": "human",
+  "job": "진주궁 근위병",
+  "role": "ves_gate",
+  "faction": "ves_crown",
+  "region": "vespera",
+  "look": {
+   "body": "human2",
+   "outfit": "chain",
+   "hair": "short",
+   "hair_color": "brown"
+  },
+  "home": "ves_palace",
+  "personality": "dutiful",
+  "likes": [
+   "ale",
+   "bread"
+  ],
+  "dislikes": [],
+  "wealth": 60,
+  "schedule": [
+   {
+    "from": 0,
+    "to": 24,
+    "at": "ves_gate"
+   }
+  ],
+  "desire": "교대 시간이 제때 오는 것",
+  "values": "",
+  "greet": [
+   "용무를 말씀하십시오.",
+   "정원은 저쪽입니다."
+  ],
+  "lines": [
+   "서 있는 게 일입니다. 생각보다 어렵습니다.",
+   "교대가 늦으면 발이 먼저 압니다."
+  ]
+ },
+ "ves_clara": {
+  "name": "사제 클라라",
+  "race": "human",
+  "job": "파도의 성소 사제",
+  "role": "ves_priest",
+  "faction": "ves_citizens",
+  "region": "vespera",
+  "look": {
+   "body": "human",
+   "outfit": "robe_priest",
+   "hair": "bob",
+   "hair_color": "blond"
+  },
+  "home": "ves_shrine",
+  "personality": "kind",
+  "likes": [
+   "flower",
+   "herb",
+   "bread"
+  ],
+  "dislikes": [],
+  "wealth": 70,
+  "schedule": [
+   {
+    "from": 5,
+    "to": 21,
+    "at": "ves_altar_desk"
+   },
+   {
+    "from": 21,
+    "to": 5,
+    "at": "home"
+   }
+  ],
+  "desire": "돌아오지 못한 배의 이름을 하나도 잊지 않는 것",
+  "values": "",
+  "greet": [
+   "파도가 잔잔하길.",
+   "어서 오세요. 문은 늘 열려 있어요."
+  ],
+  "lines": [
+   "돌아온 이름을 지울 때가 제일 좋아요.",
+   "기도는 대답을 듣는 게 아니라, 기다리는 법을 배우는 거예요."
+  ]
+ },
+ "ves_bruno": {
+  "name": "경비대장 브루노",
+  "race": "human",
+  "job": "항만 경비대장",
+  "role": "ves_captain",
+  "faction": "ves_customs",
+  "region": "vespera",
+  "look": {
+   "body": "human2",
+   "outfit": "guard",
+   "hair": "bald_beard",
+   "hair_color": "black"
+  },
+  "home": "ves_watch",
+  "personality": "gruff",
+  "likes": [
+   "ale",
+   "fish_dried"
+  ],
+  "dislikes": [],
+  "wealth": 110,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 21,
+    "at": "ves_watch_desk"
+   },
+   {
+    "from": 21,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "부두에서 칼 뽑는 놈이 한 달만 안 나오는 것",
+  "values": "",
+  "greet": [
+   "사고 쳤소?",
+   "신고요, 자수요?"
+  ],
+  "lines": [
+   "부두에서 칼 뽑는 놈이 한 달만 안 나왔으면 좋겠소.",
+   "밀수꾼은 잡아도 그 짐을 사는 놈은 못 잡지."
+  ]
+ },
+ "ves_leandro": {
+  "name": "레안드로",
+  "race": "human",
+  "job": "왕실 함대 항해사",
+  "role": "ves_navigator",
+  "faction": "ves_crown",
+  "region": "vespera",
+  "look": {
+   "body": "human",
+   "outfit": "doublet",
+   "hair": "ponytail",
+   "hair_color": "black"
+  },
+  "home": "ves_house_h1",
+  "personality": "dreamy",
+  "likes": [
+   "book_method",
+   "crystal",
+   "mead",
+   "ancient_key",
+   "old_coin"
+  ],
+  "dislikes": [
+   "coin_pouch"
+  ],
+  "wealth": 150,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 12,
+    "at": "ves_light"
+   },
+   {
+    "from": 12,
+    "to": 17,
+    "at": "ves_quay_east"
+   },
+   {
+    "from": 17,
+    "to": 21,
+    "at": "ves_tavern_table"
+   },
+   {
+    "from": 21,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "해도의 빈칸에 제 이름으로 섬 하나를 그려 넣는 것",
+  "values": "",
+  "romance": true,
+  "schedule_away": [
+   {
+    "from": 7,
+    "to": 19,
+    "at": "harbor_quay"
+   },
+   {
+    "from": 19,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "greet": [
+   "아, 안녕. 오늘 수평선이 맑지?",
+   "북쪽 별자리는 여기랑 다르다며?"
+  ],
+  "lines": [
+   "해도의 빈칸을 보면 잠이 안 와.",
+   "등대에서 보면 만이 정말 초승달이야. 올라가 봤어?"
+  ]
+ },
+ "ves_celeste": {
+  "name": "첼레스테",
+  "race": "human",
+  "job": "궁정 하프 연주자",
+  "role": "ves_harpist",
+  "faction": "ves_crown",
+  "region": "vespera",
+  "look": {
+   "body": "human",
+   "outfit": "dress_blue",
+   "hair": "long",
+   "hair_color": "silver",
+   "hat": "silver_circlet"
+  },
+  "home": "ves_house_h0",
+  "personality": "gentle",
+  "likes": [
+   "flower",
+   "moonpetal",
+   "book_method",
+   "music_box",
+   "bouquet",
+   "ribbon_silk"
+  ],
+  "dislikes": [
+   "meat"
+  ],
+  "wealth": 180,
+  "schedule": [
+   {
+    "from": 9,
+    "to": 13,
+    "at": "ves_garden"
+   },
+   {
+    "from": 13,
+    "to": 18,
+    "at": "ves_harp"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "ves_garden2"
+   },
+   {
+    "from": 21,
+    "to": 9,
+    "at": "home"
+   }
+  ],
+  "desire": "궁 밖 사람들도 흥얼거릴 노래를 한 곡 남기는 것",
+  "values": "",
+  "romance": true,
+  "schedule_away": [
+   {
+    "from": 9,
+    "to": 19,
+    "at": "riverside"
+   },
+   {
+    "from": 19,
+    "to": 9,
+    "at": "home"
+   }
+  ],
+  "greet": [
+   "안녕하세요. 좋은 바람이에요.",
+   "아, 들으셨어요? 아직 연습 중인데."
+  ],
+  "lines": [
+   "노래는 궁보다 부두에서 오래 살아요.",
+   "분수 소리는 늘 같은 박자예요. 그래서 여기서 연습해요."
+  ]
+ },
+ "au_livia": {
+  "name": "리비아",
+  "race": "human",
+  "job": "황금 이삭 역참 주인",
+  "role": "merchant",
+  "faction": "au_citizens",
+  "region": "aurelia",
+  "look": {
+   "body": "human",
+   "outfit": "apron",
+   "hair": "bun",
+   "hair_color": "brown"
+  },
+  "home": "au_inn",
+  "personality": "jovial",
+  "likes": [
+   "spice",
+   "apple"
+  ],
+  "dislikes": [],
+  "wealth": 240,
+  "schedule": [
+   {
+    "from": 0,
+    "to": 24,
+    "at": "au_inn_counter"
+   }
+  ],
+  "desire": "역참 마구간이 다시 꽉 차는 것",
+  "values": "",
+  "greet": [
+   "먼 길 오셨네. 발부터 씻어요.",
+   "북쪽에서? 남쪽에서? 어느 쪽이든 여기서 하루는 쉬어야 해요."
+  ],
+  "lines": [
+   "역참은 길이 살아 있어야 살아요. 요새는 마차가 반으로 줄었어.",
+   "제국이 뭘 남겼냐고요? 길이요. 그거 하나는 진짜 잘 깔았어요."
+  ]
+ },
+ "au_cassius": {
+  "name": "집정관 카시우스",
+  "race": "human",
+  "job": "베르나 집정관",
+  "role": "au_prefect",
+  "faction": "au_empire",
+  "region": "aurelia",
+  "look": {
+   "body": "human",
+   "outfit": "noble",
+   "hair": "short",
+   "hair_color": "black"
+  },
+  "home": "au_prefect",
+  "personality": "proud",
+  "likes": [
+   "book_law",
+   "mead"
+  ],
+  "dislikes": [],
+  "wealth": 900,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 19,
+    "at": "au_prefect_desk"
+   },
+   {
+    "from": 19,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "desire": "수도로 다시 불려 올라가는 것",
+  "values": "",
+  "greet": [
+   "용건은 서기를 통해 주시오.",
+   "베르나에 온 것을 환영하오. 법은 지키시고."
+  ],
+  "lines": [
+   "제국은 무너진 게 아니오. 쉬고 있을 뿐이지.",
+   "수도에서 명령이 오면 따르고, 안 오면 기다리는 것. 그게 변경의 집정관이오."
+  ]
+ },
+ "au_lucius": {
+  "name": "루키우스",
+  "race": "human",
+  "job": "청사 서기",
+  "role": "au_scribe",
+  "faction": "au_empire",
+  "region": "aurelia",
+  "look": {
+   "body": "human2",
+   "outfit": "gown_scholar",
+   "hair": "short",
+   "hair_color": "brown"
+  },
+  "home": "au_house_s0",
+  "personality": "quiet",
+  "likes": [
+   "book_method",
+   "book_law",
+   "apple",
+   "poem_book",
+   "imperial_seal"
+  ],
+  "dislikes": [
+   "ale"
+  ],
+  "wealth": 70,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 18,
+    "at": "au_scribe_desk"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "au_riverside"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "desire": "먼지 쌓인 칙령집을 한 권으로 정리해 내는 것",
+  "values": "",
+  "greet": [
+   "아, 네. 무슨 문서가 필요하세요?",
+   "안녕하세요. 잉크 조심하세요."
+  ],
+  "lines": [
+   "옛 칙령은 아직 다 유효해요. 아무도 안 읽을 뿐이죠.",
+   "저녁엔 강둑에서 책을 읽어요. 물소리가 글자 사이를 메워 줘서."
+  ],
+  "romance": true,
+  "schedule_away": [
+   {
+    "from": 8,
+    "to": 19,
+    "at": "riverside"
+   },
+   {
+    "from": 19,
+    "to": 8,
+    "at": "home"
+   }
+  ]
+ },
+ "au_drusus": {
+  "name": "드루수스",
+  "race": "human",
+  "job": "곡물 창고지기",
+  "role": "au_granary",
+  "faction": "au_empire",
+  "region": "aurelia",
+  "look": {
+   "body": "human",
+   "outfit": "merchant_coat",
+   "hair": "bald_beard",
+   "hair_color": "gray"
+  },
+  "home": "au_granary",
+  "personality": "shrewd",
+  "likes": [
+   "coin_pouch",
+   "gem"
+  ],
+  "dislikes": [],
+  "wealth": 700,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 19,
+    "at": "au_granary_counter"
+   },
+   {
+    "from": 19,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "봄이 오기 전에 값이 한 번 더 뛰는 것",
+  "values": "",
+  "greet": [
+   "곡물은 지금 안 팝니다.",
+   "볼일이 뭐요?"
+  ],
+  "lines": [
+   "밀은 기다릴수록 값이 오르지. 사람은 그걸 못 기다리고.",
+   "창고 열쇠는 하나요. 그리고 내 허리에 있소."
+  ]
+ },
+ "au_marcella": {
+  "name": "사제 마르셀라",
+  "race": "human",
+  "job": "태양 사당 사제",
+  "role": "au_priest",
+  "faction": "au_citizens",
+  "region": "aurelia",
+  "look": {
+   "body": "human",
+   "outfit": "robe_priest",
+   "hair": "long",
+   "hair_color": "blond"
+  },
+  "home": "au_chapel",
+  "personality": "devout",
+  "likes": [
+   "flower",
+   "bread",
+   "herb"
+  ],
+  "dislikes": [],
+  "wealth": 60,
+  "schedule": [
+   {
+    "from": 5,
+    "to": 21,
+    "at": "au_altar_desk"
+   },
+   {
+    "from": 21,
+    "to": 5,
+    "at": "home"
+   }
+  ],
+  "desire": "사당 문 앞에 굶는 사람이 없는 것",
+  "values": "",
+  "greet": [
+   "해가 그대 위에.",
+   "어서 오세요, 길손."
+  ],
+  "lines": [
+   "해는 황제에게도 걸인에게도 똑같이 떠요. 사당은 그걸 잊지 않으려고 있는 곳이에요.",
+   "빵이 없는 기도는 짧아져요. 요즘 기도가 다 짧아요."
+  ]
+ },
+ "au_titus": {
+  "name": "백인대장 티투스",
+  "race": "human",
+  "job": "가도 수비대장",
+  "role": "au_captain",
+  "faction": "au_empire",
+  "region": "aurelia",
+  "look": {
+   "body": "human2",
+   "outfit": "chain",
+   "hair": "short",
+   "hair_color": "gray"
+  },
+  "home": "au_fort",
+  "personality": "stern",
+  "likes": [
+   "ale",
+   "meat_cooked"
+  ],
+  "dislikes": [],
+  "wealth": 130,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 21,
+    "at": "au_fort_desk"
+   },
+   {
+    "from": 21,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "봉급이 제때 오는 것",
+  "values": "",
+  "greet": [
+   "용건.",
+   "가도에서 문제를 일으켰나?"
+  ],
+  "lines": [
+   "가도 백 리에 병사 열둘. 제국이 남긴 숫자요.",
+   "퇴역병이 광장에서 굶는 걸 보면, 현역이 무슨 생각을 하겠소."
+  ]
+ },
+ "au_rufus": {
+  "name": "수비대원 루푸스",
+  "race": "human",
+  "job": "가도 수비대원",
+  "role": "guard",
+  "faction": "au_empire",
+  "region": "aurelia",
+  "look": {
+   "body": "human",
+   "outfit": "guard",
+   "hair": "spiky",
+   "hair_color": "red"
+  },
+  "home": "au_fort",
+  "personality": "dutiful",
+  "likes": [
+   "ale"
+  ],
+  "dislikes": [],
+  "wealth": 40,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 22,
+    "at": "patrol"
+   },
+   {
+    "from": 22,
+    "to": 6,
+    "at": "au_bridge_west"
+   }
+  ],
+  "desire": "",
+  "values": "",
+  "greet": [
+   "다리 위에서는 멈추지 마시오.",
+   "별일 없소."
+  ],
+  "lines": [
+   "다리 통행세는 없어졌소. 걷을 사람이 없어서.",
+   "밤엔 밭 쪽에 늑대가 내려오니 강 건너는 조심하시오."
+  ],
+  "guard": true,
+  "patrol": [
+   "au_plaza",
+   "au_bridge_west",
+   "au_granary_front",
+   "au_inn_front",
+   "au_plaza"
+  ]
+ },
+ "au_felix": {
+  "name": "펠릭스",
+  "race": "human",
+  "job": "방앗간 주인",
+  "role": "au_miller",
+  "faction": "au_citizens",
+  "region": "aurelia",
+  "look": {
+   "body": "human",
+   "outfit": "tunic_ochre",
+   "hair": "beard",
+   "hair_color": "brown",
+   "hat": "straw_hat"
+  },
+  "home": "au_house_n0",
+  "personality": "gruff",
+  "likes": [
+   "ale",
+   "wheat"
+  ],
+  "dislikes": [],
+  "wealth": 180,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 18,
+    "at": "au_mill"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "au_inn_table"
+   },
+   {
+    "from": 21,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "맷돌이 하루도 쉬지 않는 가을",
+  "values": "",
+  "greet": [
+   "바람이 좋군.",
+   "밀 가져왔소? 아니면 구경이오?"
+  ],
+  "lines": [
+   "풍차는 바람이 돌리지만, 빻을 밀은 사람이 내놔야 하지.",
+   "창고에 밀이 썩어 가는데 내 맷돌은 논다니. 말이 되오?"
+  ]
+ },
+ "au_vera": {
+  "name": "베라",
+  "race": "human",
+  "job": "빵집 주인",
+  "role": "au_baker",
+  "faction": "au_citizens",
+  "region": "aurelia",
+  "look": {
+   "body": "human2",
+   "outfit": "apron",
+   "hair": "braid",
+   "hair_color": "red",
+   "hat": "bandana"
+  },
+  "home": "au_house_s2",
+  "personality": "kind",
+  "likes": [
+   "flower",
+   "apple",
+   "honey",
+   "egg"
+  ],
+  "dislikes": [],
+  "wealth": 90,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 19,
+    "at": "au_market"
+   },
+   {
+    "from": 19,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "빵을 예전 크기로 굽는 것",
+  "values": "",
+  "greet": [
+   "갓 구운 거 있어요! ...조금이지만.",
+   "어서 와요. 오늘은 빵이 작아요, 미안해요."
+  ],
+  "lines": [
+   "밀가루 값이 석 달 새 두 배예요. 빵을 작게 굽는 수밖에 없죠.",
+   "퇴역병 아저씨들한테는 외상으로 줘요. 받을 생각은 안 하고."
+  ]
+ },
+ "au_gaius": {
+  "name": "가이우스",
+  "race": "human",
+  "job": "퇴역병",
+  "role": "au_veteran",
+  "faction": "au_citizens",
+  "region": "aurelia",
+  "look": {
+   "body": "human",
+   "outfit": "gambeson",
+   "hair": "bald_beard",
+   "hair_color": "white"
+  },
+  "home": "au_house_s1",
+  "personality": "weary",
+  "likes": [
+   "bread",
+   "ale",
+   "meat_cooked",
+   "ham",
+   "salted_pork"
+  ],
+  "dislikes": [],
+  "wealth": 8,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 19,
+    "at": "au_market2"
+   },
+   {
+    "from": 19,
+    "to": 22,
+    "at": "au_inn_floor"
+   },
+   {
+    "from": 22,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "약속받은 빵을 받는 것",
+  "values": "",
+  "greet": [
+   "...길손이군.",
+   "앉으시오. 서 있으면 다리가 내 다리 같아서."
+  ],
+  "lines": [
+   "스무 해를 가도에서 보냈소. 제국은 연금 대신 빵을 약속했지.",
+   "칼은 팔았고, 방패는 문짝이 됐소. 남은 건 약속 하나요."
+  ]
+ },
+ "au_quintus": {
+  "name": "퀸투스",
+  "race": "human",
+  "job": "역마차 마부",
+  "role": "au_coachman",
+  "faction": "au_citizens",
+  "region": "aurelia",
+  "look": {
+   "body": "human2",
+   "outfit": "ranger_coat",
+   "hair": "curly",
+   "hair_color": "black",
+   "hat": "wide_hat"
+  },
+  "home": "au_inn",
+  "personality": "jovial",
+  "likes": [
+   "ale",
+   "apple"
+  ],
+  "dislikes": [],
+  "wealth": 120,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 20,
+    "at": "au_inn_front"
+   },
+   {
+    "from": 20,
+    "to": 6,
+    "at": "au_inn_table"
+   }
+  ],
+  "desire": "새 바퀴 네 짝",
+  "values": "",
+  "greet": [
+   "어디까지 가시오? 북이오, 남이오?",
+   "말들이 쉬는 중이오. 나도."
+  ],
+  "lines": [
+   "북쪽 길은 숲이 무섭고, 남쪽 길은 해가 무섭지.",
+   "동쪽 수도 길? 다리 건너 사흘인데, 요즘은 통행증 없이는 관문에서 돌려보낸다오."
+  ]
+ },
+ "au_julia": {
+  "name": "율리아",
+  "race": "human",
+  "job": "가도 측량사",
+  "role": "au_surveyor",
+  "faction": "au_empire",
+  "region": "aurelia",
+  "look": {
+   "body": "human",
+   "outfit": "ranger_coat",
+   "hair": "ponytail",
+   "hair_color": "brown"
+  },
+  "home": "au_house_s3",
+  "personality": "curious",
+  "likes": [
+   "book_method",
+   "crystal",
+   "apple",
+   "imperial_seal",
+   "old_coin"
+  ],
+  "dislikes": [
+   "coin_pouch"
+  ],
+  "wealth": 110,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 12,
+    "at": "au_bridge_west"
+   },
+   {
+    "from": 12,
+    "to": 17,
+    "at": "au_fields"
+   },
+   {
+    "from": 17,
+    "to": 21,
+    "at": "au_inn_table"
+   },
+   {
+    "from": 21,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "끊어진 수도교에 다시 물이 흐르는 것",
+  "values": "",
+  "greet": [
+   "잠깐, 그 자리 밟지 마요. 방금 표시했거든.",
+   "안녕! 여행자죠? 어느 길로 왔어요?"
+  ],
+  "lines": [
+   "이 다리는 이백 년 됐는데 한 치도 안 내려앉았어요. 누가 지었는지 이름도 안 남았고.",
+   "무너진 수도교를 다시 이을 수 있어요. 돌은 다 저기 있어요. 없는 건 명령서뿐이죠."
+  ],
+  "romance": true,
+  "schedule_away": [
+   {
+    "from": 7,
+    "to": 19,
+    "at": "south_road"
+   },
+   {
+    "from": 19,
+    "to": 7,
+    "at": "home"
+   }
+  ]
+ },
+ "syl_elowen": {
+  "name": "장로 엘로웬",
+  "race": "elf",
+  "job": "은잎 장로회 수장",
+  "role": "syl_elder",
+  "faction": "syl_elders",
+  "region": "sylvaren",
+  "look": {
+   "body": "elf",
+   "outfit": "elf_gown",
+   "hair": "long",
+   "hair_color": "white",
+   "hat": "silver_circlet"
+  },
+  "home": "syl_hall",
+  "personality": "regal",
+  "likes": [
+   "moonpetal",
+   "book_elf_songs",
+   "flower"
+  ],
+  "dislikes": [
+   "meat"
+  ],
+  "wealth": 400,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 20,
+    "at": "syl_elder_seat"
+   },
+   {
+    "from": 20,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "desire": "달샘이 다음 천 년도 마르지 않는 것",
+  "values": "",
+  "greet": [
+   "짧은 삶의 손님이군요. 앉아요.",
+   "숲이 당신의 발소리를 들었어요."
+  ],
+  "lines": [
+   "나는 이 숲이 지금의 절반일 때를 기억해요. 그때도 인간들은 서두르고 있었죠.",
+   "장로회는 결정을 천천히 해요. 너무 천천히라고들 하죠. 나무에게는 빠른 편이에요."
+  ]
+ },
+ "syl_thalion": {
+  "name": "장로 탈리온",
+  "race": "elf",
+  "job": "은잎 장로회 장로",
+  "role": "syl_elder2",
+  "faction": "syl_elders",
+  "region": "sylvaren",
+  "look": {
+   "body": "elf",
+   "outfit": "elf_robe",
+   "hair": "long",
+   "hair_color": "black"
+  },
+  "home": "syl_hall",
+  "personality": "stern",
+  "likes": [
+   "book_elf_songs",
+   "crystal"
+  ],
+  "dislikes": [
+   "coin_pouch",
+   "meat"
+  ],
+  "wealth": 300,
+  "schedule": [
+   {
+    "from": 9,
+    "to": 19,
+    "at": "syl_elder2_seat"
+   },
+   {
+    "from": 19,
+    "to": 9,
+    "at": "home"
+   }
+  ],
+  "desire": "숲 경계에 다시 선돌을 세우는 것",
+  "values": "",
+  "greet": [
+   "...인간인가.",
+   "용건을 짧게."
+  ],
+  "lines": [
+   "너희 성벽이 한 뼘 자랄 때마다 이 숲은 한 걸음 물러섰다.",
+   "인간의 금화로 살 수 있는 건 인간의 것뿐이다."
+  ]
+ },
+ "syl_aerin": {
+  "name": "숲지기 대장 아에린",
+  "race": "elf",
+  "job": "숲지기 대장",
+  "role": "syl_warden",
+  "faction": "syl_elders",
+  "region": "sylvaren",
+  "look": {
+   "body": "elf",
+   "outfit": "elf_ranger",
+   "hair": "ponytail",
+   "hair_color": "silver"
+  },
+  "home": "syl_lodge",
+  "personality": "dutiful",
+  "likes": [
+   "elf_blade",
+   "herb"
+  ],
+  "dislikes": [
+   "meat"
+  ],
+  "wealth": 120,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 21,
+    "at": "syl_warden_desk"
+   },
+   {
+    "from": 21,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "깊은 숲에서 덫이 사라지는 것",
+  "values": "",
+  "greet": [
+   "숲에서는 소리를 줄이시오.",
+   "길을 잃었소, 일부러 왔소?"
+  ],
+  "lines": [
+   "숲지기는 열둘. 숲은 끝이 없고.",
+   "다른 나라 수배서는 이 숲에서 낙엽이오. 여기서 저지른 일만 여기서 갚으면 되오."
+  ]
+ },
+ "syl_lirael": {
+  "name": "숲지기 리라엘",
+  "race": "elf",
+  "job": "숲지기",
+  "role": "guard",
+  "faction": "syl_folk",
+  "region": "sylvaren",
+  "look": {
+   "body": "elf",
+   "outfit": "elf_ranger",
+   "hair": "braid",
+   "hair_color": "blond"
+  },
+  "home": "syl_lodge",
+  "personality": "curious",
+  "likes": [
+   "apple",
+   "herb",
+   "flower",
+   "beetle_jewel",
+   "figurine"
+  ],
+  "dislikes": [
+   "meat"
+  ],
+  "wealth": 30,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 21,
+    "at": "patrol"
+   },
+   {
+    "from": 21,
+    "to": 6,
+    "at": "syl_fire"
+   }
+  ],
+  "desire": "흰 사슴 무리를 다시 백 마리로",
+  "values": "",
+  "greet": [
+   "쉿. 사슴이 놀라요.",
+   "아, 인간! 진짜 인간이네. 안녕?"
+  ],
+  "lines": [
+   "흰 사슴 발자국은 달빛 아래서만 보여요.",
+   "인간 성벽은 어떻게 생겼어요? 돌로 된 숲 같아요?"
+  ],
+  "guard": true,
+  "patrol": [
+   "syl_glade",
+   "syl_inn_front",
+   "syl_range",
+   "syl_hall_front",
+   "syl_glade"
+  ]
+ },
+ "syl_ithil": {
+  "name": "사제 이실",
+  "race": "elf",
+  "job": "달샘 성소 사제",
+  "role": "syl_priest",
+  "faction": "syl_folk",
+  "region": "sylvaren",
+  "look": {
+   "body": "elf",
+   "outfit": "elf_robe",
+   "hair": "bob",
+   "hair_color": "silver"
+  },
+  "home": "syl_shrine",
+  "personality": "gentle",
+  "likes": [
+   "moonpetal",
+   "flower",
+   "herb"
+  ],
+  "dislikes": [
+   "meat"
+  ],
+  "wealth": 40,
+  "schedule": [
+   {
+    "from": 5,
+    "to": 22,
+    "at": "syl_altar_desk"
+   },
+   {
+    "from": 22,
+    "to": 5,
+    "at": "home"
+   }
+  ],
+  "desire": "샘에 비친 달이 흐려지지 않는 것",
+  "values": "",
+  "greet": [
+   "달이 당신을 비추길.",
+   "샘물이 맑네요. 좋은 날이에요."
+  ],
+  "lines": [
+   "달샘은 기억하는 물이에요. 마신 사람의 꿈을 조금씩 담아 두죠.",
+   "인간의 나무 신과 우리의 달은 사이가 나쁘지 않아요. 서로 모를 뿐이죠."
+  ]
+ },
+ "syl_galen": {
+  "name": "갈렌",
+  "race": "elf",
+  "job": "이끼 등불 객사 주인",
+  "role": "merchant",
+  "faction": "syl_folk",
+  "region": "sylvaren",
+  "look": {
+   "body": "elf",
+   "outfit": "tunic_green",
+   "hair": "short",
+   "hair_color": "brown"
+  },
+  "home": "syl_inn",
+  "personality": "jovial",
+  "likes": [
+   "mead",
+   "spice"
+  ],
+  "dislikes": [
+   "meat"
+  ],
+  "wealth": 160,
+  "schedule": [
+   {
+    "from": 0,
+    "to": 24,
+    "at": "syl_inn_counter"
+   }
+  ],
+  "desire": "객사에 인간 노래 한 곡을 배워 두는 것",
+  "values": "",
+  "greet": [
+   "어서 와요. 신발은 문 앞에.",
+   "인간 손님은 오랜만이네! 꿀술 한잔?"
+  ],
+  "lines": [
+   "객사는 숲의 귀예요. 소문은 다 여기로 흘러와요.",
+   "이끼 등불은 기름이 안 들어요. 대신 말을 걸어 줘야 해요. 진짜로요."
+  ]
+ },
+ "syl_oren": {
+  "name": "오렌",
+  "race": "elf",
+  "job": "활장이",
+  "role": "merchant",
+  "faction": "syl_folk",
+  "region": "sylvaren",
+  "look": {
+   "body": "elf",
+   "outfit": "hunter",
+   "hair": "spiky",
+   "hair_color": "brown"
+  },
+  "home": "syl_house_1",
+  "personality": "gruff",
+  "likes": [
+   "plank",
+   "spider_silk"
+  ],
+  "dislikes": [
+   "meat"
+  ],
+  "wealth": 200,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "syl_market"
+   },
+   {
+    "from": 20,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "백 걸음 밖 달을 맞히는 활",
+  "values": "",
+  "greet": [
+   "활 볼 거요?",
+   "만지지 마시오. 줄이 섰소."
+  ],
+  "lines": [
+   "주목나무는 천천히 자라야 좋은 활이 되지. 너희 성급한 인간들처럼은 안 돼.",
+   "덫 놓는 놈들은 활도 못 쏘는 겁쟁이요."
+  ]
+ },
+ "syl_nimue": {
+  "name": "니무에",
+  "race": "elf",
+  "job": "약초꾼",
+  "role": "merchant",
+  "faction": "syl_folk",
+  "region": "sylvaren",
+  "look": {
+   "body": "elf",
+   "outfit": "elf_gown",
+   "hair": "braid",
+   "hair_color": "purple"
+  },
+  "home": "syl_house_0",
+  "personality": "kind",
+  "likes": [
+   "herb",
+   "moonpetal",
+   "glowcap",
+   "flower",
+   "moth_moon",
+   "wildflower",
+   "bouquet"
+  ],
+  "dislikes": [
+   "meat"
+  ],
+  "wealth": 110,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 13,
+    "at": "syl_herb_counter"
+   },
+   {
+    "from": 13,
+    "to": 18,
+    "at": "syl_grove"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "at": "syl_herb_counter"
+   },
+   {
+    "from": 21,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "숲 밖 사람들도 달잎 연고를 쓰게 되는 것",
+  "values": "",
+  "greet": [
+   "어머, 다쳤어요? 아니면 그냥 놀러 왔어요?",
+   "안녕하세요. 손에서 약초 냄새 나죠? 미안해요."
+  ],
+  "lines": [
+   "달잎은 보름 밤에 따야 약이 돼요. 그 전엔 그냥 풀이에요.",
+   "인간 약사들은 약초를 말려서 가루로 만든다면서요? 불쌍한 약초."
+  ],
+  "romance": true,
+  "schedule_away": [
+   {
+    "from": 7,
+    "to": 19,
+    "at": "market"
+   },
+   {
+    "from": 19,
+    "to": 7,
+    "at": "home"
+   }
+  ]
+ },
+ "syl_faelan": {
+  "name": "파엘란",
+  "race": "elf",
+  "job": "노래꾼",
+  "role": "syl_singer",
+  "faction": "syl_folk",
+  "region": "sylvaren",
+  "look": {
+   "body": "elf",
+   "outfit": "bard",
+   "hair": "long",
+   "hair_color": "blond"
+  },
+  "home": "syl_house_2",
+  "personality": "dreamy",
+  "likes": [
+   "book_elf_songs",
+   "mead",
+   "flower",
+   "music_box",
+   "firefly_jar"
+  ],
+  "dislikes": [
+   "coin_pouch"
+  ],
+  "wealth": 50,
+  "schedule": [
+   {
+    "from": 9,
+    "to": 14,
+    "at": "syl_well"
+   },
+   {
+    "from": 14,
+    "to": 18,
+    "at": "syl_grove"
+   },
+   {
+    "from": 18,
+    "to": 23,
+    "at": "syl_inn_floor"
+   },
+   {
+    "from": 23,
+    "to": 9,
+    "at": "home"
+   }
+  ],
+  "desire": "인간과 숲 사람이 같이 부를 노래 한 곡",
+  "values": "",
+  "greet": [
+   "오, 새 얼굴! 노래가 하나 생기겠는데.",
+   "안녕. 오늘 숲이 무슨 음으로 우는지 들었어?"
+  ],
+  "lines": [
+   "숲의 노래는 삼백 년짜리야. 난 아직 첫 소절이고.",
+   "인간 노래는 짧아서 좋아. 끝을 들을 수 있잖아."
+  ],
+  "romance": true,
+  "schedule_away": [
+   {
+    "from": 9,
+    "to": 19,
+    "at": "plaza"
+   },
+   {
+    "from": 19,
+    "to": 9,
+    "at": "home"
+   }
+  ]
+ },
+ "syl_brannoc": {
+  "name": "브란녹",
+  "race": "human",
+  "job": "아우렐리아 모피 상인",
+  "role": "syl_trader",
+  "faction": "au_citizens",
+  "region": "sylvaren",
+  "look": {
+   "body": "human",
+   "outfit": "merchant_coat",
+   "hair": "beard",
+   "hair_color": "red",
+   "hat": "wide_hat"
+  },
+  "home": "syl_inn",
+  "personality": "shrewd",
+  "likes": [
+   "coin_pouch",
+   "gem"
+  ],
+  "dislikes": [],
+  "wealth": 600,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 18,
+    "at": "syl_market2"
+   },
+   {
+    "from": 18,
+    "to": 23,
+    "at": "syl_inn_table"
+   },
+   {
+    "from": 23,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "desire": "흰 사슴 가죽 열 장을 싣고 수도로 가는 것",
+  "values": "",
+  "greet": [
+   "거래하러 왔소? 동족끼리 반갑구려.",
+   "숲 사람들은 흥정을 몰라. 당신은 알 것 같은데."
+  ],
+  "lines": [
+   "수도 귀족들이 흰 모피에 미쳐 있소. 한 장에 금화 오십.",
+   "덫이요? 나는 덫 같은 거 안 놓소. 사기만 하지."
+  ]
+ },
+ "au_c_varro": {
+  "name": "마르쿠스 바로",
+  "race": "human",
+  "job": "원로원 의원 · 바로 가문 수장",
+  "role": "au_c_house",
+  "faction": "au_varro",
+  "region": "aurelium",
+  "look": {
+   "body": "human",
+   "outfit": "guard",
+   "hair": "short",
+   "hair_color": "gray"
+  },
+  "home": "au_c_villa_varro",
+  "personality": "stern",
+  "likes": [
+   "sword_steel",
+   "wine_red"
+  ],
+  "dislikes": [],
+  "wealth": 4000,
+  "schedule": [
+   {
+    "from": 9,
+    "to": 15,
+    "at": "au_c_seat_varro"
+   },
+   {
+    "from": 15,
+    "to": 9,
+    "at": "au_c_varro_home"
+   }
+  ],
+  "desire": "군단의 손으로 옥좌를 세우는 것",
+  "values": "",
+  "greet": [
+   "말은 짧게.",
+   "칼을 찬 손님은 반갑지. 쓸모가 있으니까."
+  ],
+  "lines": [
+   "옥좌는 칼이 지킨다. 기도도 장부도 아니고.",
+   "동쪽 산 너머가 시끄럽다. 군단이 있어야 할 때다."
+  ]
+ },
+ "au_c_selene": {
+  "name": "옥타비아 셀레네",
+  "race": "human",
+  "job": "원로원 의원 · 셀레네 가문 수장",
+  "role": "au_c_house",
+  "faction": "au_selene",
+  "region": "aurelium",
+  "look": {
+   "body": "human",
+   "outfit": "dress_gold",
+   "hair": "bun",
+   "hair_color": "black",
+   "hat": "silver_circlet"
+  },
+  "home": "au_c_villa_selene",
+  "personality": "devout",
+  "likes": [
+   "candle_scented",
+   "bouquet"
+  ],
+  "dislikes": [
+   "wasp_nest"
+  ],
+  "wealth": 3500,
+  "schedule": [
+   {
+    "from": 9,
+    "to": 15,
+    "at": "au_c_seat_selene"
+   },
+   {
+    "from": 15,
+    "to": 9,
+    "at": "au_c_selene_home"
+   }
+  ],
+  "desire": "태양 신전 아래 하나 된 제국",
+  "values": "",
+  "greet": [
+   "해가 그대 위에.",
+   "...이마에 룬이 없군요."
+  ],
+  "lines": [
+   "이름의 의식이 무너지면 질서도 무너져요.",
+   "태양 신전이 다시 서면, 혜성도 물러갈 거예요."
+  ]
+ },
+ "au_c_cask": {
+  "name": "루키아 카스크",
+  "race": "human",
+  "job": "원로원 의원 · 카스크 가문 수장",
+  "role": "au_c_house",
+  "faction": "au_cask",
+  "region": "aurelium",
+  "look": {
+   "body": "human",
+   "outfit": "noble_gown",
+   "hair": "long",
+   "hair_color": "red"
+  },
+  "home": "au_c_villa_cask",
+  "personality": "shrewd",
+  "likes": [
+   "gem",
+   "coin_pouch",
+   "music_box"
+  ],
+  "dislikes": [],
+  "wealth": 6000,
+  "schedule": [
+   {
+    "from": 9,
+    "to": 15,
+    "at": "au_c_seat_cask"
+   },
+   {
+    "from": 15,
+    "to": 9,
+    "at": "au_c_cask_home"
+   }
+  ],
+  "desire": "옥좌보다 무거운 장부",
+  "values": "",
+  "greet": [
+   "시간은 금화예요. 짧게.",
+   "어머, 무명인. 계약서에 이름 대신 뭘 쓰려나요?"
+  ],
+  "lines": [
+   "황제가 없어도 빵값은 매일 정해져요.",
+   "두 가문 다 나한테 빚이 있죠. 그게 이 도시의 진짜 옥좌예요."
+  ]
+ },
+ "au_c_crassus": {
+  "name": "크라수스",
+  "race": "human",
+  "job": "경기장 조련사",
+  "role": "au_c_lanista",
+  "faction": "au_varro",
+  "region": "aurelium",
+  "look": {
+   "body": "human2",
+   "outfit": "black_coat",
+   "hair": "bald_beard",
+   "hair_color": "black"
+  },
+  "home": "au_c_arena",
+  "personality": "shrewd",
+  "likes": [
+   "coin_pouch",
+   "wine_red"
+  ],
+  "dislikes": [],
+  "wealth": 900,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 22,
+    "at": "au_c_lanista_spot"
+   },
+   {
+    "from": 22,
+    "to": 8,
+    "at": "au_c_popina_table"
+   }
+  ],
+  "desire": "",
+  "values": "",
+  "greet": [
+   "싸우러 왔나, 구경하러 왔나?",
+   "관중은 피를 원하지. 당신 피든 짐승 피든."
+  ],
+  "lines": [
+   "무명인 검투사는 인기가 좋아. 죽어도 아무도 안 우니까.",
+   "바로 가문이 짐승을 대 주지. 요즘 짐승들 눈빛이 이상해."
+  ]
+ },
+ "au_c_tigris": {
+  "name": "티그리스",
+  "race": "human",
+  "job": "경기장 챔피언",
+  "role": "au_c_gladiator",
+  "faction": "au_citizens",
+  "region": "aurelium",
+  "look": {
+   "body": "human2",
+   "outfit": "shieldmaiden",
+   "hair": "ponytail",
+   "hair_color": "black"
+  },
+  "home": "au_c_ins_t0",
+  "personality": "proud",
+  "likes": [
+   "meat_cooked",
+   "ham",
+   "wine_red"
+  ],
+  "dislikes": [
+   "poem_book"
+  ],
+  "wealth": 300,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 16,
+    "at": "au_c_arena_front"
+   },
+   {
+    "from": 16,
+    "to": 21,
+    "at": "au_c_popina_floor"
+   },
+   {
+    "from": 21,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "desire": "경기장 밖에서 이름이 불리는 날",
+  "values": "",
+  "greet": [
+   "뭘 봐. 사인이라도 해 줘?",
+   "아, 경기장 신참이구나."
+  ],
+  "lines": [
+   "관중이 내 이름을 부를 때만 내가 누군지 알아.",
+   "나도 무명인이었어. 경기장이 이름을 줬지 — 티그리스, 호랑이."
+  ],
+  "romance": true,
+  "schedule_away": [
+   {
+    "from": 8,
+    "to": 19,
+    "at": "plaza"
+   },
+   {
+    "from": 19,
+    "to": 8,
+    "at": "home"
+   }
+  ]
+ },
+ "au_c_septimus": {
+  "name": "셉티무스",
+  "race": "human",
+  "job": "대욕장 주인",
+  "role": "au_c_bath",
+  "faction": "au_citizens",
+  "region": "aurelium",
+  "look": {
+   "body": "human",
+   "outfit": "noble",
+   "hair": "curly",
+   "hair_color": "white"
+  },
+  "home": "au_c_thermae",
+  "personality": "jovial",
+  "likes": [
+   "wine_red",
+   "perfume"
+  ],
+  "dislikes": [],
+  "wealth": 800,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 22,
+    "at": "au_c_bath_desk"
+   },
+   {
+    "from": 22,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "",
+  "values": "",
+  "greet": [
+   "어서 오시오! 길 먼지부터 씻읍시다.",
+   "냄새를 보니 먼 길을 왔구먼."
+  ],
+  "lines": [
+   "원로원 결정의 절반은 여기 온탕에서 나오지.",
+   "땀과 함께 근심도 빠진다오. 근심은 따로 값을 받지만."
+  ]
+ },
+ "au_c_aurora": {
+  "name": "대사제 아우로라",
+  "race": "human",
+  "job": "태양 대신전 대사제",
+  "role": "au_c_priest",
+  "faction": "au_citizens",
+  "region": "aurelium",
+  "look": {
+   "body": "human",
+   "outfit": "robe_priest",
+   "hair": "long",
+   "hair_color": "blond",
+   "hat": "gold_crown"
+  },
+  "home": "au_c_temple",
+  "personality": "devout",
+  "likes": [
+   "candle_scented",
+   "bouquet"
+  ],
+  "dislikes": [],
+  "wealth": 400,
+  "schedule": [
+   {
+    "from": 5,
+    "to": 21,
+    "at": "au_c_altar_desk"
+   },
+   {
+    "from": 21,
+    "to": 5,
+    "at": "home"
+   }
+  ],
+  "desire": "",
+  "values": "",
+  "greet": [
+   "해가 그대를 비추길.",
+   "길손이여, 이마를 보여 주겠소? ...그렇군."
+  ],
+  "lines": [
+   "룬이 스며들지 않는 아이가 하루에도 몇씩 태어나요. 신이 등을 돌린 건지, 하늘이 흐린 건지.",
+   "혜성이 돌아오면, 이름도 다시 흐려질 거예요."
+  ]
+ },
+ "au_c_fortuna": {
+  "name": "포르투나",
+  "race": "human",
+  "job": "붉은 투구 주점 주인",
+  "role": "merchant",
+  "faction": "au_citizens",
+  "region": "aurelium",
+  "look": {
+   "body": "human2",
+   "outfit": "apron",
+   "hair": "curly",
+   "hair_color": "red"
+  },
+  "home": "au_c_popina",
+  "personality": "jovial",
+  "likes": [
+   "bread"
+  ],
+  "dislikes": [],
+  "wealth": 500,
+  "schedule": [
+   {
+    "from": 0,
+    "to": 24,
+    "at": "au_c_popina_counter"
+   }
+  ],
+  "desire": "",
+  "values": "",
+  "greet": [
+   "앉아요! 오늘 생선 소스가 좋아요.",
+   "검투사들은 외상 안 돼. 내일 죽을지 모르거든."
+  ],
+  "lines": [
+   "이 도시는 세 가문이 다스리고, 그 세 가문은 내 주점에서 술을 마셔.",
+   "경기 있는 날엔 앉을 자리가 없어요."
+  ]
+ },
+ "au_c_vulcan": {
+  "name": "불카누스",
+  "race": "dwarf",
+  "job": "제국 대장장이",
+  "role": "au_c_smith",
+  "faction": "au_citizens",
+  "region": "aurelium",
+  "look": {
+   "body": "dwarf",
+   "outfit": "smith",
+   "hair": "long_beard",
+   "hair_color": "red"
+  },
+  "home": "au_c_forge",
+  "personality": "gruff",
+  "likes": [
+   "iron_ore",
+   "ale"
+  ],
+  "dislikes": [],
+  "wealth": 600,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 19,
+    "at": "au_c_smith_counter"
+   },
+   {
+    "from": 19,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "",
+  "values": "",
+  "greet": [
+   "칼 고칠 거요, 살 거요?",
+   "드워프라고 쳐다보지 마시오. 망치는 종족을 안 가리오."
+  ],
+  "lines": [
+   "제국 강철은 이제 없소. 다 녹여서 동전을 만들었지.",
+   "날이 무딘 칼은 주인을 먼저 벤다."
+  ]
+ },
+ "au_c_severus": {
+  "name": "야경대장 세베루스",
+  "race": "human",
+  "job": "아우렐리움 야경대장",
+  "role": "au_c_captain",
+  "faction": "au_empire",
+  "region": "aurelium",
+  "look": {
+   "body": "human",
+   "outfit": "chain",
+   "hair": "short",
+   "hair_color": "black"
+  },
+  "home": "au_c_vigiles",
+  "personality": "dutiful",
+  "likes": [
+   "bread",
+   "ale"
+  ],
+  "dislikes": [],
+  "wealth": 150,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 21,
+    "at": "au_c_watch_desk"
+   },
+   {
+    "from": 21,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "",
+  "values": "",
+  "greet": [
+   "수도에서는 칼집에서 칼 빼지 마시오.",
+   "볼일이 뭐요?"
+  ],
+  "lines": [
+   "불과 도둑과 폭동. 야경대가 막는 세 가지요.",
+   "요즘 밤마다 동쪽 성문으로 수레가 들어오오. 바로 가문 인장이 찍힌."
+  ]
+ },
+ "au_c_vigil": {
+  "name": "야경대원 카토",
+  "race": "human",
+  "job": "야경대원",
+  "role": "guard",
+  "faction": "au_empire",
+  "region": "aurelium",
+  "look": {
+   "body": "human2",
+   "outfit": "guard",
+   "hair": "short",
+   "hair_color": "brown"
+  },
+  "home": "au_c_vigiles",
+  "personality": "dutiful",
+  "likes": [
+   "ale"
+  ],
+  "dislikes": [],
+  "wealth": 40,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 22,
+    "at": "patrol"
+   },
+   {
+    "from": 22,
+    "to": 6,
+    "at": "au_c_gate"
+   }
+  ],
+  "desire": "",
+  "values": "",
+  "greet": [
+   "통행에 문제 없소.",
+   "광장에서 소란 피우지 마시오."
+  ],
+  "lines": [
+   "수도는 크고 야경대는 적소.",
+   "경기장 날엔 소매치기가 두 배요."
+  ],
+  "guard": true,
+  "patrol": [
+   "au_forum",
+   "au_c_via",
+   "au_c_gate",
+   "au_c_hill",
+   "au_forum"
+  ]
+ },
+ "au_c_epona": {
+  "name": "에포나",
+  "race": "human",
+  "job": "서문 마굿간지기",
+  "role": "stable",
+  "faction": "au_citizens",
+  "region": "aurelium",
+  "look": {
+   "body": "human",
+   "outfit": "hunter",
+   "hair": "braid",
+   "hair_color": "blond"
+  },
+  "home": "au_c_stable",
+  "personality": "kind",
+  "likes": [
+   "carrot",
+   "apple"
+  ],
+  "dislikes": [],
+  "wealth": 200,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 20,
+    "at": "au_c_stable_front"
+   },
+   {
+    "from": 20,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "",
+  "values": "",
+  "greet": [
+   "말 보러 왔어요?",
+   "쉿, 방금 망아지가 잠들었어요."
+  ],
+  "lines": [
+   "말은 주인을 닮아요. 급한 사람 말은 급하고.",
+   "빗질을 매일 해 주면 말이 먼저 알아요."
+  ]
+ },
+ "au_c_ptolema": {
+  "name": "프톨레마",
+  "race": "human",
+  "job": "별지기 · 천문 학자",
+  "role": "au_c_astro",
+  "faction": "au_citizens",
+  "region": "aurelium",
+  "look": {
+   "body": "human",
+   "outfit": "robe_mage",
+   "hair": "long",
+   "hair_color": "silver"
+  },
+  "home": "au_c_ins_n1",
+  "personality": "curious",
+  "likes": [
+   "book_stars",
+   "crystal",
+   "telescope"
+  ],
+  "dislikes": [],
+  "wealth": 60,
+  "schedule": [
+   {
+    "from": 10,
+    "to": 18,
+    "at": "au_c_steps"
+   },
+   {
+    "from": 18,
+    "to": 22,
+    "at": "au_c_north"
+   },
+   {
+    "from": 22,
+    "to": 10,
+    "at": "home"
+   }
+  ],
+  "desire": "혜성이 어디서 오는지 끝까지 계산하는 것",
+  "values": "",
+  "greet": [
+   "아, 하늘 좀 봐요. 아니, 지금 말고 밤에.",
+   "별 이야기 들으러 왔어요?"
+  ],
+  "lines": [
+   "혜성의 꼬리는 열두 밤마다 손가락 한 마디씩 길어져요.",
+   "삼백 년 전 기록이 신전에 있대요. 대사제가 안 보여 주지만."
+  ],
+  "romance": true,
+  "schedule_away": [
+   {
+    "from": 10,
+    "to": 19,
+    "at": "plaza"
+   },
+   {
+    "from": 19,
+    "to": 10,
+    "at": "home"
+   }
+  ]
+ },
+ "au_c_nova": {
+  "name": "노바",
+  "race": "human",
+  "job": "무명인",
+  "role": "au_c_nameless",
+  "faction": "au_citizens",
+  "region": "aurelium",
+  "look": {
+   "body": "human",
+   "outfit": "rags",
+   "hair": "hood",
+   "hair_color": "brown"
+  },
+  "home": "au_c_ins_t3",
+  "personality": "weary",
+  "likes": [
+   "bread",
+   "porridge"
+  ],
+  "dislikes": [],
+  "wealth": 2,
+  "schedule": [
+   {
+    "from": 7,
+    "to": 20,
+    "at": "au_c_market2"
+   },
+   {
+    "from": 20,
+    "to": 7,
+    "at": "home"
+   }
+  ],
+  "desire": "",
+  "values": "",
+  "greet": [
+   "...동전 한 닢만.",
+   "당신도... 이마가 비었군요."
+  ],
+  "lines": [
+   "셀레네 가문이 무명인을 성 밖으로 내보내자고 한대요.",
+   "이름이 없으면 일도 못 해요. 길드가 안 받아 주니까."
+  ]
+ },
+ "au_c_marius": {
+  "name": "마리우스",
+  "race": "human",
+  "job": "비단·향료 상인",
+  "role": "merchant",
+  "faction": "au_citizens",
+  "region": "aurelium",
+  "look": {
+   "body": "human",
+   "outfit": "merchant_coat",
+   "hair": "beard",
+   "hair_color": "black",
+   "hat": "beret"
+  },
+  "home": "au_c_ins_n3",
+  "personality": "shrewd",
+  "likes": [
+   "gem",
+   "spice"
+  ],
+  "dislikes": [],
+  "wealth": 1200,
+  "schedule": [
+   {
+    "from": 8,
+    "to": 19,
+    "at": "au_c_market"
+   },
+   {
+    "from": 19,
+    "to": 8,
+    "at": "home"
+   }
+  ],
+  "desire": "",
+  "values": "",
+  "greet": [
+   "비단, 향료, 유리! 동쪽 물건은 이제 없어요, 그래서 비싸요.",
+   "구경은 공짜."
+  ],
+  "lines": [
+   "동쪽 관문이 닫히고 향료값이 세 배가 됐소.",
+   "카스크 은행에 빚 안 진 상인은 이 도시에 없소."
+  ]
+ },
+ "rolf": {
+  "name": "마굿간지기 롤프",
+  "race": "human",
+  "job": "마굿간지기",
+  "role": "stable",
+  "faction": "citizens",
+  "look": {
+   "body": "human",
+   "outfit": "hunter",
+   "hair": "beard",
+   "hair_color": "brown",
+   "hat": "fur_hat"
+  },
+  "home": "rh_stable",
+  "personality": "kind",
+  "likes": [
+   "carrot",
+   "apple"
+  ],
+  "dislikes": [],
+  "wealth": 150,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 20,
+    "at": "rh_stable_front"
+   },
+   {
+    "from": 20,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "좋은 주인을 만난 말을 보는 것",
+  "values": "",
+  "greet": [
+   "말 보러 왔소? 북방 말은 추위를 안 타오.",
+   "조심, 그 녀석은 문다오."
+  ],
+  "lines": [
+   "말은 주인 냄새를 기억하오. 매일 빗질해 주시오.",
+   "숲길에서 늑대를 만나면 말이 먼저 아오."
+  ]
+ },
+ "ves_nina": {
+  "name": "마굿간지기 니나",
+  "race": "human",
+  "job": "마굿간지기",
+  "role": "stable",
+  "faction": "ves_citizens",
+  "look": {
+   "body": "human2",
+   "outfit": "sailor",
+   "hair": "curly",
+   "hair_color": "black"
+  },
+  "home": "ves_stable",
+  "personality": "kind",
+  "likes": [
+   "carrot",
+   "apple"
+  ],
+  "dislikes": [],
+  "wealth": 150,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 20,
+    "at": "ves_stable_front"
+   },
+   {
+    "from": 20,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "좋은 주인을 만난 말을 보는 것",
+  "values": "",
+  "greet": [
+   "항구 도시에 말이라니 이상하죠? 그래도 가도는 길어요.",
+   "어서 와요!"
+  ],
+  "lines": [
+   "조랑말은 언덕길에 강해요.",
+   "바닷바람에 갈기가 뻣뻣해져요. 빗질이 필요하죠."
+  ],
+  "region": "vespera"
+ },
+ "au_brutus": {
+  "name": "마부장 브루투스",
+  "race": "human",
+  "job": "마굿간지기",
+  "role": "stable",
+  "faction": "au_citizens",
+  "look": {
+   "body": "human",
+   "outfit": "ranger_coat",
+   "hair": "short",
+   "hair_color": "gray"
+  },
+  "home": "au_stable",
+  "personality": "kind",
+  "likes": [
+   "carrot",
+   "apple"
+  ],
+  "dislikes": [],
+  "wealth": 150,
+  "schedule": [
+   {
+    "from": 6,
+    "to": 20,
+    "at": "au_stable_front"
+   },
+   {
+    "from": 20,
+    "to": 6,
+    "at": "home"
+   }
+  ],
+  "desire": "좋은 주인을 만난 말을 보는 것",
+  "values": "",
+  "greet": [
+   "제국 전령마 혈통이 아직 남아 있소. 여기 말이오.",
+   "역마차가 줄어서 말이 남아도오."
+  ],
+  "lines": [
+   "경주마는 빠르지만 숨이 짧소. 아껴 타시오.",
+   "짐말 한 마리면 짐이 두 배요."
+  ],
+  "region": "aurelia"
+ }
+}

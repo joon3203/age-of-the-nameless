@@ -1,0 +1,2726 @@
+{
+ "sword_rust": {
+  "name": "녹슨 검",
+  "type": "weapon",
+  "price": 12,
+  "weight": 3,
+  "weapon": {
+   "dmg": 5,
+   "speed": 1.0,
+   "reach": 22,
+   "stamina": 12,
+   "sprite": "w_sword_rust"
+  },
+  "desc": "날이 무디다. 없는 것보단 낫다."
+ },
+ "dagger": {
+  "name": "단검",
+  "type": "weapon",
+  "price": 30,
+  "weight": 1,
+  "weapon": {
+   "dmg": 5,
+   "speed": 1.45,
+   "reach": 17,
+   "stamina": 8,
+   "sprite": "w_dagger"
+  },
+  "desc": "빠르고 조용하다."
+ },
+ "sword_iron": {
+  "name": "철검",
+  "type": "weapon",
+  "price": 70,
+  "weight": 3,
+  "weapon": {
+   "dmg": 9,
+   "speed": 1.0,
+   "reach": 23,
+   "stamina": 12,
+   "sprite": "w_sword_iron"
+  },
+  "desc": "브룬의 대장간에서 벼린 튼튼한 검."
+ },
+ "axe": {
+  "name": "전투 도끼",
+  "type": "weapon",
+  "price": 95,
+  "weight": 5,
+  "weapon": {
+   "dmg": 14,
+   "speed": 0.75,
+   "reach": 21,
+   "stamina": 18,
+   "sprite": "w_axe"
+  },
+  "desc": "묵직한 한 방. 드워프가 좋아한다."
+ },
+ "sword_steel": {
+  "name": "강철 장검",
+  "type": "weapon",
+  "price": 220,
+  "weight": 4,
+  "weapon": {
+   "dmg": 15,
+   "speed": 1.0,
+   "reach": 26,
+   "stamina": 13,
+   "sprite": "w_sword_steel"
+  },
+  "desc": "헌터 C급 이상에게만 판다."
+ },
+ "staff_oak": {
+  "name": "참나무 지팡이",
+  "type": "weapon",
+  "price": 45,
+  "weight": 2,
+  "weapon": {
+   "dmg": 4,
+   "speed": 0.9,
+   "reach": 24,
+   "stamina": 10,
+   "sprite": "w_staff_oak",
+   "spell_mul": 1.2
+  },
+  "desc": "마법 위력 +20%."
+ },
+ "armor_rags": {
+  "name": "누더기",
+  "type": "armor",
+  "price": 1,
+  "weight": 1,
+  "armor": {
+   "def": 0,
+   "outfit": "rags"
+  },
+  "desc": "이름 없는 자의 옷."
+ },
+ "armor_tunic": {
+  "name": "평민 튜닉",
+  "type": "armor",
+  "price": 15,
+  "weight": 1,
+  "armor": {
+   "def": 0.5,
+   "outfit": "tunic_gray"
+  },
+  "desc": "단정하다. 사람들이 덜 경계한다."
+ },
+ "armor_leather": {
+  "name": "가죽 갑옷",
+  "type": "armor",
+  "price": 60,
+  "weight": 5,
+  "armor": {
+   "def": 2,
+   "outfit": "leather"
+  },
+  "desc": "헌터의 기본 장비."
+ },
+ "armor_hunter": {
+  "name": "사냥꾼 망토",
+  "type": "armor",
+  "price": 110,
+  "weight": 4,
+  "armor": {
+   "def": 2.5,
+   "outfit": "hunter"
+  },
+  "desc": "숲에서 눈에 덜 띈다."
+ },
+ "armor_chain": {
+  "name": "사슬 갑옷",
+  "type": "armor",
+  "price": 180,
+  "weight": 12,
+  "armor": {
+   "def": 4,
+   "outfit": "chain"
+  },
+  "desc": "무겁지만 든든하다."
+ },
+ "armor_robe": {
+  "name": "마법사 로브",
+  "type": "armor",
+  "price": 80,
+  "weight": 2,
+  "armor": {
+   "def": 0.5,
+   "outfit": "robe_mage",
+   "mana": 10
+  },
+  "desc": "마법학교 공인 로브."
+ },
+ "armor_student": {
+  "name": "대학 학생복",
+  "type": "armor",
+  "price": 25,
+  "weight": 1,
+  "armor": {
+   "def": 0,
+   "outfit": "robe_student"
+  },
+  "desc": "룬하임 대학의 청색 학생복."
+ },
+ "armor_outlaw": {
+  "name": "복면 망토",
+  "type": "armor",
+  "price": 40,
+  "weight": 2,
+  "armor": {
+   "def": 1,
+   "outfit": "outlaw"
+  },
+  "disguise": true,
+  "desc": "목격자가 얼굴을 알아보기 어렵다."
+ },
+ "bread": {
+  "name": "호밀빵",
+  "type": "food",
+  "price": 3,
+  "weight": 0.3,
+  "use": {
+   "food_h": 10
+  },
+  "desc": "반나절은 버틴다."
+ },
+ "apple": {
+  "name": "사과",
+  "type": "food",
+  "price": 1,
+  "weight": 0.2,
+  "use": {
+   "food_h": 3,
+   "water_h": 1
+  },
+  "desc": ""
+ },
+ "meat": {
+  "name": "날고기",
+  "type": "food",
+  "price": 4,
+  "weight": 0.5,
+  "use": {
+   "food_h": 5,
+   "hp": -3
+  },
+  "desc": "익혀 먹는 게 좋다 (모닥불·벽난로)."
+ },
+ "meat_cooked": {
+  "name": "구운 고기",
+  "type": "food",
+  "price": 8,
+  "weight": 0.5,
+  "use": {
+   "food_h": 16,
+   "hp": 8
+  },
+  "desc": "든든하다."
+ },
+ "stew": {
+  "name": "여관 스튜",
+  "type": "food",
+  "price": 6,
+  "weight": 0.5,
+  "use": {
+   "food_h": 20,
+   "water_h": 4,
+   "hp": 5
+  },
+  "desc": "하랄드의 자랑."
+ },
+ "ale": {
+  "name": "에일 맥주",
+  "type": "drink",
+  "price": 3,
+  "weight": 0.5,
+  "use": {
+   "water_h": 6,
+   "st": 10
+  },
+  "desc": ""
+ },
+ "waterskin": {
+  "name": "물주머니",
+  "type": "drink",
+  "price": 4,
+  "weight": 1,
+  "use": {
+   "water_h": 12
+  },
+  "desc": "강이나 우물에서 다시 채울 수 있다 (F)."
+ },
+ "potion_hp": {
+  "name": "치유 물약",
+  "type": "potion",
+  "price": 25,
+  "weight": 0.3,
+  "use": {
+   "hp": 30
+  },
+  "desc": "체력 30 회복."
+ },
+ "potion_mp": {
+  "name": "마력 물약",
+  "type": "potion",
+  "price": 30,
+  "weight": 0.3,
+  "use": {
+   "mp": 20
+  },
+  "desc": ""
+ },
+ "potion_st": {
+  "name": "활력 물약",
+  "type": "potion",
+  "price": 15,
+  "weight": 0.3,
+  "use": {
+   "st": 60
+  },
+  "desc": ""
+ },
+ "bandage": {
+  "name": "붕대와 부목",
+  "type": "potion",
+  "price": 35,
+  "weight": 0.3,
+  "use": {
+   "heal_injury": true,
+   "hp": 5
+  },
+  "desc": "부상을 치료한다.",
+  "icon": "note"
+ },
+ "pelt_wolf": {
+  "name": "늑대 가죽",
+  "type": "material",
+  "price": 14,
+  "weight": 1.5,
+  "desc": "헌터 길드나 상점에 판다."
+ },
+ "fang": {
+  "name": "늑대 송곳니",
+  "type": "material",
+  "price": 6,
+  "weight": 0.1,
+  "desc": "늑대 사냥의 증거."
+ },
+ "pelt_boar": {
+  "name": "멧돼지 가죽",
+  "type": "material",
+  "price": 12,
+  "weight": 2,
+  "desc": ""
+ },
+ "tusk": {
+  "name": "멧돼지 엄니",
+  "type": "material",
+  "price": 9,
+  "weight": 0.3,
+  "desc": ""
+ },
+ "gel": {
+  "name": "슬라임 젤",
+  "type": "material",
+  "price": 3,
+  "weight": 0.2,
+  "desc": "연금술 재료."
+ },
+ "gel_mut": {
+  "name": "변이 젤",
+  "type": "material",
+  "price": 30,
+  "weight": 0.2,
+  "desc": "보랏빛으로 맥동한다. 학자와 마법사가 탐낸다."
+ },
+ "pelt_mut": {
+  "name": "변이 늑대 가죽",
+  "type": "material",
+  "price": 90,
+  "weight": 3,
+  "desc": "정상적인 늑대의 것이 아니다. 연구 표본."
+ },
+ "goblin_ear": {
+  "name": "고블린 귀",
+  "type": "material",
+  "price": 8,
+  "weight": 0.1,
+  "desc": "토벌 증명."
+ },
+ "crystal": {
+  "name": "마력 결정",
+  "type": "material",
+  "price": 40,
+  "weight": 0.3,
+  "desc": "정령이 남긴 결정. 마법 실험에 쓰인다."
+ },
+ "herb": {
+  "name": "달빛풀",
+  "type": "material",
+  "price": 5,
+  "weight": 0.1,
+  "desc": "숲에서 자란다. 연구 관찰 대상."
+ },
+ "glowcap": {
+  "name": "빛버섯",
+  "type": "material",
+  "price": 7,
+  "weight": 0.1,
+  "desc": "검은 숲의 버섯. 먹으면 위험."
+ },
+ "gem": {
+  "name": "홍옥",
+  "type": "valuable",
+  "price": 60,
+  "weight": 0.1,
+  "desc": ""
+ },
+ "coin_pouch": {
+  "name": "돈주머니",
+  "type": "valuable",
+  "price": 25,
+  "weight": 0.3,
+  "desc": ""
+ },
+ "trophy": {
+  "name": "은 성배",
+  "type": "valuable",
+  "price": 120,
+  "weight": 1,
+  "desc": "누군가의 가보."
+ },
+ "book_basic_magic": {
+  "name": "기초 마법 입문",
+  "type": "book",
+  "price": 20,
+  "weight": 1,
+  "icon": "book_magic",
+  "book": {
+   "hours": 2,
+   "rune": "arcane",
+   "spell": "arcane_bolt",
+   "prof": "mage",
+   "xp": 3
+  },
+  "desc": "누구나 읽을 수 있는 마력 화살의 원리."
+ },
+ "book_fire": {
+  "name": "불꽃 룬 해설",
+  "type": "book",
+  "price": 90,
+  "weight": 1,
+  "icon": "book_red",
+  "book": {
+   "hours": 3,
+   "rune": "fire",
+   "prof": "mage",
+   "xp": 4
+  },
+  "desc": "초급 마법사용."
+ },
+ "book_bestiary": {
+  "name": "룬하임 동물지",
+  "type": "book",
+  "price": 30,
+  "weight": 1,
+  "icon": "book_old",
+  "book": {
+   "hours": 2,
+   "prof": "hunter",
+   "xp": 4,
+   "notes": 2
+  },
+  "desc": "몬스터의 습성."
+ },
+ "book_method": {
+  "name": "자연철학 방법론",
+  "type": "book",
+  "price": 40,
+  "weight": 1,
+  "icon": "book",
+  "book": {
+   "hours": 3,
+   "prof": "scholar",
+   "xp": 5,
+   "notes": 3
+  },
+  "desc": "가설과 변인 통제."
+ },
+ "furn_bed": {
+  "name": "침대 (가구)",
+  "type": "furniture",
+  "price": 60,
+  "weight": 8,
+  "icon": "fur_bed_plain",
+  "desc": "집에 배치 가능."
+ },
+ "furn_table": {
+  "name": "탁자 (가구)",
+  "type": "furniture",
+  "price": 30,
+  "weight": 6,
+  "icon": "fur_table",
+  "desc": ""
+ },
+ "furn_chair": {
+  "name": "의자 (가구)",
+  "type": "furniture",
+  "price": 10,
+  "weight": 3,
+  "icon": "fur_chair",
+  "desc": ""
+ },
+ "furn_shelf": {
+  "name": "책장 (가구)",
+  "type": "furniture",
+  "price": 45,
+  "weight": 8,
+  "icon": "fur_bookshelf",
+  "desc": "집에서 공부 가능."
+ },
+ "furn_rug": {
+  "name": "양탄자 (가구)",
+  "type": "furniture",
+  "price": 25,
+  "weight": 2,
+  "icon": "fur_rug_red",
+  "desc": ""
+ },
+ "furn_plant": {
+  "name": "화분 (가구)",
+  "type": "furniture",
+  "price": 8,
+  "weight": 1,
+  "icon": "fur_plant_pot",
+  "desc": ""
+ },
+ "furn_chest": {
+  "name": "보관함 (가구)",
+  "type": "furniture",
+  "price": 20,
+  "weight": 5,
+  "icon": "fur_chest",
+  "desc": ""
+ },
+ "furn_desk": {
+  "name": "연구 책상 (가구)",
+  "type": "furniture",
+  "price": 70,
+  "weight": 8,
+  "icon": "fur_desk",
+  "desc": "집에서 연구 가능."
+ },
+ "seed": {
+  "name": "순무 씨앗",
+  "type": "seed",
+  "price": 2,
+  "weight": 0.1,
+  "crop": "turnip",
+  "desc": "밭에 심는다. 4일 (겨울엔 자라지 않음)."
+ },
+ "seed_wheat": {
+  "name": "밀 씨앗",
+  "type": "seed",
+  "price": 4,
+  "weight": 0.1,
+  "crop": "wheat",
+  "desc": "6일. 수확량이 많다."
+ },
+ "turnip": {
+  "name": "순무",
+  "type": "food",
+  "price": 4,
+  "weight": 0.4,
+  "use": {
+   "food_h": 5,
+   "water_h": 1
+  },
+  "desc": ""
+ },
+ "wheat": {
+  "name": "밀 다발",
+  "type": "material",
+  "price": 6,
+  "weight": 0.6,
+  "desc": "상점·여관에 팔 수 있다."
+ },
+ "armor_guard": {
+  "name": "경비대 제복",
+  "type": "armor",
+  "price": 0,
+  "weight": 8,
+  "armor": {
+   "def": 3,
+   "outfit": "guard"
+  },
+  "desc": "룬하임 경비대의 제복. 시민들이 믿고, 범죄자들은 피한다.",
+  "no_sell": true,
+  "uniform": true
+ },
+ "heist_goods": {
+  "name": "의뢰품 꾸러미",
+  "type": "misc",
+  "price": 0,
+  "weight": 1,
+  "desc": "미라에게 가져가야 할 물건. 경비대에 걸리면 끝이다."
+ },
+ "ring": {
+  "name": "은반지",
+  "type": "misc",
+  "price": 120,
+  "weight": 0.1,
+  "desc": "청혼에 쓰는 반지. 브룬이 만든다."
+ },
+ "home_meal": {
+  "name": "배우자의 도시락",
+  "type": "food",
+  "price": 0,
+  "weight": 0.4,
+  "use": {
+   "food_h": 24,
+   "water_h": 6,
+   "hp": 15
+  },
+  "desc": "아침에 식탁 위에 놓여 있었다. 따뜻하다.",
+  "no_sell": true
+ },
+ "love_letter": {
+  "name": "연애편지",
+  "type": "misc",
+  "price": 0,
+  "weight": 0,
+  "desc": "누군가 문틈에 끼워 둔 편지.",
+  "no_sell": true
+ },
+ "fish_minnow": {
+  "name": "은빛 피라미",
+  "type": "food",
+  "price": 3,
+  "weight": 0.5,
+  "tags": [
+   "fish"
+  ],
+  "use": {
+   "food_h": 3,
+   "hp": -2
+  },
+  "desc": "어디서나 잡힌다. 아이들이 처음 낚는 물고기. (날로 먹으면 탈이 날 수 있다)"
+ },
+ "fish_carp": {
+  "name": "붕어",
+  "type": "food",
+  "price": 5,
+  "weight": 0.5,
+  "tags": [
+   "fish"
+  ],
+  "use": {
+   "food_h": 3,
+   "hp": -2
+  },
+  "desc": "연못의 낮 손님. 빵 부스러기를 좋아한다. (날로 먹으면 탈이 날 수 있다)"
+ },
+ "fish_trout": {
+  "name": "강송어",
+  "type": "food",
+  "price": 9,
+  "weight": 0.5,
+  "tags": [
+   "fish"
+  ],
+  "use": {
+   "food_h": 3,
+   "hp": -2
+  },
+  "desc": "새벽과 해질녘에 강에서 문다. 하랄드의 스튜 재료. (날로 먹으면 탈이 날 수 있다)"
+ },
+ "fish_catfish": {
+  "name": "진흙 메기",
+  "type": "food",
+  "price": 11,
+  "weight": 0.5,
+  "tags": [
+   "fish"
+  ],
+  "use": {
+   "food_h": 3,
+   "hp": -2
+  },
+  "desc": "밤의 연못 바닥에 산다. 드워프들이 탕으로 즐긴다. (날로 먹으면 탈이 날 수 있다)"
+ },
+ "fish_rainbow": {
+  "name": "무지개 송어",
+  "type": "food",
+  "price": 16,
+  "weight": 0.5,
+  "tags": [
+   "fish"
+  ],
+  "use": {
+   "food_h": 3,
+   "hp": -2
+  },
+  "desc": "비 오는 날에만 얕은 여울로 올라온다. (날로 먹으면 탈이 날 수 있다)"
+ },
+ "fish_eel": {
+  "name": "달빛 장어",
+  "type": "food",
+  "price": 22,
+  "weight": 0.5,
+  "tags": [
+   "fish"
+  ],
+  "use": {
+   "food_h": 3,
+   "hp": -2
+  },
+  "desc": "빛버섯 냄새를 따라온다. 몸에서 희미한 빛이 난다. (날로 먹으면 탈이 날 수 있다)"
+ },
+ "fish_smelt": {
+  "name": "얼음빙어",
+  "type": "food",
+  "price": 8,
+  "weight": 0.5,
+  "tags": [
+   "fish"
+  ],
+  "use": {
+   "food_h": 3,
+   "hp": -2
+  },
+  "desc": "겨울에만 떼로 몰려온다. (날로 먹으면 탈이 날 수 있다)"
+ },
+ "fish_blackscale": {
+  "name": "검은비늘 잉어",
+  "type": "food",
+  "price": 1,
+  "weight": 0.5,
+  "tags": [
+   "fish"
+  ],
+  "use": {
+   "food_h": 2,
+   "hp": -8
+  },
+  "desc": "비늘이 검게 썩어 있다. 강물이 이상해진 뒤로만 잡힌다. (날로 먹으면 탈이 날 수 있다)"
+ },
+ "rod": {
+  "name": "낡은 낚싯대",
+  "type": "tool",
+  "price": 10,
+  "weight": 1.5,
+  "desc": "물가에서 R. 미끼를 가지고 있으면 더 다양한 물고기가 문다."
+ },
+ "worm": {
+  "name": "지렁이",
+  "type": "bait",
+  "price": 1,
+  "weight": 0,
+  "desc": "낚시 미끼. 송어·무지개 송어가 좋아한다."
+ },
+ "junk_boot": {
+  "name": "낡은 장화",
+  "type": "misc",
+  "price": 0,
+  "weight": 1,
+  "desc": "누군가의 잃어버린 장화. 물이 줄줄 샌다."
+ },
+ "river_sample": {
+  "name": "검은 강물 시료",
+  "type": "misc",
+  "price": 0,
+  "weight": 0.3,
+  "desc": "탁하고 미끈거린다. 학자라면 원인을 알아낼지도."
+ },
+ "purifier": {
+  "name": "정화제",
+  "type": "misc",
+  "price": 0,
+  "weight": 0.5,
+  "desc": "에이나르 교수가 만든 약품. 강가의 검은 물에 부으면 된다."
+ },
+ "dish_burnt": {
+  "name": "그을린 음식",
+  "type": "food",
+  "price": 1,
+  "weight": 0.4,
+  "use": {
+   "food_h": 5
+  },
+  "desc": "타긴 했지만 먹을 수는 있다."
+ },
+ "dish_grilled_fish": {
+  "name": "생선 구이",
+  "type": "food",
+  "price": 6,
+  "weight": 0.5,
+  "use": {
+   "food_h": 10,
+   "hp": 6
+  },
+  "tags": [
+   "dish"
+  ],
+  "desc": "직접 만든 요리. 함께 나눠 먹으면 더 맛있다."
+ },
+ "dish_fish_stew": {
+  "name": "생선 스튜",
+  "type": "food",
+  "price": 14,
+  "weight": 0.5,
+  "use": {
+   "food_h": 20,
+   "water_h": 4,
+   "hp": 10
+  },
+  "tags": [
+   "dish"
+  ],
+  "desc": "직접 만든 요리. 함께 나눠 먹으면 더 맛있다."
+ },
+ "dish_herb_trout": {
+  "name": "허브 송어구이",
+  "type": "food",
+  "price": 18,
+  "weight": 0.5,
+  "use": {
+   "food_h": 16,
+   "hp": 22
+  },
+  "tags": [
+   "dish"
+  ],
+  "desc": "직접 만든 요리. 함께 나눠 먹으면 더 맛있다."
+ },
+ "dish_catfish_soup": {
+  "name": "메기 매운탕",
+  "type": "food",
+  "price": 20,
+  "weight": 0.5,
+  "use": {
+   "food_h": 22,
+   "water_h": 4,
+   "hp": 16
+  },
+  "tags": [
+   "dish"
+  ],
+  "desc": "직접 만든 요리. 함께 나눠 먹으면 더 맛있다."
+ },
+ "dish_fish_pie": {
+  "name": "생선 파이",
+  "type": "food",
+  "price": 12,
+  "weight": 0.5,
+  "use": {
+   "food_h": 18,
+   "hp": 6
+  },
+  "tags": [
+   "dish"
+  ],
+  "desc": "직접 만든 요리. 함께 나눠 먹으면 더 맛있다."
+ },
+ "dish_eel_skewer": {
+  "name": "달빛 장어꼬치",
+  "type": "food",
+  "price": 26,
+  "weight": 0.5,
+  "use": {
+   "food_h": 12,
+   "hp": 8,
+   "mp": 30
+  },
+  "tags": [
+   "dish"
+  ],
+  "desc": "직접 만든 요리. 함께 나눠 먹으면 더 맛있다."
+ },
+ "dish_turnip_soup": {
+  "name": "순무 수프",
+  "type": "food",
+  "price": 9,
+  "weight": 0.5,
+  "use": {
+   "food_h": 12,
+   "water_h": 6,
+   "hp": 4
+  },
+  "tags": [
+   "dish"
+  ],
+  "desc": "직접 만든 요리. 함께 나눠 먹으면 더 맛있다."
+ },
+ "dish_hunter_skewer": {
+  "name": "사냥꾼 꼬치",
+  "type": "food",
+  "price": 12,
+  "weight": 0.5,
+  "use": {
+   "food_h": 14,
+   "hp": 12
+  },
+  "tags": [
+   "dish"
+  ],
+  "desc": "직접 만든 요리. 함께 나눠 먹으면 더 맛있다."
+ },
+ "plank": {
+  "name": "널빤지",
+  "type": "material",
+  "price": 5,
+  "weight": 2,
+  "desc": "목수 오름이 판다. 배나 가구 수리에."
+ },
+ "nails": {
+  "name": "쇠못 꾸러미",
+  "type": "material",
+  "price": 10,
+  "weight": 0.5,
+  "desc": "브룬의 대장간에서."
+ },
+ "pendant": {
+  "name": "세계수 펜던트",
+  "type": "valuable",
+  "price": 60,
+  "weight": 0.1,
+  "no_sell": true,
+  "desc": "신전의 성물. 까마귀가 물어 갔던 것."
+ },
+ "spice": {
+  "name": "남쪽 향신료",
+  "type": "material",
+  "price": 8,
+  "weight": 0.1,
+  "desc": "요리할 때 가지고 있으면 하나를 써서 실패 확률을 절반으로 줄인다."
+ },
+ "ghoul_marrow": {
+  "name": "구울 골수",
+  "type": "material",
+  "price": 14,
+  "weight": 1,
+  "desc": "썩은 내가 진동한다. 연금술사와 길드가 산다."
+ },
+ "drowned_gill": {
+  "name": "익사자의 아가미",
+  "type": "material",
+  "price": 12,
+  "weight": 1,
+  "desc": "사람이었던 것의 목에 돋아난 아가미."
+ },
+ "wight_dust": {
+  "name": "망자의 재",
+  "type": "material",
+  "price": 30,
+  "weight": 1,
+  "desc": "고분의 망자가 남긴 차가운 재. 사제들이 태워 없앤다."
+ },
+ "barrow_trinket": {
+  "name": "고분 장신구",
+  "type": "valuable",
+  "price": 45,
+  "weight": 1,
+  "desc": "녹슨 은 브로치. 누군가의 무덤에서 나왔다."
+ },
+ "cloth_green": {
+  "name": "이끼색 튜닉",
+  "type": "armor",
+  "price": 18,
+  "weight": 2,
+  "armor": {
+   "def": 0,
+   "outfit": "tunic_green"
+  },
+  "desc": "모자 달린 깃의 질긴 모직 튜닉."
+ },
+ "cloth_blue": {
+  "name": "잿빛 청색 튜닉",
+  "type": "armor",
+  "price": 18,
+  "weight": 2,
+  "armor": {
+   "def": 0,
+   "outfit": "tunic_blue"
+  },
+  "desc": "서문 구역 장인들이 즐겨 입는다."
+ },
+ "cloth_red": {
+  "name": "포도주색 튜닉",
+  "type": "armor",
+  "price": 22,
+  "weight": 2,
+  "armor": {
+   "def": 0,
+   "outfit": "tunic_red"
+  },
+  "desc": "염료값이 붙은 옷."
+ },
+ "cloth_apron": {
+  "name": "작업복과 앞치마",
+  "type": "armor",
+  "price": 14,
+  "weight": 2,
+  "armor": {
+   "def": 0,
+   "outfit": "apron"
+  },
+  "desc": "팔을 걷어붙인 일꾼 차림."
+ },
+ "dress_red": {
+  "name": "포도주색 드레스",
+  "type": "armor",
+  "price": 30,
+  "weight": 2,
+  "armor": {
+   "def": 0,
+   "outfit": "dress_red"
+  },
+  "desc": "숄을 두르는 긴 드레스."
+ },
+ "dress_green": {
+  "name": "이끼색 드레스",
+  "type": "armor",
+  "price": 26,
+  "weight": 2,
+  "armor": {
+   "def": 0,
+   "outfit": "dress_green"
+  },
+  "desc": "끈으로 여미는 긴 드레스."
+ },
+ "dress_blue": {
+  "name": "밤색 청 드레스",
+  "type": "armor",
+  "price": 30,
+  "weight": 2,
+  "armor": {
+   "def": 0,
+   "outfit": "dress_blue"
+  },
+  "desc": "점잖은 자리에 입는 드레스."
+ },
+ "cloth_noble": {
+  "name": "귀족의 더블릿",
+  "type": "armor",
+  "price": 220,
+  "weight": 2,
+  "armor": {
+   "def": 1,
+   "outfit": "noble"
+  },
+  "desc": "모피 깃 망토와 금실. 입는 순간 사람들이 다르게 본다."
+ },
+ "cloth_traveler": {
+  "name": "여행자의 외투",
+  "type": "armor",
+  "price": 45,
+  "weight": 2,
+  "armor": {
+   "def": 1,
+   "outfit": "tunic_gray"
+  },
+  "desc": "길 위에서 비바람을 막는 망토 달린 차림."
+ },
+ "signet_ring": {
+  "name": "표적의 인장 반지",
+  "type": "valuable",
+  "price": 20,
+  "weight": 0,
+  "desc": "청부가 끝났다는 증거. 그림에게 가져가면 돈이 된다.",
+  "stolen": true
+ },
+ "crab_shell": {
+  "name": "게 껍데기",
+  "type": "material",
+  "price": 9,
+  "weight": 0.3,
+  "desc": "단단하고 가볍다. 갑옷장이들이 산다.",
+  "icon": "shell"
+ },
+ "crab_meat": {
+  "name": "게살",
+  "type": "food",
+  "price": 7,
+  "weight": 0.3,
+  "desc": "구우면 달다. 날로 먹어도 배는 찬다.",
+  "icon": "meat",
+  "use": {
+   "food_h": 8
+  }
+ },
+ "spider_silk": {
+  "name": "거미줄 실",
+  "type": "material",
+  "price": 14,
+  "weight": 0.3,
+  "desc": "엘프 직조공이 탐내는 질긴 실.",
+  "icon": "silk"
+ },
+ "venom_sac": {
+  "name": "독주머니",
+  "type": "material",
+  "price": 12,
+  "weight": 0.3,
+  "desc": "약사와 연금술사가 쓴다.",
+  "icon": "gel_mut"
+ },
+ "bear_pelt": {
+  "name": "곰 가죽",
+  "type": "material",
+  "price": 38,
+  "weight": 3,
+  "desc": "두껍고 따뜻하다.",
+  "icon": "pelt_boar"
+ },
+ "bear_claw": {
+  "name": "곰 발톱",
+  "type": "material",
+  "price": 10,
+  "weight": 0.3,
+  "desc": "사냥 증표. 섬사람들은 목걸이로 건다.",
+  "icon": "claw"
+ },
+ "frost_pelt": {
+  "name": "서리늑대 가죽",
+  "type": "material",
+  "price": 26,
+  "weight": 1.5,
+  "desc": "눈처럼 흰 털. 섬 교역상이 좋은 값을 쳐 준다.",
+  "icon": "pelt_wolf"
+ },
+ "troll_hide": {
+  "name": "트롤 가죽",
+  "type": "material",
+  "price": 70,
+  "weight": 4,
+  "desc": "돌처럼 굳은 가죽. 토르게일이 이걸로 무언가 만들 수 있다고 한다.",
+  "icon": "hide_troll"
+ },
+ "draugr_ring": {
+  "name": "드라우그의 반지",
+  "type": "valuable",
+  "price": 28,
+  "weight": 0.1,
+  "desc": "차가운 은반지. 손가락에서 떨어지지 않으려 한 흔적이 있다.",
+  "icon": "ring_cold"
+ },
+ "draugr_crown": {
+  "name": "고분 군주의 관",
+  "type": "valuable",
+  "price": 260,
+  "weight": 1,
+  "desc": "까마귀바위의 군주가 쓰던 녹슨 왕관. 야를에게 가져가야 한다.",
+  "icon": "crown"
+ },
+ "amber": {
+  "name": "호박(琥珀)",
+  "type": "valuable",
+  "price": 30,
+  "weight": 0.1,
+  "desc": "바닷가에서 줍는 송진 보석. 섬의 화폐나 다름없다.",
+  "icon": "amber"
+ },
+ "frostmoss": {
+  "name": "서리이끼",
+  "type": "material",
+  "price": 6,
+  "weight": 0.1,
+  "desc": "섬의 바위에서 자라는 푸른 이끼. 룬 예언자가 쓴다.",
+  "icon": "frostmoss"
+ },
+ "moonpetal": {
+  "name": "달꽃잎",
+  "type": "material",
+  "price": 8,
+  "weight": 0.1,
+  "desc": "엘프 야영지 주변에만 피는 꽃. 밤에 희미하게 빛난다.",
+  "icon": "moonpetal"
+ },
+ "rune_charm": {
+  "name": "룬 부적",
+  "type": "valuable",
+  "price": 45,
+  "weight": 0.1,
+  "desc": "볼바가 새긴 부적. 지니고 있으면 마음이 차분해진다.",
+  "icon": "charm"
+ },
+ "mead": {
+  "name": "꿀술",
+  "type": "drink",
+  "price": 4,
+  "weight": 0.3,
+  "desc": "섬사람들의 달고 독한 술.",
+  "icon": "mead",
+  "use": {
+   "water_h": 6,
+   "st": 18
+  }
+ },
+ "fish_dried": {
+  "name": "말린 생선",
+  "type": "food",
+  "price": 5,
+  "weight": 0.3,
+  "desc": "오래 간다. 뱃사람의 양식.",
+  "icon": "fish_dried",
+  "use": {
+   "food_h": 10
+  }
+ },
+ "elven_bread": {
+  "name": "엘프 여행빵",
+  "type": "food",
+  "price": 12,
+  "weight": 0.3,
+  "desc": "한 조각이면 하루를 걷는다.",
+  "icon": "bread",
+  "use": {
+   "food_h": 24,
+   "st": 20
+  }
+ },
+ "elf_tonic": {
+  "name": "달샘 강장제",
+  "type": "potion",
+  "price": 30,
+  "weight": 0.3,
+  "desc": "달샘 물과 달꽃잎으로 만든 약. 몸과 마음이 함께 낫는다.",
+  "icon": "potion_mp",
+  "use": {
+   "hp": 30,
+   "mp": 20,
+   "st": 30
+  }
+ },
+ "axe_bearded": {
+  "name": "턱수염 도끼",
+  "type": "weapon",
+  "price": 160,
+  "weight": 5,
+  "desc": "섬의 대장장이가 벼린 긴 날 도끼. 무겁지만 한 방이 크다.",
+  "icon": "axe",
+  "weapon": {
+   "dmg": 17,
+   "speed": 0.78,
+   "reach": 23,
+   "stamina": 18,
+   "sprite": "w_axe"
+  }
+ },
+ "seax": {
+  "name": "색스 단검",
+  "type": "weapon",
+  "price": 55,
+  "weight": 1,
+  "desc": "외날 단검. 빠르고 날카롭다.",
+  "icon": "dagger",
+  "weapon": {
+   "dmg": 8,
+   "speed": 1.35,
+   "reach": 17,
+   "stamina": 7,
+   "sprite": "w_dagger"
+  }
+ },
+ "sword_viking": {
+  "name": "바이킹 장검",
+  "type": "weapon",
+  "price": 240,
+  "weight": 3,
+  "desc": "물결무늬 강철. 섬에서도 귀한 검.",
+  "icon": "sword_steel",
+  "weapon": {
+   "dmg": 15,
+   "speed": 1.05,
+   "reach": 24,
+   "stamina": 12,
+   "sprite": "w_sword_steel"
+  }
+ },
+ "elf_blade": {
+  "name": "엘프 곡검",
+  "type": "weapon",
+  "price": 210,
+  "weight": 1.5,
+  "desc": "가볍게 휘어진 칼. 숲의 사람들이 신뢰의 증표로 준다.",
+  "icon": "sword_steel",
+  "weapon": {
+   "dmg": 12,
+   "speed": 1.3,
+   "reach": 23,
+   "stamina": 8,
+   "sprite": "w_sword_steel"
+  }
+ },
+ "book_elf_songs": {
+  "name": "엘프 노래책 (사본)",
+  "type": "book",
+  "price": 40,
+  "weight": 0.3,
+  "desc": "세렌디엘이 잃어버린 노래들을 옮겨 적은 사본.",
+  "icon": "book_magic",
+  "book": {
+   "hours": 1,
+   "prof": "humanist",
+   "xp": 3,
+   "notes": 1
+  }
+ },
+ "book_saga": {
+  "name": "링홀름 사가",
+  "type": "book",
+  "price": 35,
+  "weight": 0.3,
+  "desc": "외른이 부르는 섬의 영웅담을 받아 적은 책.",
+  "icon": "book_old",
+  "book": {
+   "hours": 2,
+   "prof": "humanist",
+   "xp": 5,
+   "notes": 1
+  }
+ },
+ "book_stars": {
+  "name": "서리바다 별자리표",
+  "type": "book",
+  "price": 45,
+  "weight": 0.3,
+  "desc": "솔리 교수의 관측 기록.",
+  "icon": "book",
+  "book": {
+   "hours": 2,
+   "prof": "scholar",
+   "xp": 6,
+   "notes": 3
+  }
+ },
+ "book_law": {
+  "name": "룬하임 법전 요약",
+  "type": "book",
+  "price": 30,
+  "weight": 0.3,
+  "desc": "법과대학 신입생의 필독서.",
+  "icon": "book_red",
+  "book": {
+   "hours": 2,
+   "prof": "politician",
+   "xp": 5,
+   "notes": 1
+  }
+ },
+ "cloth_viking": {
+  "name": "섬사람 가죽옷",
+  "type": "armor",
+  "price": 60,
+  "weight": 1,
+  "desc": "털가죽을 덧댄 섬사람의 옷.",
+  "icon": "cloth_fur",
+  "armor": {
+   "def": 1.5,
+   "outfit": "viking"
+  }
+ },
+ "cloth_fur_coat": {
+  "name": "털외투",
+  "type": "armor",
+  "price": 110,
+  "weight": 1,
+  "desc": "서리바다의 바람도 막는다.",
+  "icon": "cloth_fur",
+  "armor": {
+   "def": 1.0,
+   "outfit": "fur_coat"
+  }
+ },
+ "armor_shieldmaiden": {
+  "name": "방패처녀 사슬옷",
+  "type": "armor",
+  "price": 220,
+  "weight": 2,
+  "desc": "바다빛 덧옷을 걸친 사슬 갑옷.",
+  "icon": "armor_chain",
+  "armor": {
+   "def": 3.5,
+   "outfit": "shieldmaiden"
+  }
+ },
+ "cloth_jarl": {
+  "name": "야를의 예복",
+  "type": "armor",
+  "price": 480,
+  "weight": 1,
+  "desc": "진홍 옷에 털망토. 입으면 섬사람들이 길을 비킨다.",
+  "icon": "cloth_gown",
+  "armor": {
+   "def": 1.0,
+   "outfit": "jarl"
+  }
+ },
+ "cloth_skald": {
+  "name": "스칼드의 망토옷",
+  "type": "armor",
+  "price": 70,
+  "weight": 1,
+  "desc": "노래하는 이의 황토색 옷.",
+  "icon": "cloth",
+  "armor": {
+   "def": 0.5,
+   "outfit": "skald"
+  }
+ },
+ "cloth_seer": {
+  "name": "예언자의 로브",
+  "type": "armor",
+  "price": 150,
+  "weight": 1,
+  "desc": "룬을 수놓은 자주색 로브.",
+  "icon": "cloth_gown",
+  "armor": {
+   "def": 0.5,
+   "outfit": "seer_robe"
+  }
+ },
+ "cloth_sailor": {
+  "name": "뱃사람 옷",
+  "type": "armor",
+  "price": 25,
+  "weight": 1,
+  "desc": "소매를 걷은 리넨 셔츠.",
+  "icon": "cloth",
+  "armor": {
+   "def": 0.0,
+   "outfit": "sailor"
+  }
+ },
+ "cloth_captain": {
+  "name": "선장 외투",
+  "type": "armor",
+  "price": 140,
+  "weight": 1,
+  "desc": "놋쇠 단추의 남색 외투.",
+  "icon": "cloth",
+  "armor": {
+   "def": 0.5,
+   "outfit": "captain_coat"
+  }
+ },
+ "cloth_elf_ranger": {
+  "name": "엘프 레인저 옷",
+  "type": "armor",
+  "price": 160,
+  "weight": 2,
+  "desc": "숲빛 망토. 숲에서 눈에 덜 띈다.",
+  "icon": "cloth_elf",
+  "armor": {
+   "def": 2.0,
+   "outfit": "elf_ranger"
+  }
+ },
+ "cloth_elf_robe": {
+  "name": "엘프 장로의 로브",
+  "type": "armor",
+  "price": 260,
+  "weight": 1,
+  "desc": "은빛 실로 짠 흰 로브.",
+  "icon": "cloth_elf",
+  "armor": {
+   "def": 0.5,
+   "outfit": "elf_robe"
+  }
+ },
+ "cloth_elf_gown": {
+  "name": "엘프 드레스",
+  "type": "armor",
+  "price": 200,
+  "weight": 1,
+  "desc": "바다빛 천에 금실 끈.",
+  "icon": "cloth_elf",
+  "armor": {
+   "def": 0.0,
+   "outfit": "elf_gown"
+  }
+ },
+ "cloth_scholar": {
+  "name": "학자 가운",
+  "type": "armor",
+  "price": 90,
+  "weight": 1,
+  "desc": "대학 교수진의 검은 가운.",
+  "icon": "cloth_gown",
+  "armor": {
+   "def": 0.0,
+   "outfit": "gown_scholar"
+  }
+ },
+ "cloth_doublet": {
+  "name": "더블릿",
+  "type": "armor",
+  "price": 130,
+  "weight": 1,
+  "desc": "어깨가 부푼 도시 신사의 옷.",
+  "icon": "cloth",
+  "armor": {
+   "def": 0.5,
+   "outfit": "doublet"
+  }
+ },
+ "cloth_merchant": {
+  "name": "상인 외투",
+  "type": "armor",
+  "price": 95,
+  "weight": 1,
+  "desc": "주머니가 많다.",
+  "icon": "cloth",
+  "armor": {
+   "def": 0.5,
+   "outfit": "merchant_coat"
+  }
+ },
+ "cloth_noble_gown": {
+  "name": "귀부인 드레스",
+  "type": "armor",
+  "price": 420,
+  "weight": 1,
+  "desc": "털 숄을 두른 자주색 드레스.",
+  "icon": "cloth_gown",
+  "armor": {
+   "def": 0.0,
+   "outfit": "noble_gown"
+  }
+ },
+ "cloth_monk": {
+  "name": "수도사 옷",
+  "type": "armor",
+  "price": 20,
+  "weight": 1,
+  "desc": "거친 갈색 천에 밧줄 띠.",
+  "icon": "cloth",
+  "armor": {
+   "def": 0.0,
+   "outfit": "monk"
+  }
+ },
+ "armor_gambeson": {
+  "name": "누비 갑옷",
+  "type": "armor",
+  "price": 75,
+  "weight": 2,
+  "desc": "천을 겹겹이 누빈 값싼 갑옷.",
+  "icon": "armor_leather",
+  "armor": {
+   "def": 2.0,
+   "outfit": "gambeson"
+  }
+ },
+ "cloth_bard": {
+  "name": "음유시인 옷",
+  "type": "armor",
+  "price": 85,
+  "weight": 1,
+  "desc": "장밋빛 조끼와 짧은 망토.",
+  "icon": "cloth",
+  "armor": {
+   "def": 0.0,
+   "outfit": "bard"
+  }
+ },
+ "cloth_summer": {
+  "name": "여름 드레스",
+  "type": "armor",
+  "price": 60,
+  "weight": 1,
+  "desc": "하늘색 가벼운 옷.",
+  "icon": "cloth",
+  "armor": {
+   "def": 0.0,
+   "outfit": "summer_dress"
+  }
+ },
+ "cloth_ranger_coat": {
+  "name": "숲 사냥꾼 외투",
+  "type": "armor",
+  "price": 150,
+  "weight": 2,
+  "desc": "이끼색 외투에 가죽 끈.",
+  "icon": "armor_leather",
+  "armor": {
+   "def": 2.5,
+   "outfit": "ranger_coat"
+  }
+ },
+ "cloth_festival": {
+  "name": "축제 옷",
+  "type": "armor",
+  "price": 70,
+  "weight": 1,
+  "desc": "금빛 조끼. 장터의 날에 어울린다.",
+  "icon": "cloth",
+  "armor": {
+   "def": 0.0,
+   "outfit": "festival"
+  }
+ },
+ "cloth_black_coat": {
+  "name": "검은 외투",
+  "type": "armor",
+  "price": 180,
+  "weight": 1,
+  "desc": "밤거리에 녹아드는 긴 외투.",
+  "icon": "cloth",
+  "armor": {
+   "def": 1.0,
+   "outfit": "black_coat"
+  }
+ },
+ "cloth_tunic_ochre": {
+  "name": "황토색 튜닉",
+  "type": "armor",
+  "price": 20,
+  "weight": 1,
+  "desc": "흙빛이지만 밝다.",
+  "icon": "cloth",
+  "armor": {
+   "def": 0.0,
+   "outfit": "tunic_ochre"
+  }
+ },
+ "cloth_tunic_sky": {
+  "name": "하늘색 튜닉",
+  "type": "armor",
+  "price": 22,
+  "weight": 1,
+  "desc": "맑은 날 같은 색.",
+  "icon": "cloth",
+  "armor": {
+   "def": 0.0,
+   "outfit": "tunic_sky"
+  }
+ },
+ "cloth_tunic_plum": {
+  "name": "자두색 튜닉",
+  "type": "armor",
+  "price": 24,
+  "weight": 1,
+  "desc": "염료값이 비싼 색.",
+  "icon": "cloth",
+  "armor": {
+   "def": 0.0,
+   "outfit": "tunic_plum"
+  }
+ },
+ "cloth_tunic_rust": {
+  "name": "녹빛 튜닉",
+  "type": "armor",
+  "price": 20,
+  "weight": 1,
+  "desc": "대장장이 동네에서 흔한 색.",
+  "icon": "cloth",
+  "armor": {
+   "def": 0.0,
+   "outfit": "tunic_rust"
+  }
+ },
+ "dress_plum": {
+  "name": "자두색 드레스",
+  "type": "armor",
+  "price": 45,
+  "weight": 1,
+  "desc": "옷.",
+  "icon": "cloth_gown",
+  "armor": {
+   "def": 0.0,
+   "outfit": "dress_plum"
+  }
+ },
+ "dress_gold": {
+  "name": "금빛 드레스",
+  "type": "armor",
+  "price": 70,
+  "weight": 1,
+  "desc": "옷.",
+  "icon": "cloth_gown",
+  "armor": {
+   "def": 0.0,
+   "outfit": "dress_gold"
+  }
+ },
+ "dress_snow": {
+  "name": "눈빛 드레스",
+  "type": "armor",
+  "price": 65,
+  "weight": 1,
+  "desc": "옷.",
+  "icon": "cloth_gown",
+  "armor": {
+   "def": 0.0,
+   "outfit": "dress_snow"
+  }
+ },
+ "robe_mage_red": {
+  "name": "진홍 마법사 로브",
+  "type": "armor",
+  "price": 140,
+  "weight": 1,
+  "desc": "불 계열을 좋아하는 마법사들이 입는다.",
+  "icon": "armor_robe",
+  "armor": {
+   "def": 0.5,
+   "outfit": "robe_mage_red",
+   "mana": 8
+  }
+ },
+ "robe_mage_white": {
+  "name": "서리 마법사 로브",
+  "type": "armor",
+  "price": 160,
+  "weight": 1,
+  "desc": "얼음처럼 흰 로브.",
+  "icon": "armor_robe",
+  "armor": {
+   "def": 0.5,
+   "outfit": "robe_mage_white",
+   "mana": 8
+  }
+ },
+ "hat_fur": {
+  "name": "털모자",
+  "type": "hat",
+  "price": 35,
+  "weight": 0.3,
+  "desc": "섬사람들의 둥근 털모자.",
+  "icon": "hat_fur",
+  "hat": "fur_hat"
+ },
+ "hat_feather": {
+  "name": "깃털 모자",
+  "type": "hat",
+  "price": 40,
+  "weight": 0.3,
+  "desc": "붉은 깃털이 달린 초록 모자.",
+  "icon": "hat_fancy",
+  "hat": "feather_cap"
+ },
+ "hat_silver_circlet": {
+  "name": "은 머리띠",
+  "type": "hat",
+  "price": 180,
+  "weight": 0.3,
+  "desc": "엘프 장인이 만든 은 서클릿.",
+  "icon": "circlet",
+  "hat": "silver_circlet"
+ },
+ "hat_gold_crown": {
+  "name": "금관 (장식용)",
+  "type": "hat",
+  "price": 900,
+  "weight": 0.3,
+  "desc": "진짜 금이다. 쓰고 다니면 오해를 산다.",
+  "icon": "crown",
+  "hat": "gold_crown"
+ },
+ "hat_horned": {
+  "name": "뿔 투구 (장식용)",
+  "type": "hat",
+  "price": 120,
+  "weight": 0.3,
+  "desc": "실전에서 뿔은 거추장스럽다. 그래도 멋있다.",
+  "icon": "helm_horn",
+  "hat": "horned_helm"
+ },
+ "hat_straw": {
+  "name": "밀짚모자",
+  "type": "hat",
+  "price": 8,
+  "weight": 0.3,
+  "desc": "농부와 어부의 친구.",
+  "icon": "hat",
+  "hat": "straw_hat"
+ },
+ "hat_scholar": {
+  "name": "학사모",
+  "type": "hat",
+  "price": 30,
+  "weight": 0.3,
+  "desc": "대학 교수진과 졸업생이 쓴다.",
+  "icon": "hat",
+  "hat": "scholar_cap"
+ },
+ "hat_beret": {
+  "name": "베레모",
+  "type": "hat",
+  "price": 28,
+  "weight": 0.3,
+  "desc": "포도주색 베레모. 예술가 흉내를 내기 좋다.",
+  "icon": "hat_fancy",
+  "hat": "beret"
+ },
+ "hat_flower": {
+  "name": "꽃관",
+  "type": "hat",
+  "price": 15,
+  "weight": 0.3,
+  "desc": "엘프 처녀들이 엮는다.",
+  "icon": "moonpetal",
+  "hat": "flower_crown"
+ },
+ "hat_bandana": {
+  "name": "두건",
+  "type": "hat",
+  "price": 6,
+  "weight": 0.3,
+  "desc": "뱃사람의 붉은 두건.",
+  "icon": "hat_fancy",
+  "hat": "bandana"
+ },
+ "hat_headband": {
+  "name": "머리끈",
+  "type": "hat",
+  "price": 5,
+  "weight": 0.3,
+  "desc": "머리카락이 눈을 가리지 않게.",
+  "icon": "hat_fancy",
+  "hat": "headband"
+ },
+ "hat_wide": {
+  "name": "챙 넓은 모자",
+  "type": "hat",
+  "price": 55,
+  "weight": 0.3,
+  "desc": "놋쇠 띠를 두른 검은 모자.",
+  "icon": "hat",
+  "hat": "wide_hat"
+ },
+ "hat_hood_fur": {
+  "name": "털 두건",
+  "type": "hat",
+  "price": 60,
+  "weight": 0.3,
+  "desc": "눈보라 속 예언자의 두건.",
+  "icon": "hat_fur",
+  "hat": "hood_fur"
+ },
+ "dye_crimson": {
+  "name": "진홍 염료",
+  "type": "dye",
+  "price": 25,
+  "weight": 0.2,
+  "desc": "입고 있는 옷을 이 색으로 물들인다 (한 번 쓰면 사라진다).",
+  "icon": "dye",
+  "dye": "crimson",
+  "rgb": [
+   1.0,
+   0.55,
+   0.55
+  ]
+ },
+ "dye_sky": {
+  "name": "하늘 염료",
+  "type": "dye",
+  "price": 25,
+  "weight": 0.2,
+  "desc": "입고 있는 옷을 이 색으로 물들인다 (한 번 쓰면 사라진다).",
+  "icon": "dye",
+  "dye": "sky",
+  "rgb": [
+   0.62,
+   0.8,
+   1.0
+  ]
+ },
+ "dye_forest": {
+  "name": "숲빛 염료",
+  "type": "dye",
+  "price": 25,
+  "weight": 0.2,
+  "desc": "입고 있는 옷을 이 색으로 물들인다 (한 번 쓰면 사라진다).",
+  "icon": "dye",
+  "dye": "forest",
+  "rgb": [
+   0.6,
+   0.95,
+   0.6
+  ]
+ },
+ "dye_gold": {
+  "name": "황금 염료",
+  "type": "dye",
+  "price": 40,
+  "weight": 0.2,
+  "desc": "입고 있는 옷을 이 색으로 물들인다 (한 번 쓰면 사라진다).",
+  "icon": "dye",
+  "dye": "gold",
+  "rgb": [
+   1.0,
+   0.9,
+   0.5
+  ]
+ },
+ "dye_plum": {
+  "name": "자두 염료",
+  "type": "dye",
+  "price": 40,
+  "weight": 0.2,
+  "desc": "입고 있는 옷을 이 색으로 물들인다 (한 번 쓰면 사라진다).",
+  "icon": "dye",
+  "dye": "plum",
+  "rgb": [
+   0.88,
+   0.62,
+   1.0
+  ]
+ },
+ "dye_snow": {
+  "name": "표백제",
+  "type": "dye",
+  "price": 25,
+  "weight": 0.2,
+  "desc": "입고 있는 옷을 이 색으로 물들인다 (한 번 쓰면 사라진다).",
+  "icon": "dye",
+  "dye": "snow",
+  "rgb": [
+   1.25,
+   1.25,
+   1.25
+  ]
+ },
+ "dye_char": {
+  "name": "먹물 염료",
+  "type": "dye",
+  "price": 25,
+  "weight": 0.2,
+  "desc": "입고 있는 옷을 이 색으로 물들인다 (한 번 쓰면 사라진다).",
+  "icon": "dye",
+  "dye": "char",
+  "rgb": [
+   0.6,
+   0.6,
+   0.66
+  ]
+ },
+ "dye_rose": {
+  "name": "장미 염료",
+  "type": "dye",
+  "price": 25,
+  "weight": 0.2,
+  "desc": "입고 있는 옷을 이 색으로 물들인다 (한 번 쓰면 사라진다).",
+  "icon": "dye",
+  "dye": "rose",
+  "rgb": [
+   1.0,
+   0.72,
+   0.8
+  ]
+ },
+ "dye_wash": {
+  "name": "세탁 비누",
+  "type": "dye",
+  "price": 4,
+  "weight": 0.2,
+  "desc": "옷의 염색을 지워 원래 색으로 되돌린다.",
+  "icon": "gel",
+  "dye": "",
+  "rgb": [
+   1,
+   1,
+   1
+  ]
+ },
+ "furn_mirror": {
+  "name": "전신 거울",
+  "type": "furniture",
+  "price": 80,
+  "weight": 6,
+  "desc": "집에 두면 언제든 옷장과 거울을 쓸 수 있다.",
+  "icon": "fur_mirror"
+ },
+ "cheese": {
+  "name": "치즈 덩이",
+  "type": "food",
+  "price": 6,
+  "weight": 0.3,
+  "use": {
+   "food_h": 8
+  },
+  "desc": "북방 양젖 치즈. 칼로 깎아 먹는다."
+ },
+ "honey": {
+  "name": "벌꿀 단지",
+  "type": "food",
+  "price": 9,
+  "weight": 0.3,
+  "use": {
+   "food_h": 4,
+   "st": 20
+  },
+  "desc": "숟가락 하나에 기운이 난다."
+ },
+ "grapes": {
+  "name": "포도송이",
+  "type": "food",
+  "price": 4,
+  "weight": 0.3,
+  "use": {
+   "food_h": 4,
+   "water_h": 1
+  },
+  "desc": "베스페라 언덕의 검은 포도."
+ },
+ "figs": {
+  "name": "무화과",
+  "type": "food",
+  "price": 4,
+  "weight": 0.3,
+  "use": {
+   "food_h": 4
+  },
+  "desc": "속이 붉고 달다."
+ },
+ "olives": {
+  "name": "올리브 절임",
+  "type": "food",
+  "price": 5,
+  "weight": 0.3,
+  "use": {
+   "food_h": 5
+  },
+  "desc": "소금물에 절인 초록 올리브."
+ },
+ "pear": {
+  "name": "배",
+  "type": "food",
+  "price": 2,
+  "weight": 0.3,
+  "use": {
+   "food_h": 3,
+   "water_h": 1
+  },
+  "desc": "물이 많다."
+ },
+ "plum": {
+  "name": "자두",
+  "type": "food",
+  "price": 2,
+  "weight": 0.3,
+  "use": {
+   "food_h": 3
+  },
+  "desc": "시고 달다."
+ },
+ "peach": {
+  "name": "복숭아",
+  "type": "food",
+  "price": 3,
+  "weight": 0.3,
+  "use": {
+   "food_h": 3,
+   "water_h": 1
+  },
+  "desc": "껍질에 솜털이 보송하다."
+ },
+ "cherry": {
+  "name": "버찌 한 줌",
+  "type": "food",
+  "price": 2,
+  "weight": 0.3,
+  "use": {
+   "food_h": 2
+  },
+  "desc": "입술이 빨개진다."
+ },
+ "carrot": {
+  "name": "당근",
+  "type": "food",
+  "price": 2,
+  "weight": 0.3,
+  "use": {
+   "food_h": 3
+  },
+  "desc": "흙을 털면 먹을 만하다."
+ },
+ "onion": {
+  "name": "양파",
+  "type": "food",
+  "price": 2,
+  "weight": 0.3,
+  "use": {
+   "food_h": 2
+  },
+  "desc": "날로 먹으면 눈물이 난다."
+ },
+ "egg": {
+  "name": "달걀",
+  "type": "food",
+  "price": 2,
+  "weight": 0.3,
+  "use": {
+   "food_h": 3
+  },
+  "desc": "삶으면 든든하다."
+ },
+ "sausage": {
+  "name": "훈제 소시지",
+  "type": "food",
+  "price": 7,
+  "weight": 0.3,
+  "use": {
+   "food_h": 12
+  },
+  "desc": "연기 냄새가 밴 돼지고기."
+ },
+ "ham": {
+  "name": "훈제 햄",
+  "type": "food",
+  "price": 15,
+  "weight": 1.0,
+  "use": {
+   "food_h": 20
+  },
+  "desc": "아우렐리아 역참의 자랑."
+ },
+ "honey_cake": {
+  "name": "꿀 케이크",
+  "type": "food",
+  "price": 12,
+  "weight": 0.3,
+  "use": {
+   "food_h": 8,
+   "st": 30
+  },
+  "desc": "베르나 빵집의 잔치 과자."
+ },
+ "apple_pie": {
+  "name": "사과 파이",
+  "type": "food",
+  "price": 14,
+  "weight": 0.3,
+  "use": {
+   "food_h": 14,
+   "st": 10
+  },
+  "desc": "계피 냄새가 난다."
+ },
+ "porridge": {
+  "name": "귀리죽",
+  "type": "food",
+  "price": 4,
+  "weight": 0.3,
+  "use": {
+   "food_h": 9
+  },
+  "desc": "뜨겁고 심심하다. 그래도 배는 부르다."
+ },
+ "chestnut": {
+  "name": "군밤",
+  "type": "food",
+  "price": 3,
+  "weight": 0.3,
+  "use": {
+   "food_h": 4
+  },
+  "desc": "껍질이 손을 데운다."
+ },
+ "berry_tart": {
+  "name": "산딸기 타르트",
+  "type": "food",
+  "price": 10,
+  "weight": 0.3,
+  "use": {
+   "food_h": 7,
+   "st": 15
+  },
+  "desc": "숲의 산딸기를 얹었다."
+ },
+ "cream_pastry": {
+  "name": "크림 과자",
+  "type": "food",
+  "price": 9,
+  "weight": 0.3,
+  "use": {
+   "food_h": 6,
+   "st": 10
+  },
+  "desc": "베스페라 항구의 아침 과자."
+ },
+ "mushroom_skewer": {
+  "name": "버섯 꼬치",
+  "type": "food",
+  "price": 6,
+  "weight": 0.3,
+  "use": {
+   "food_h": 8
+  },
+  "desc": "숲 사람들의 불가 음식."
+ },
+ "salted_pork": {
+  "name": "소금 절인 돼지고기",
+  "type": "food",
+  "price": 9,
+  "weight": 0.8,
+  "use": {
+   "food_h": 14
+  },
+  "desc": "뱃사람과 군인의 식량. 짜다."
+ },
+ "wine_red": {
+  "name": "붉은 포도주",
+  "type": "drink",
+  "price": 12,
+  "weight": 0.5,
+  "use": {
+   "water_h": 3,
+   "st": 10
+  },
+  "desc": "베스페라 언덕의 포도로 빚었다."
+ },
+ "cider": {
+  "name": "사과주",
+  "type": "drink",
+  "price": 6,
+  "weight": 0.5,
+  "use": {
+   "water_h": 4
+  },
+  "desc": "시큼하고 가볍다."
+ },
+ "tea_herb": {
+  "name": "약초차",
+  "type": "drink",
+  "price": 5,
+  "weight": 0.5,
+  "use": {
+   "water_h": 4,
+   "mp": 10
+  },
+  "desc": "숲 사람들이 아침마다 마신다."
+ },
+ "milk": {
+  "name": "우유",
+  "type": "drink",
+  "price": 3,
+  "weight": 0.5,
+  "use": {
+   "water_h": 5
+  },
+  "desc": "막 짠 것이다."
+ },
+ "grape_juice": {
+  "name": "포도즙",
+  "type": "drink",
+  "price": 4,
+  "weight": 0.5,
+  "use": {
+   "water_h": 5
+  },
+  "desc": "아이들도 마신다."
+ },
+ "spiced_wine": {
+  "name": "향신 데운 포도주",
+  "type": "drink",
+  "price": 14,
+  "weight": 0.5,
+  "use": {
+   "water_h": 3,
+   "st": 20
+  },
+  "desc": "겨울밤의 술. 속이 뜨거워진다."
+ },
+ "bouquet": {
+  "name": "들꽃 다발",
+  "type": "gift",
+  "price": 8,
+  "weight": 0.3,
+  "desc": "길가 꽃을 묶었다. 받는 사람이 웃는다."
+ },
+ "perfume": {
+  "name": "향수병",
+  "type": "gift",
+  "price": 40,
+  "weight": 0.3,
+  "desc": "베스페라 유리병에 담긴 장미 향."
+ },
+ "music_box": {
+  "name": "오르골",
+  "type": "gift",
+  "price": 90,
+  "weight": 0.8,
+  "desc": "뚜껑을 열면 낯선 자장가가 흐른다."
+ },
+ "ribbon_silk": {
+  "name": "비단 리본",
+  "type": "gift",
+  "price": 15,
+  "weight": 0.1,
+  "desc": "머리에 묶으면 바람에 날린다."
+ },
+ "figurine": {
+  "name": "나무 조각상",
+  "type": "gift",
+  "price": 25,
+  "weight": 0.3,
+  "desc": "숲 사람이 깎은 작은 사슴."
+ },
+ "candle_scented": {
+  "name": "향초",
+  "type": "gift",
+  "price": 12,
+  "weight": 0.3,
+  "desc": "불을 붙이면 꿀 냄새가 난다."
+ },
+ "hand_mirror": {
+  "name": "손거울",
+  "type": "gift",
+  "price": 35,
+  "weight": 0.3,
+  "desc": "은테를 두른 작은 거울."
+ },
+ "comb_silver": {
+  "name": "은빗",
+  "type": "gift",
+  "price": 45,
+  "weight": 0.1,
+  "desc": "머리카락이 잘 빗긴다."
+ },
+ "locket": {
+  "name": "로켓 목걸이",
+  "type": "gift",
+  "price": 70,
+  "weight": 0.1,
+  "desc": "안에 그림 한 장이 들어간다."
+ },
+ "poem_book": {
+  "name": "얇은 시집",
+  "type": "gift",
+  "price": 30,
+  "weight": 0.3,
+  "desc": "누군가 여백에 연필로 밑줄을 그었다."
+ },
+ "old_coin": {
+  "name": "녹슨 옛 금화",
+  "type": "curio",
+  "price": 18,
+  "weight": 0.05,
+  "desc": "얼굴이 닳아 없어진 황제의 금화."
+ },
+ "imperial_seal": {
+  "name": "제국 봉인 조각",
+  "type": "curio",
+  "price": 40,
+  "weight": 0.3,
+  "desc": "금빛 태양이 찍힌 납 봉인의 반쪽."
+ },
+ "rune_shard": {
+  "name": "룬 조각",
+  "type": "curio",
+  "price": 30,
+  "weight": 0.3,
+  "desc": "손을 대면 미지근하다."
+ },
+ "fossil_shell": {
+  "name": "조개 화석",
+  "type": "curio",
+  "price": 22,
+  "weight": 0.3,
+  "desc": "산에서 나온 바다."
+ },
+ "fossil_fern": {
+  "name": "고사리 화석",
+  "type": "curio",
+  "price": 26,
+  "weight": 0.3,
+  "desc": "돌에 눌린 아주 오래된 잎."
+ },
+ "arrowhead": {
+  "name": "옛 화살촉",
+  "type": "curio",
+  "price": 12,
+  "weight": 0.05,
+  "desc": "흑요석을 쪼아 만들었다."
+ },
+ "broken_amulet": {
+  "name": "깨진 부적",
+  "type": "curio",
+  "price": 28,
+  "weight": 0.3,
+  "desc": "반쪽만 남은 새김. 무슨 신의 이름일까."
+ },
+ "clay_idol": {
+  "name": "흙 우상",
+  "type": "curio",
+  "price": 24,
+  "weight": 0.3,
+  "desc": "눈이 셋 달린 작은 흙 인형."
+ },
+ "bone_dice": {
+  "name": "뼈 주사위",
+  "type": "curio",
+  "price": 16,
+  "weight": 0.05,
+  "desc": "한 면에만 눈이 없다."
+ },
+ "sea_glass": {
+  "name": "바다 유리",
+  "type": "curio",
+  "price": 10,
+  "weight": 0.05,
+  "desc": "파도에 닳아 동그래진 푸른 유리."
+ },
+ "glass_bead": {
+  "name": "유리 구슬",
+  "type": "curio",
+  "price": 14,
+  "weight": 0.05,
+  "desc": "옛 장신구에서 떨어진 구슬."
+ },
+ "ancient_key": {
+  "name": "옛 열쇠",
+  "type": "curio",
+  "price": 35,
+  "weight": 0.3,
+  "desc": "어느 문에 맞을까."
+ },
+ "beetle_stag": {
+  "name": "사슴벌레",
+  "type": "critter",
+  "price": 20,
+  "weight": 0.05,
+  "desc": "턱이 사슴뿔 같다."
+ },
+ "beetle_jewel": {
+  "name": "비단벌레",
+  "type": "critter",
+  "price": 30,
+  "weight": 0.05,
+  "desc": "등이 무지개처럼 반짝인다."
+ },
+ "moth_moon": {
+  "name": "달나방",
+  "type": "critter",
+  "price": 26,
+  "weight": 0.05,
+  "desc": "날개에 달무늬가 있다."
+ },
+ "cicada_shell": {
+  "name": "매미 허물",
+  "type": "critter",
+  "price": 6,
+  "weight": 0.02,
+  "desc": "나무껍질에 붙어 있던 빈 껍질."
+ },
+ "firefly_jar": {
+  "name": "반딧불이 병",
+  "type": "critter",
+  "price": 18,
+  "weight": 0.3,
+  "desc": "병 속에서 초록 불빛이 깜빡인다."
+ },
+ "snail": {
+  "name": "달팽이",
+  "type": "critter",
+  "price": 4,
+  "weight": 0.05,
+  "desc": "느리다. 아주."
+ },
+ "ladybug": {
+  "name": "무당벌레",
+  "type": "critter",
+  "price": 5,
+  "weight": 0.02,
+  "desc": "점이 일곱 개."
+ },
+ "wasp_nest": {
+  "name": "말벌집",
+  "type": "critter",
+  "price": 2,
+  "weight": 0.4,
+  "desc": "...왜 이걸 주웠을까."
+ },
+ "branch": {
+  "name": "나뭇가지",
+  "type": "material",
+  "price": 1,
+  "weight": 0.2,
+  "desc": "불쏘시개로 좋다."
+ },
+ "acorn": {
+  "name": "도토리",
+  "type": "material",
+  "price": 1,
+  "weight": 0.05,
+  "desc": "다람쥐가 아까워한다."
+ },
+ "pinecone": {
+  "name": "솔방울",
+  "type": "material",
+  "price": 1,
+  "weight": 0.05,
+  "desc": "불에 넣으면 탁탁 튄다."
+ },
+ "wildflower": {
+  "name": "들꽃",
+  "type": "material",
+  "price": 2,
+  "weight": 0.05,
+  "desc": "몇 송이 모으면 다발이 된다."
+ },
+ "feather": {
+  "name": "깃털",
+  "type": "material",
+  "price": 3,
+  "weight": 0.02,
+  "desc": "펜으로 깎을 수 있다."
+ },
+ "shell_pink": {
+  "name": "분홍 조개",
+  "type": "material",
+  "price": 6,
+  "weight": 0.05,
+  "desc": "모래 속에서 빛났다."
+ },
+ "shovel": {
+  "name": "삽",
+  "type": "tool",
+  "price": 15,
+  "weight": 2.0,
+  "desc": "땅에 갈라진 자국이 보이면 파 볼 수 있다."
+ },
+ "lantern_hand": {
+  "name": "손등불",
+  "type": "tool",
+  "price": 30,
+  "weight": 1.0,
+  "desc": "밤길이 덜 무섭다. 들고 다니면 주위가 밝아진다."
+ },
+ "furn_bench": {
+  "name": "나무 벤치",
+  "type": "furniture",
+  "price": 25,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +3)",
+  "icon": "fur_bench"
+ },
+ "furn_barrel": {
+  "name": "술통",
+  "type": "furniture",
+  "price": 12,
+  "weight": 2,
+  "desc": "집에 들여놓을 수 있다. (편안함 +1)",
+  "icon": "fur_barrel"
+ },
+ "furn_crate": {
+  "name": "나무 궤짝",
+  "type": "furniture",
+  "price": 8,
+  "weight": 2,
+  "desc": "집에 들여놓을 수 있다. (편안함 +1)",
+  "icon": "fur_crate"
+ },
+ "furn_lamp": {
+  "name": "가로등",
+  "type": "furniture",
+  "price": 40,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +3)",
+  "icon": "fur_lamp"
+ },
+ "furn_brazier": {
+  "name": "화로",
+  "type": "furniture",
+  "price": 35,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +4)",
+  "icon": "fur_brazier"
+ },
+ "furn_globe": {
+  "name": "지구의",
+  "type": "furniture",
+  "price": 90,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +5)",
+  "icon": "fur_globe"
+ },
+ "furn_telescope": {
+  "name": "망원경",
+  "type": "furniture",
+  "price": 140,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +6)",
+  "icon": "fur_telescope"
+ },
+ "furn_tapestry": {
+  "name": "벽걸이 융단",
+  "type": "furniture",
+  "price": 70,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +7)",
+  "icon": "fur_tapestry"
+ },
+ "furn_banner": {
+  "name": "가문 깃발",
+  "type": "furniture",
+  "price": 30,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +3)",
+  "icon": "fur_wall_banner"
+ },
+ "furn_cauldron": {
+  "name": "가마솥",
+  "type": "furniture",
+  "price": 45,
+  "weight": 2,
+  "desc": "집에 들여놓을 수 있다. (편안함 +2)",
+  "icon": "fur_cauldron"
+ },
+ "furn_potion_shelf": {
+  "name": "물약 선반",
+  "type": "furniture",
+  "price": 60,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +4)",
+  "icon": "fur_potion_shelf"
+ },
+ "furn_wardrobe": {
+  "name": "옷장",
+  "type": "furniture",
+  "price": 80,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +4)",
+  "icon": "fur_wardrobe"
+ },
+ "furn_fireplace": {
+  "name": "벽난로",
+  "type": "furniture",
+  "price": 120,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +12)",
+  "icon": "fur_fireplace"
+ },
+ "furn_bed_blue": {
+  "name": "푸른 침대",
+  "type": "furniture",
+  "price": 90,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +14)",
+  "icon": "fur_bed_blue"
+ },
+ "furn_rug_blue": {
+  "name": "푸른 양탄자",
+  "type": "furniture",
+  "price": 30,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +5)",
+  "icon": "fur_rug_blue"
+ },
+ "furn_rug_purple": {
+  "name": "보랏빛 양탄자",
+  "type": "furniture",
+  "price": 35,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +5)",
+  "icon": "fur_rug_purple"
+ },
+ "furn_flowerbox": {
+  "name": "꽃상자",
+  "type": "furniture",
+  "price": 15,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +3)",
+  "icon": "fur_flowerbox"
+ },
+ "furn_amphora": {
+  "name": "암포라 항아리",
+  "type": "furniture",
+  "price": 18,
+  "weight": 2,
+  "desc": "집에 들여놓을 수 있다. (편안함 +2)",
+  "icon": "fur_amphora"
+ },
+ "furn_statue": {
+  "name": "대리석 여왕상",
+  "type": "furniture",
+  "price": 150,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +9)",
+  "icon": "fur_ves_statue"
+ },
+ "furn_fern": {
+  "name": "고사리 화분",
+  "type": "furniture",
+  "price": 6,
+  "weight": 2,
+  "desc": "집에 들여놓을 수 있다. (편안함 +2)",
+  "icon": "fur_syl_fern"
+ },
+ "furn_shrooms": {
+  "name": "빛버섯 무리",
+  "type": "furniture",
+  "price": 10,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +3)",
+  "icon": "fur_syl_shrooms"
+ },
+ "furn_lantern_elf": {
+  "name": "숲 등불 기둥",
+  "type": "furniture",
+  "price": 35,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +4)",
+  "icon": "fur_syl_lantern"
+ },
+ "furn_long_table": {
+  "name": "긴 식탁",
+  "type": "furniture",
+  "price": 55,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +5)",
+  "icon": "fur_long_table"
+ },
+ "furn_lectern": {
+  "name": "독서대",
+  "type": "furniture",
+  "price": 40,
+  "weight": 4,
+  "desc": "집에 들여놓을 수 있다. (편안함 +3)",
+  "icon": "fur_lectern"
+ },
+ "furn_hay": {
+  "name": "건초 더미",
+  "type": "furniture",
+  "price": 4,
+  "weight": 2,
+  "desc": "집에 들여놓을 수 있다. (편안함 +1)",
+  "icon": "fur_hay"
+ },
+ "whetstone": {
+  "name": "숫돌과 기름",
+  "type": "kit",
+  "price": 12,
+  "weight": 0.4,
+  "desc": "무딘 날을 세운다. 들고 있는 무기의 상태를 되살린다.",
+  "kit": "weapon",
+  "restore": 40
+ },
+ "armor_kit": {
+  "name": "갑옷 손질 꾸러미",
+  "type": "kit",
+  "price": 18,
+  "weight": 0.6,
+  "desc": "바늘, 가죽끈, 리벳. 입고 있는 옷과 갑옷을 기운다.",
+  "kit": "armor",
+  "restore": 40
+ },
+ "hay_bale": {
+  "name": "건초 한 단",
+  "type": "material",
+  "price": 2,
+  "weight": 1.0,
+  "desc": "말이 좋아한다."
+ },
+ "camp_kit": {
+  "name": "야영 꾸러미",
+  "type": "camp",
+  "price": 35,
+  "weight": 3.0,
+  "desc": "침낭, 부싯돌, 작은 냄비. 길 위 어디서든 모닥불을 피우고 제대로 잔다. 여러 번 쓴다."
+ }
+}

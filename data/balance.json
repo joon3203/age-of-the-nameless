@@ -1,0 +1,482 @@
+{
+ "real_minutes_per_day": 20,
+ "unspec_cap": 15,
+ "lock_at": 30,
+ "death_no_food_days": 20,
+ "death_no_water_days": 10,
+ "max_food_buffer_h": 10,
+ "max_water_buffer_h": 10,
+ "hunger_stages": [
+  {
+   "days": 0.6,
+   "name": "출출함",
+   "regen_mul": 0.9
+  },
+  {
+   "days": 2,
+   "name": "배고픔",
+   "regen_mul": 0.7,
+   "learn_mul": 0.85
+  },
+  {
+   "days": 5,
+   "name": "굶주림",
+   "regen_mul": 0.5,
+   "hp_mul": 0.8,
+   "learn_mul": 0.6,
+   "move_mul": 0.9
+  },
+  {
+   "days": 12,
+   "name": "아사 직전",
+   "regen_mul": 0.3,
+   "hp_mul": 0.5,
+   "learn_mul": 0.3,
+   "move_mul": 0.75
+  }
+ ],
+ "thirst_stages": [
+  {
+   "days": 0.4,
+   "name": "목마름",
+   "regen_mul": 0.85
+  },
+  {
+   "days": 1.5,
+   "name": "갈증",
+   "regen_mul": 0.6,
+   "st_mul": 0.85,
+   "learn_mul": 0.8
+  },
+  {
+   "days": 4,
+   "name": "탈수",
+   "regen_mul": 0.4,
+   "hp_mul": 0.75,
+   "move_mul": 0.85,
+   "learn_mul": 0.5
+  },
+  {
+   "days": 7,
+   "name": "극심한 탈수",
+   "regen_mul": 0.2,
+   "hp_mul": 0.5,
+   "move_mul": 0.7,
+   "learn_mul": 0.2
+  }
+ ],
+ "sleep_stages": [
+  {
+   "hours": 18,
+   "name": "피곤함",
+   "learn_mul": 0.85,
+   "regen_mul": 0.9
+  },
+  {
+   "hours": 30,
+   "name": "탈진",
+   "learn_mul": 0.6,
+   "regen_mul": 0.6,
+   "move_mul": 0.9
+  },
+  {
+   "hours": 48,
+   "name": "한계",
+   "learn_mul": 0.3,
+   "regen_mul": 0.4,
+   "hp_mul": 0.8,
+   "move_mul": 0.8
+  }
+ ],
+ "injuries": {
+  "deep_wound": {
+   "name": "깊은 상처",
+   "hp_mul": 0.8,
+   "regen_mul": 0.8
+  },
+  "fracture": {
+   "name": "골절",
+   "move_mul": 0.8,
+   "st_mul": 0.8
+  }
+ },
+ "injury_threshold": 0.4,
+ "death_gold_loss": 0.4,
+ "factions": {
+  "citizens": "시민",
+  "guild": "헌터 길드",
+  "university": "대학",
+  "mages": "마법학교",
+  "temple": "신전",
+  "council": "시의회",
+  "guards": "경비대",
+  "underworld": "뒷골목",
+  "elves": "엘프 일족",
+  "norse": "헤임스카르 섬사람",
+  "ves_citizens": "베스페라 시민",
+  "ves_guild": "해운 조합",
+  "ves_customs": "베스페라 세관",
+  "ves_crown": "베스페라 왕실",
+  "au_citizens": "베르나 주민",
+  "au_empire": "아우렐리아 제국 관청",
+  "syl_folk": "은잎골 숲 사람들",
+  "syl_elders": "은잎 장로회",
+  "au_varro": "바로 가문",
+  "au_selene": "셀레네 가문",
+  "au_cask": "카스크 가문"
+ },
+ "crimes": {
+  "theft": {
+   "name": "절도",
+   "bounty": 30,
+   "infamy": 3,
+   "rep": 4,
+   "severity": 1
+  },
+  "assault": {
+   "name": "폭행",
+   "bounty": 60,
+   "infamy": 6,
+   "rep": 8,
+   "severity": 2
+  },
+  "murder": {
+   "name": "살인",
+   "bounty": 300,
+   "infamy": 25,
+   "rep": 25,
+   "severity": 5
+  },
+  "trespass": {
+   "name": "무단 침입",
+   "bounty": 10,
+   "infamy": 1,
+   "rep": 2,
+   "severity": 1
+  },
+  "pickpocket": {
+   "name": "소매치기",
+   "bounty": 25,
+   "infamy": 2,
+   "rep": 3,
+   "severity": 1
+  },
+  "bribery": {
+   "name": "뇌물 공여",
+   "bounty": 40,
+   "infamy": 5,
+   "rep": 6,
+   "severity": 2
+  }
+ },
+ "identify_threshold": 0.45,
+ "bounty_settle_mul": 1.25,
+ "dwarf_court_bias": 1.2,
+ "dwarf_price_penalty": 0.15,
+ "tax_period_days": 7,
+ "tax_base": 5,
+ "tax_rate": 0.1,
+ "property_tax": 8,
+ "tax_warn_days": 7,
+ "tax_warrant_days": 21,
+ "board_size": 4,
+ "max_active_contracts": 3,
+ "danger_daily_growth": 0.25,
+ "counter_labels": {
+  "hunter_contracts": "완료한 의뢰",
+  "exam_hunter_c": "C급 시험 통과",
+  "boss_kills": "강적 처치",
+  "lessons": "수업 이수",
+  "exam_mage_1": "초급 시험 통과",
+  "exam_mage_2": "중급 시험 통과",
+  "spells_found": "발견한 주문",
+  "papers": "논문",
+  "presented": "학회 발표",
+  "farm_shifts": "농장 품팔이",
+  "harvests": "수확",
+  "temple_service": "예배 봉사",
+  "sermons": "설교",
+  "patrols": "순찰 완수",
+  "arrests": "도적 제압",
+  "heists": "의뢰 털이",
+  "pickpockets": "소매치기",
+  "elections_won": "선거 승리",
+  "bills_passed": "통과시킨 법안",
+  "works": "발표한 작품"
+ },
+ "zones": {
+  "town": {
+   "name": "룬하임"
+  },
+  "north_woods": {
+   "name": "북쪽 숲"
+  },
+  "west_woods": {
+   "name": "서쪽 숲"
+  },
+  "farmland": {
+   "name": "성 밖 농지"
+  },
+  "dark_forest": {
+   "name": "검은 숲"
+  },
+  "elf_camp": {
+   "name": "엘프 야영지"
+  },
+  "dock": {
+   "name": "물레목 부두"
+  },
+  "castle_ward": {
+   "name": "성채 구역"
+  },
+  "noble_row": {
+   "name": "귀족 거리"
+  },
+  "west_ward": {
+   "name": "서문 구역"
+  },
+  "slums": {
+   "name": "까마귀 골목 (빈민가)"
+  },
+  "barrow_moor": {
+   "name": "망자의 황야"
+  },
+  "gallows_hill": {
+   "name": "교수대 언덕"
+  },
+  "old_quarry": {
+   "name": "옛 채석장"
+  },
+  "south_woods": {
+   "name": "남쪽 숲"
+  },
+  "campus": {
+   "name": "룬하임 대학 캠퍼스"
+  },
+  "saltness": {
+   "name": "소금곶 항구"
+  },
+  "coast": {
+   "name": "남쪽 해안"
+  },
+  "heimskar_sea": {
+   "name": "서리바다"
+  },
+  "ringholm": {
+   "name": "링홀름 마을"
+  },
+  "ringholm_isle": {
+   "name": "링홀름 섬"
+  },
+  "skeggen": {
+   "name": "스케겐 섬"
+  },
+  "ravenrock": {
+   "name": "까마귀바위"
+  },
+  "ves_port": {
+   "name": "베스페라 · 초승달 항구"
+  },
+  "ves_hill": {
+   "name": "베스페라 · 사이프러스 언덕"
+  },
+  "ves_beach": {
+   "name": "베스페라 · 게 모래톱"
+  },
+  "ves_palace": {
+   "name": "베스페라 · 진주궁 언덕"
+  },
+  "au_town": {
+   "name": "아우렐리아 · 베르나 나루"
+  },
+  "au_fields": {
+   "name": "아우렐리아 · 강 건너 밀밭"
+  },
+  "au_plain": {
+   "name": "아우렐리아 · 가도의 들"
+  },
+  "syl_glade": {
+   "name": "실바렌 · 은잎골"
+  },
+  "syl_deepwood": {
+   "name": "실바렌 · 깊은 숲"
+  },
+  "au_c_city": {
+   "name": "아우렐리움 · 영원의 도시"
+  },
+  "au_c_fields": {
+   "name": "아우렐리움 · 성 밖 들"
+  }
+ },
+ "start": {
+  "gold": 20,
+  "items": {
+   "bread": 2,
+   "waterskin": 1,
+   "armor_rags": 1,
+   "sword_rust": 1
+  },
+  "equip": {
+   "weapon": "sword_rust",
+   "armor": "armor_rags"
+  },
+  "quick": [
+   "bread",
+   "waterskin",
+   "",
+   ""
+  ]
+ },
+ "farm": {
+  "crops": {
+   "turnip": {
+    "days": 4,
+    "yield": [
+     3,
+     5
+    ],
+    "item": "turnip",
+    "xp": 3
+   },
+   "wheat": {
+    "days": 6,
+    "yield": [
+     4,
+     7
+    ],
+    "item": "wheat",
+    "xp": 4
+   }
+  },
+  "plots": [
+   [
+    100,
+    172
+   ],
+   [
+    102,
+    172
+   ],
+   [
+    104,
+    172
+   ],
+   [
+    106,
+    172
+   ],
+   [
+    100,
+    175
+   ],
+   [
+    102,
+    175
+   ],
+   [
+    104,
+    175
+   ],
+   [
+    106,
+    175
+   ]
+  ],
+  "plots_per_rank": {
+   "1": 4,
+   "2": 8
+  },
+  "labor_pay": 12,
+  "pest_danger": 6
+ },
+ "duty": {
+  "patrol_points": [
+   "north_gate",
+   "market",
+   "east_road",
+   "riverside",
+   "south_road",
+   "west_road",
+   "well",
+   "guild_front"
+  ],
+  "patrol_len": 3,
+  "patrol_minutes": 300,
+  "patrol_pay": 12,
+  "patrol_pay_per_rank": 5,
+  "watch_spots": [
+   "alley",
+   "riverside",
+   "market",
+   "south_road"
+  ],
+  "watch_pay": 25,
+  "watch_bandits": 2,
+  "heist_targets": [
+   {
+    "area": "shop",
+    "owner": "solveig",
+    "name": "솔베이그 잡화점 금고"
+   },
+   {
+    "area": "smithy",
+    "owner": "brun",
+    "name": "브룬 대장간 보관함"
+   },
+   {
+    "area": "library",
+    "owner": "astrid",
+    "name": "도서관 희귀본 서가"
+   },
+   {
+    "area": "townhall",
+    "owner": "odil",
+    "name": "시청 기록 보관함"
+   }
+  ],
+  "heist_pay": 45,
+  "heist_pay_per_rank": 15,
+  "heist_days": 2,
+  "suspicion_per_heist": 30,
+  "suspicion_per_pp": 10,
+  "suspicion_decay": 5,
+  "pp_base": 0.35,
+  "pp_per_level": 0.006,
+  "pp_per_dex": 0.03,
+  "pp_day_penalty": 0.15,
+  "pp_guard_penalty": 0.4,
+  "stealth_cert_per_level": 0.004,
+  "raid_jail_days": 10
+ },
+ "hits": {
+  "marks": [
+   [
+    "빚을 떼먹은 비단 상인 오스발트",
+    "noble_row"
+   ],
+   [
+    "밀고자 서기관 헤드빅",
+    "west_market"
+   ],
+   [
+    "노예상 브로르",
+    "dock_square"
+   ],
+   [
+    "타락한 세리 군트람",
+    "castle_gate"
+   ],
+   [
+    "노름판 주인 스칼리",
+    "slums"
+   ]
+  ],
+  "pay": 90,
+  "pay_per_rank": 35,
+  "guards_base": 1,
+  "guards_per_rank": 1,
+  "max_guards": 4,
+  "nights": 2,
+  "underworld_req": 25
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "fps": 30,
+ "frames": "/private/tmp/claude-501/-Users-me-Documents/f4dc0308-30f0-4118-a1bd-2fe54a5d6185/scratchpad/jf",
+ "ext": "jpg",
+ "game_wav": "/private/tmp/claude-501/-Users-me-Documents/f4dc0308-30f0-4118-a1bd-2fe54a5d6185/scratchpad/jf/f.wav",
+ "music": "~/Documents/AgeOfTheNameless/assets/audio/music_title.wav",
+ "music_vol": 0.6,
+ "game_vol": 0.5,
+ "fade": 0.4,
+ "w": 1080,
+ "h": 1920,
+ "mbps": 2.0,
+ "layout": "tall",
+ "out": "~/Documents/AgeOfTheNameless/export/promo/무명인의시대_홍보쇼츠.mp4",
+ "tall": {
+  "title": "무명인의 시대",
+  "sub": "이름 없이 태어난 자의 다크 판타지 RPG",
+  "footer": "2027년 1월 출시"
+ },
+ "clips": [
+  {
+   "kind": "card",
+   "dur": 2.2,
+   "lines": [
+    {
+     "t": "이름 없이 태어났다.",
+     "size": 77,
+     "col": "#e8c878",
+     "bold": true
+    },
+    {
+     "t": "운명도 없다.",
+     "size": 66,
+     "col": "#e8d8b0",
+     "bold": true
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "a": 420,
+   "b": 684,
+   "cap": "살아 숨 쉬는 중세 도시"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/showcase/s09_dark_forest_wolves.png",
+   "dur": 2.4,
+   "fit": "still",
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "cap": "괴물 사냥"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/showcase/s02_graveyard_dead.png",
+   "dur": 2.4,
+   "fit": "still",
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "cap": "밤의 묘지"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/horse/758_gallop_a.png",
+   "dur": 2.4,
+   "fit": "still",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "cap": "말을 타고 대륙을 달린다"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/15_dialog.png",
+   "dur": 2.4,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "cap": "대화와 관계"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/vespera/304_ves_plaza.png",
+   "dur": 2.4,
+   "fit": "still",
+   "zoom": [
+    1.05,
+    1.15
+   ],
+   "cap": "바다 건너 남쪽 왕국"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/capital/713_au_forum.png",
+   "dur": 2.4,
+   "fit": "still",
+   "zoom": [
+    1.05,
+    1.15
+   ],
+   "cap": "영원의 도시 아우렐리움"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/capital/733_arena_bout.png",
+   "dur": 2.4,
+   "fit": "still",
+   "zoom": [
+    1.05,
+    1.15
+   ],
+   "cap": "대경기장"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/showcase/s05_slums_storm.png",
+   "dur": 2.2,
+   "fit": "still",
+   "zoom": [
+    1.05,
+    1.15
+   ],
+   "cap": "폭풍과 계절"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AMF 게임즈 성문형 A 픽셀 로고.png",
+   "dur": 3.0,
+   "fit": "contain",
+   "zoom": [
+    0.95,
+    1.0
+   ],
+   "bg": "#120d1c",
+   "lines": [
+    {
+     "t": "무명인의 시대",
+     "size": 88,
+     "col": "#e8c878",
+     "bold": true
+    },
+    {
+     "t": "2027년 1월 출시",
+     "size": 55,
+     "col": "#f0e2bc",
+     "bold": true
+    }
+   ]
+  }
+ ],
+ "hevc": false
+}

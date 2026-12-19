@@ -1,0 +1,277 @@
+{
+ "fps": 30,
+ "frames": "/private/tmp/claude-501/-Users-me-Documents/f4dc0308-30f0-4118-a1bd-2fe54a5d6185/scratchpad/jf",
+ "ext": "jpg",
+ "game_wav": "/private/tmp/claude-501/-Users-me-Documents/f4dc0308-30f0-4118-a1bd-2fe54a5d6185/scratchpad/jf/f.wav",
+ "music": "~/Documents/AgeOfTheNameless/assets/audio/music_town.wav",
+ "music_vol": 0.45,
+ "game_vol": 0.8,
+ "fade": 0.4,
+ "w": 1920,
+ "h": 1080,
+ "mbps": 0.7,
+ "layout": "wide",
+ "out": "~/Documents/AgeOfTheNameless/export/promo/무명인의시대_홍보영상.mp4",
+ "clips": [
+  {
+   "kind": "image",
+   "path": "~/Documents/AMF 게임즈 성문형 A 픽셀 로고.png",
+   "dur": 3.2,
+   "fit": "contain",
+   "zoom": [
+    0.96,
+    1.0
+   ],
+   "bg": "#120d1c"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/무명인의 시대, 황혼의 성채.png",
+   "dur": 4.5,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "kind": "game",
+   "a": 80,
+   "b": 290
+  },
+  {
+   "kind": "game",
+   "a": 420,
+   "b": 684,
+   "cap": "살아 숨 쉬는 북방의 성곽 도시, 룬하임"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/02_plaza_day.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "cap": "시장과 광장, 저마다의 하루를 사는 사람들"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/15_dialog.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "cap": "누구와도 대화하고 관계를 쌓는다"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/life/610_tree_shaken.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "cap": "나무를 흔들고, 땅을 파고, 동물과 친해지고"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/life/600_bag.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "cap": "수집 도감과 여행자의 가방"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/horse/758_gallop_a.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "cap": "말을 사고, 유대를 쌓고, 달린다"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/showcase/s09_dark_forest_wolves.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "cap": "검과 마법으로 괴물을 사냥하는 헌터의 삶"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/showcase/s02_graveyard_dead.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "cap": "밤의 묘지에서 일어나는 죽은 자들"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/showcase/s03_revolt_square.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "cap": "반란과 침공, 움직이는 정치"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/showcase/s05_slums_storm.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "cap": "폭풍과 안개, 계절이 바뀌는 세계"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/vespera/300_saltness_gull.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "cap": "배를 타고 바다 건너 남쪽으로"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/vespera/304_ves_plaza.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "cap": "해상 왕국 베스페라"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/sylvaren/507_syl_grove.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "cap": "달의 숲, 실바렌"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/aurelia/403_au_plaza.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "cap": "밀밭의 나라, 아우렐리아"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/capital/711_au_c_gate.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "cap": "대륙에서 가장 큰 도시, 영원의 도시 아우렐리움"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/capital/713_au_forum.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ]
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/capital/733_arena_bout.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "cap": "대경기장의 함성"
+  },
+  {
+   "kind": "image",
+   "path": "~/Documents/AgeOfTheNameless/shots/capital/735_continent.png",
+   "dur": 2.5,
+   "fit": "still",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "cap": "일곱 왕국의 대륙, 이야기 모드와 자유 모드"
+  },
+  {
+   "kind": "card",
+   "dur": 5.0,
+   "lines": [
+    {
+     "t": "무명인의 시대",
+     "size": 110,
+     "col": "#e8c878",
+     "bold": true
+    },
+    {
+     "t": "AGE OF THE NAMELESS",
+     "size": 44,
+     "col": "#b8ad98",
+     "bold": false
+    },
+    {
+     "t": " ",
+     "size": 22,
+     "col": "#e8d8b0",
+     "bold": true
+    },
+    {
+     "t": "2027년 1월 출시",
+     "size": 66,
+     "col": "#f0e2bc",
+     "bold": true
+    },
+    {
+     "t": " ",
+     "size": 22,
+     "col": "#e8d8b0",
+     "bold": true
+    },
+    {
+     "t": "AMF GAMES",
+     "size": 44,
+     "col": "#e8c878",
+     "bold": true
+    }
+   ]
+  }
+ ],
+ "hevc": false
+}

@@ -1,0 +1,181 @@
+{
+ "attempt_minutes": 15,
+ "no_bait_chance": 0.55,
+ "trouble_mul": 0.25,
+ "bait": {
+  "worm": "지렁이",
+  "bread": "호밀빵",
+  "meat": "날고기",
+  "glowcap": "빛버섯"
+ },
+ "fish": {
+  "minnow": {
+   "name": "은빛 피라미",
+   "where": [
+    "river",
+    "pond"
+   ],
+   "bait": [
+    "",
+    "worm",
+    "bread"
+   ],
+   "w": 10,
+   "diff": 0.2,
+   "size": [
+    6,
+    11
+   ],
+   "hours": [],
+   "desc": "어디서나 잡힌다. 아이들이 처음 낚는 물고기."
+  },
+  "carp": {
+   "name": "붕어",
+   "where": [
+    "pond"
+   ],
+   "bait": [
+    "",
+    "bread",
+    "worm"
+   ],
+   "w": 7,
+   "diff": 0.35,
+   "size": [
+    14,
+    28
+   ],
+   "hours": [
+    7,
+    18
+   ],
+   "desc": "연못의 낮 손님. 빵 부스러기를 좋아한다."
+  },
+  "trout": {
+   "name": "강송어",
+   "where": [
+    "river"
+   ],
+   "bait": [
+    "worm"
+   ],
+   "w": 7,
+   "diff": 0.45,
+   "size": [
+    22,
+    40
+   ],
+   "hours": [
+    5,
+    9,
+    16,
+    20
+   ],
+   "desc": "새벽과 해질녘에 강에서 문다. 하랄드의 스튜 재료."
+  },
+  "catfish": {
+   "name": "진흙 메기",
+   "where": [
+    "pond"
+   ],
+   "bait": [
+    "meat",
+    "worm"
+   ],
+   "w": 6,
+   "diff": 0.55,
+   "size": [
+    30,
+    60
+   ],
+   "hours": [
+    20,
+    5
+   ],
+   "desc": "밤의 연못 바닥에 산다. 드워프들이 탕으로 즐긴다."
+  },
+  "rainbow": {
+   "name": "무지개 송어",
+   "where": [
+    "river"
+   ],
+   "bait": [
+    "worm"
+   ],
+   "w": 5,
+   "diff": 0.6,
+   "size": [
+    28,
+    50
+   ],
+   "weather": [
+    "rain"
+   ],
+   "desc": "비 오는 날에만 얕은 여울로 올라온다."
+  },
+  "eel": {
+   "name": "달빛 장어",
+   "where": [
+    "river"
+   ],
+   "bait": [
+    "glowcap"
+   ],
+   "w": 5,
+   "diff": 0.7,
+   "size": [
+    50,
+    90
+   ],
+   "hours": [
+    21,
+    4
+   ],
+   "research": "eel",
+   "desc": "빛버섯 냄새를 따라온다. 몸에서 희미한 빛이 난다."
+  },
+  "smelt": {
+   "name": "얼음빙어",
+   "where": [
+    "river",
+    "pond"
+   ],
+   "bait": [
+    "worm",
+    "bread"
+   ],
+   "w": 9,
+   "diff": 0.3,
+   "size": [
+    8,
+    14
+   ],
+   "season": [
+    3
+   ],
+   "desc": "겨울에만 떼로 몰려온다."
+  },
+  "blackscale": {
+   "name": "검은비늘 잉어",
+   "where": [
+    "river"
+   ],
+   "bait": [
+    "",
+    "worm",
+    "bread",
+    "meat",
+    "glowcap"
+   ],
+   "w": 8,
+   "diff": 0.5,
+   "size": [
+    20,
+    45
+   ],
+   "requires": "river_trouble",
+   "research": "mutation",
+   "desc": "비늘이 검게 썩어 있다. 강물이 이상해진 뒤로만 잡힌다."
+  }
+ }
+}

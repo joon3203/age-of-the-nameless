@@ -1,0 +1,649 @@
+[
+ {
+  "id": "e_first_hunt",
+  "when": {
+   "counter_above": {
+    "contracts_done": 1
+   }
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "길드 게시판: 새 얼굴이 의뢰를 해냈다는 소문이 돈다."
+   },
+   {
+    "type": "npc",
+    "npc": "sigrid",
+    "delta": {
+     "respect": 5
+    },
+    "memory": "첫 의뢰를 해낸 신참",
+    "tag": "rookie"
+   }
+  ]
+ },
+ {
+  "id": "e_safe_forest",
+  "when": {
+   "danger_below": 1.5
+  },
+  "once": false,
+  "do": [
+   {
+    "type": "fact",
+    "fact": "forest_safe"
+   },
+   {
+    "type": "price",
+    "tag": "food",
+    "mul": 0.85
+   }
+  ]
+ },
+ {
+  "id": "e_safe_news",
+  "when": {
+   "fact": "forest_safe"
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "숲길이 안전해져 상인 마차가 늘었다. 식료품 값이 내렸다."
+   },
+   {
+    "type": "faction",
+    "faction": "citizens",
+    "delta": 5
+   },
+   {
+    "type": "fame",
+    "delta": 3,
+    "tag": "hero"
+   }
+  ]
+ },
+ {
+  "id": "e_danger",
+  "when": {
+   "danger_above": 7
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "숲의 몬스터가 불어나 고블린이 농장을 습격했다! 길드가 긴급 의뢰를 냈다."
+   },
+   {
+    "type": "contract",
+    "id": "c_goblin_raid"
+   },
+   {
+    "type": "price",
+    "tag": "food",
+    "mul": 1.3
+   },
+   {
+    "type": "fact",
+    "fact": "raid_happened"
+   }
+  ]
+ },
+ {
+  "id": "e_mutant_seen",
+  "when": {
+   "counter_above": {
+    "kills_slime_mut": 1
+   }
+  },
+  "do": [
+   {
+    "type": "fact",
+    "fact": "mutation_seen"
+   },
+   {
+    "type": "news",
+    "text": "보랏빛 슬라임 목격담이 퍼진다. 에이나르 교수가 관심을 보인다."
+   },
+   {
+    "type": "npc",
+    "npc": "einar",
+    "delta": {
+     "respect": 5
+    },
+    "memory": "변이 개체를 처음 잡아 온 자",
+    "tag": "mutant"
+   }
+  ]
+ },
+ {
+  "id": "e_mutation_paper",
+  "when": {
+   "fact": "published_t_mutation"
+  },
+  "do": [
+   {
+    "type": "fact",
+    "fact": "mutation_known"
+   },
+   {
+    "type": "news",
+    "text": "대학 발표: '검은 숲 변이의 원인' — 길드가 변이 늑대 표본에 현상금을 걸었다."
+   },
+   {
+    "type": "contract",
+    "id": "c_mutant"
+   },
+   {
+    "type": "price",
+    "tag": "sell_pelt_mut",
+    "mul": 1.6
+   },
+   {
+    "type": "faction",
+    "faction": "university",
+    "delta": 5
+   }
+  ]
+ },
+ {
+  "id": "e_temple_backlash",
+  "when": {
+   "fact": "mutation_known",
+   "counter_above": {
+    "kills_wolf_mut": 1
+   }
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "헬가 고위사제가 광장에서 설교했다: \"신들이 만든 짐승을 해부하는 자들에게 저주가 있으리라.\""
+   },
+   {
+    "type": "faction",
+    "faction": "temple",
+    "delta": -10
+   },
+   {
+    "type": "npc",
+    "npc": "helga",
+    "delta": {
+     "aff": -12,
+     "trust": -10
+    },
+    "memory": "변이 표본 사냥과 연구에 가담한 자",
+    "tag": "heretic"
+   },
+   {
+    "type": "fact",
+    "fact": "temple_angry"
+   }
+  ]
+ },
+ {
+  "id": "e_council_ban",
+  "when": {
+   "fact": "temple_angry",
+   "faction_below": {
+    "temple": -5
+   }
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "시의회가 신전의 압력에 굴복해 '변이 생물 연구 제한령'을 공포했다."
+   },
+   {
+    "type": "fact",
+    "fact": "mutation_research_banned"
+   },
+   {
+    "type": "npc",
+    "npc": "einar",
+    "delta": {
+     "aff": -3
+    },
+    "memory": "함께 규제를 당한 동료",
+    "tag": "ban"
+   }
+  ]
+ },
+ {
+  "id": "e_ban_lift",
+  "when": {
+   "fact": "mutation_research_banned",
+   "faction_above": {
+    "council": 15
+   }
+  },
+  "do": [
+   {
+    "type": "unfact",
+    "fact": "mutation_research_banned"
+   },
+   {
+    "type": "news",
+    "text": "오딜 의원의 발의로 변이 연구 제한령이 해제되었다. 신전은 분노했다."
+   },
+   {
+    "type": "faction",
+    "faction": "temple",
+    "delta": -8
+   },
+   {
+    "type": "faction",
+    "faction": "university",
+    "delta": 10
+   }
+  ]
+ },
+ {
+  "id": "e_scholar_fame",
+  "when": {
+   "tag_above": {
+    "scholar": 8
+   }
+  },
+  "do": [
+   {
+    "type": "request",
+    "npc": "roan",
+    "topic": "debate"
+   },
+   {
+    "type": "news",
+    "text": "대학가에 새 학자에 대한 소문이 돈다. 로안이 공개 토론을 벼르고 있다."
+   }
+  ]
+ },
+ {
+  "id": "e_scholar_patron",
+  "when": {
+   "tag_above": {
+    "scholar": 14
+   }
+  },
+  "do": [
+   {
+    "type": "request",
+    "npc": "noble",
+    "topic": "patron"
+   }
+  ]
+ },
+ {
+  "id": "e_hero_fame",
+  "when": {
+   "tag_above": {
+    "hero": 10
+   }
+  },
+  "do": [
+   {
+    "type": "request",
+    "npc": "farmer",
+    "topic": "plea"
+   },
+   {
+    "type": "news",
+    "text": "사람들이 숲을 지키는 헌터의 이름을 부르기 시작했다."
+   }
+  ]
+ },
+ {
+  "id": "e_notorious",
+  "when": {
+   "infamy_above": 30
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "광장에 수배 전단이 나붙었다. 시민들이 낯선 자를 피한다."
+   },
+   {
+    "type": "fact",
+    "fact": "posters"
+   }
+  ]
+ },
+ {
+  "id": "e_mage_known",
+  "when": {
+   "tag_above": {
+    "mage": 6
+   }
+  },
+  "do": [
+   {
+    "type": "npc",
+    "npc": "einar",
+    "delta": {
+     "aff": -5
+    },
+    "memory": "마법 쪽 사람",
+    "tag": "rival_field"
+   },
+   {
+    "type": "news",
+    "text": "에이나르 교수가 '마법은 미신의 잔재'라는 칼럼을 냈다. 마법학교는 술렁인다."
+   }
+  ]
+ },
+ {
+  "id": "e_house",
+  "when": {
+   "fact": "owns_house"
+  },
+  "do": [
+   {
+    "type": "npc",
+    "npc": "inga",
+    "delta": {
+     "aff": 5
+    },
+    "memory": "이웃이 된 사람",
+    "tag": "neighbor"
+   }
+  ]
+ },
+ {
+  "id": "e_blight",
+  "when": {
+   "danger_above": 6.5,
+   "counter_above": {
+    "harvests": 1
+   }
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "숲에서 내려온 슬라임들이 밭을 갉아먹는다. 올해 수확이 걱정이다."
+   },
+   {
+    "type": "price",
+    "tag": "food",
+    "mul": 1.25
+   }
+  ]
+ },
+ {
+  "id": "e_good_harvest",
+  "when": {
+   "counter_above": {
+    "harvests": 6
+   },
+   "danger_below": 4
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "풍작이다! 시장에 곡물이 넘쳐 식료품 값이 내렸다."
+   },
+   {
+    "type": "price",
+    "tag": "food",
+    "mul": 0.8
+   },
+   {
+    "type": "faction",
+    "faction": "citizens",
+    "delta": 4
+   },
+   {
+    "type": "npc",
+    "npc": "farmer",
+    "delta": {
+     "aff": 8,
+     "respect": 6
+    },
+    "memory": "함께 풍년을 일군 일꾼",
+    "tag": "harvest"
+   }
+  ]
+ },
+ {
+  "id": "e_order_sermons",
+  "when": {
+   "counter_above": {
+    "sermon_order": 3
+   }
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "'질서' 설교가 퍼지며 대학과 신전의 갈등이 깊어졌다."
+   },
+   {
+    "type": "fact",
+    "fact": "temple_angry"
+   },
+   {
+    "type": "npc",
+    "npc": "einar",
+    "delta": {
+     "aff": -10
+    },
+    "memory": "신전 편에 서서 연구를 비난한 자",
+    "tag": "preacher_order"
+   }
+  ]
+ },
+ {
+  "id": "e_mercy_sermons",
+  "when": {
+   "counter_above": {
+    "sermon_mercy": 3
+   }
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "'자비' 설교 이후 시민들이 이방인에게 조금 너그러워졌다. 드워프 차별이 누그러진다."
+   },
+   {
+    "type": "fact",
+    "fact": "tolerance"
+   },
+   {
+    "type": "npc",
+    "npc": "brun",
+    "delta": {
+     "aff": 10,
+     "respect": 5
+    },
+    "memory": "이방인을 위해 설교한 사제",
+    "tag": "mercy"
+   }
+  ]
+ },
+ {
+  "id": "e_theft_wave",
+  "when": {
+   "counter_above": {
+    "thefts_total": 4
+   }
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "연쇄 절도 사건! 상인들이 문단속을 강화하고 물건값을 올렸다. 경비대가 야간 경계를 늘린다."
+   },
+   {
+    "type": "price",
+    "tag": "g_theft_wave",
+    "mul": 1.1
+   },
+   {
+    "type": "fact",
+    "fact": "watch_doubled"
+   },
+   {
+    "type": "faction",
+    "faction": "council",
+    "delta": -3
+   }
+  ]
+ },
+ {
+  "id": "e_streets_safe",
+  "when": {
+   "counter_above": {
+    "bandits_caught": 5
+   }
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "밤거리가 안전해졌다는 말이 돈다. 상인들이 경비대에 감사의 뜻을 전했다."
+   },
+   {
+    "type": "faction",
+    "faction": "citizens",
+    "delta": 6
+   },
+   {
+    "type": "unfact",
+    "fact": "watch_doubled"
+   },
+   {
+    "type": "price",
+    "tag": "g_theft_wave",
+    "mul": 1.0
+   },
+   {
+    "type": "fame",
+    "delta": 3,
+    "tag": "hero"
+   }
+  ]
+ },
+ {
+  "id": "e_guild_grows",
+  "when": {
+   "counter_above": {
+    "heists_total": 6
+   },
+   "not_fact": "guild_raided"
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "뒷골목의 손이 시청 기록보관소까지 닿았다는 소문. 의회가 경비대 예산 증액을 논의한다."
+   },
+   {
+    "type": "faction",
+    "faction": "council",
+    "delta": -5
+   },
+   {
+    "type": "faction",
+    "faction": "underworld",
+    "delta": 5
+   }
+  ]
+ },
+ {
+  "id": "e_guild_raided",
+  "when": {
+   "fact": "guild_raided"
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "경비대가 뒷골목 도둑 길드를 급습했다! 장물아비 미라가 투옥되었다."
+   },
+   {
+    "type": "faction",
+    "faction": "council",
+    "delta": 8
+   },
+   {
+    "type": "faction",
+    "faction": "citizens",
+    "delta": 5
+   },
+   {
+    "type": "price",
+    "tag": "g_theft_wave",
+    "mul": 1.0
+   }
+  ]
+ },
+ {
+  "id": "e_guild_revenge",
+  "when": {
+   "all_facts": [
+    "guild_raided",
+    "informant_known"
+   ],
+   "day_above": 0
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "뒷골목에 '밀고자에게 칼을'이라는 낙서가 나붙었다."
+   },
+   {
+    "type": "fact",
+    "fact": "revenge_pending"
+   }
+  ]
+ },
+ {
+  "id": "e_mayor_retires",
+  "when": {
+   "day_above": 27,
+   "faction_above": {
+    "council": 50
+   },
+   "counter_above": {
+    "bills_total": 5
+   }
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "늙은 시장이 은퇴를 선언했다. 의회가 후임을 논의한다. 오딜 의원이 야심을 숨기지 않는다."
+   },
+   {
+    "type": "fact",
+    "fact": "vacancy_mayor"
+   },
+   {
+    "type": "npc",
+    "npc": "odil",
+    "delta": {
+     "aff": -10
+    },
+    "memory": "시장 자리를 놓고 다툴 경쟁자",
+    "tag": "rival"
+   }
+  ]
+ },
+ {
+  "id": "e_scandal",
+  "when": {
+   "counter_above": {
+    "corruption": 3
+   }
+  },
+  "do": [
+   {
+    "type": "news",
+    "text": "의원 매수 스캔들! 뇌물 장부가 광장에 나붙었다."
+   },
+   {
+    "type": "faction",
+    "faction": "council",
+    "delta": -15
+   },
+   {
+    "type": "faction",
+    "faction": "citizens",
+    "delta": -10
+   },
+   {
+    "type": "fact",
+    "fact": "scandal"
+   }
+  ]
+ }
+]

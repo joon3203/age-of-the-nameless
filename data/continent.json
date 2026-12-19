@@ -1,0 +1,302 @@
+{
+ "size": [
+  592,
+  392
+ ],
+ "kingdoms": {
+  "runheim": {
+   "name": "룬하임",
+   "pos": [
+    148,
+    98
+   ],
+   "blurb": "차가운 북방. 성곽 도시와 침엽수, 의회와 가문."
+  },
+  "kardun": {
+   "name": "카르둔",
+   "pos": [
+    408,
+    107
+   ],
+   "blurb": "북동의 산맥. 깊은 광산과 돌의 요새."
+  },
+  "sylvaren": {
+   "name": "실바렌",
+   "pos": [
+    100,
+    207
+   ],
+   "blurb": "서쪽의 큰 숲. 오래된 나무와 숲의 사람들."
+  },
+  "aurelia": {
+   "name": "아우렐리아",
+   "pos": [
+    278,
+    180
+   ],
+   "blurb": "대륙의 한가운데. 넓은 들과 큰 강, 옛 제국의 심장."
+  },
+  "seoryeon": {
+   "name": "서련",
+   "pos": [
+    473,
+    203
+   ],
+   "blurb": "동쪽의 안개 낀 산과 강. 기와와 누각의 왕조."
+  },
+  "vespera": {
+   "name": "베스페라",
+   "pos": [
+    148,
+    309
+   ],
+   "blurb": "따뜻한 내해. 흰 회벽과 붉은 지붕, 해상 왕실과 조합."
+  },
+  "qadira": {
+   "name": "카디라",
+   "pos": [
+    414,
+    313
+   ],
+   "blurb": "남동의 모래 바다. 대상(隊商)과 오아시스의 도시."
+  }
+ },
+ "places": [
+  {
+   "id": "runheim_city",
+   "name": "룬하임 성곽 도시",
+   "pos": [
+    142,
+    105
+   ],
+   "region": "runheim",
+   "kingdom": "runheim",
+   "kind": "city"
+  },
+  {
+   "id": "saltness",
+   "name": "소금곶 항구",
+   "pos": [
+    81,
+    117
+   ],
+   "region": "runheim",
+   "kingdom": "runheim",
+   "kind": "port"
+  },
+  {
+   "id": "ringholm",
+   "name": "링홀름 군도",
+   "pos": [
+    26,
+    50
+   ],
+   "region": "runheim",
+   "kingdom": "runheim",
+   "kind": "isle"
+  },
+  {
+   "id": "crescent",
+   "name": "초승달 항구",
+   "pos": [
+    137,
+    301
+   ],
+   "region": "vespera",
+   "kingdom": "vespera",
+   "kind": "port"
+  },
+  {
+   "id": "verna",
+   "name": "베르나 나루",
+   "pos": [
+    219,
+    196
+   ],
+   "region": "aurelia",
+   "kingdom": "aurelia",
+   "kind": "city"
+  },
+  {
+   "id": "aurelium",
+   "name": "영원의 도시 아우렐리움",
+   "pos": [
+    296,
+    176
+   ],
+   "region": "aurelium",
+   "kingdom": "aurelia",
+   "kind": "city"
+  },
+  {
+   "id": "silverleaf",
+   "name": "은잎골",
+   "pos": [
+    88,
+    196
+   ],
+   "region": "sylvaren",
+   "kingdom": "sylvaren",
+   "kind": "city"
+  }
+ ],
+ "lanes": [
+  {
+   "kind": "sea",
+   "routes": [
+    "saltness_vespera",
+    "vespera_saltness"
+   ],
+   "pts": [
+    [
+     74,
+     93
+    ],
+    [
+     27,
+     148
+    ],
+    [
+     27,
+     180
+    ],
+    [
+     25,
+     211
+    ],
+    [
+     24,
+     243
+    ],
+    [
+     25,
+     274
+    ],
+    [
+     134,
+     306
+    ]
+   ]
+  },
+  {
+   "kind": "road",
+   "routes": [
+    "runheim_aurelia_road",
+    "aurelia_runheim_road"
+   ],
+   "pts": [
+    [
+     142,
+     105
+    ],
+    [
+     136,
+     141
+    ],
+    [
+     177,
+     172
+    ],
+    [
+     219,
+     196
+    ]
+   ]
+  },
+  {
+   "kind": "road",
+   "routes": [
+    "aurelia_vespera_road",
+    "vespera_aurelia_road"
+   ],
+   "pts": [
+    [
+     219,
+     196
+    ],
+    [
+     195,
+     235
+    ],
+    [
+     165,
+     278
+    ],
+    [
+     137,
+     301
+    ]
+   ]
+  },
+  {
+   "kind": "road",
+   "routes": [
+    "runheim_sylvaren_road",
+    "sylvaren_runheim_road"
+   ],
+   "pts": [
+    [
+     142,
+     105
+    ],
+    [
+     112,
+     156
+    ],
+    [
+     88,
+     196
+    ]
+   ]
+  },
+  {
+   "kind": "road",
+   "routes": [
+    "aurelia_aurelium_road",
+    "aurelium_aurelia_road"
+   ],
+   "pts": [
+    [
+     219,
+     196
+    ],
+    [
+     254,
+     188
+    ],
+    [
+     296,
+     176
+    ]
+   ]
+  },
+  {
+   "kind": "road",
+   "routes": [
+    "sylvaren_aurelia_road",
+    "aurelia_sylvaren_road"
+   ],
+   "pts": [
+    [
+     88,
+     196
+    ],
+    [
+     153,
+     203
+    ],
+    [
+     219,
+     196
+    ]
+   ]
+  }
+ ],
+ "here": {
+  "runheim": "runheim_city",
+  "vespera": "crescent",
+  "aurelia": "verna",
+  "sylvaren": "silverleaf",
+  "aurelium": "aurelium"
+ }
+}

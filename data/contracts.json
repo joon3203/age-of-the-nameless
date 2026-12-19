@@ -1,0 +1,138 @@
+{
+ "c_slime": {
+  "name": "슬라임 퇴치",
+  "desc": "농장 근처 슬라임이 작물을 망친다.",
+  "target": "slime",
+  "need": 4,
+  "reward": 16,
+  "tier": 0,
+  "zone": "farmland",
+  "proof": "gel"
+ },
+ "c_slime2": {
+  "name": "북쪽 숲 슬라임",
+  "desc": "북쪽 숲길을 막는 슬라임 무리.",
+  "target": "slime",
+  "need": 6,
+  "reward": 22,
+  "tier": 0,
+  "zone": "north_woods",
+  "proof": ""
+ },
+ "c_boar": {
+  "name": "멧돼지 사냥",
+  "desc": "서쪽 숲 멧돼지가 사람을 들이받았다.",
+  "target": "boar",
+  "need": 2,
+  "reward": 30,
+  "tier": 0,
+  "zone": "west_woods",
+  "proof": "tusk"
+ },
+ "c_wolf": {
+  "name": "늑대 토벌",
+  "desc": "북쪽 숲 늑대 떼가 양을 물어갔다.",
+  "target": "wolf",
+  "need": 3,
+  "reward": 45,
+  "tier": 1,
+  "zone": "north_woods",
+  "proof": "fang"
+ },
+ "c_goblin": {
+  "name": "고블린 정찰대",
+  "desc": "검은 숲 고블린이 다리 근처까지 나온다.",
+  "target": "goblin",
+  "need": 3,
+  "reward": 60,
+  "tier": 1,
+  "zone": "dark_forest",
+  "proof": "goblin_ear"
+ },
+ "c_wisp": {
+  "name": "정령 채집",
+  "desc": "마법학교의 의뢰: 정령 결정이 필요하다.",
+  "target": "wisp",
+  "need": 2,
+  "reward": 55,
+  "tier": 1,
+  "zone": "dark_forest",
+  "proof": "crystal"
+ },
+ "c_mutant": {
+  "name": "[특별] 변이 늑대",
+  "desc": "에이나르 교수의 발표 이후 길드가 변이 늑대에 현상금을 걸었다. 표본(가죽)을 가져와라.",
+  "target": "wolf_mut",
+  "need": 1,
+  "reward": 200,
+  "tier": 1,
+  "zone": "dark_forest",
+  "proof": "pelt_mut",
+  "special": true,
+  "requires_fact": "mutation_known"
+ },
+ "c_goblin_raid": {
+  "name": "[긴급] 고블린 습격",
+  "desc": "숲의 위험이 커지자 고블린이 농장을 습격했다.",
+  "target": "goblin",
+  "need": 5,
+  "reward": 110,
+  "tier": 0,
+  "zone": "farmland",
+  "proof": "",
+  "special": true
+ },
+ "c_exam_c": {
+  "name": "[심사] C급 승급 시험",
+  "desc": "길드장의 승급 시험: 멧돼지 3마리를 사냥하라.",
+  "target": "boar",
+  "need": 3,
+  "reward": 0,
+  "tier": 0,
+  "zone": "west_woods",
+  "proof": "",
+  "special": true,
+  "exam": "exam_hunter_c"
+ },
+ "c_river_nest": {
+  "name": "상류의 검은 점액",
+  "desc": "북쪽 숲 강변 상류의 변이 슬라임을 처치하라. 강을 되살릴 기회.",
+  "target": "slime_mut",
+  "need": 3,
+  "reward": 60,
+  "tier": 0,
+  "zone": "north_woods",
+  "proof": "",
+  "special": true
+ },
+ "c_ghoul": {
+  "name": "묘지의 구울",
+  "desc": "밤마다 공동묘지가 파헤쳐진다. 묘지기는 이제 일을 그만두겠다고 한다.",
+  "target": "ghoul",
+  "need": 3,
+  "reward": 42,
+  "tier": 1,
+  "zone": "barrow_moor",
+  "proof": "ghoul_marrow"
+ },
+ "c_drowned": {
+  "name": "강가의 익사자",
+  "desc": "남쪽 강변에서 밤에 사람 그림자가 물에서 걸어 나온다. 어부들이 배를 묶어 둔다.",
+  "target": "drowned",
+  "need": 3,
+  "reward": 36,
+  "tier": 1,
+  "zone": "barrow_moor",
+  "proof": "drowned_gill"
+ },
+ "c_wight": {
+  "name": "황야의 고분",
+  "desc": "선돌 사이 고분에서 갑옷 입은 망자가 일어났다. 길드는 B급 이상을 원한다.",
+  "target": "wight",
+  "need": 2,
+  "reward": 95,
+  "tier": 2,
+  "zone": "barrow_moor",
+  "proof": "wight_dust"
+ }
+}
